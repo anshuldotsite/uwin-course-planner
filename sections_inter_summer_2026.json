@@ -1,0 +1,7865 @@
+{
+ "term": "Inter/Summer 2026",
+ "as_of": "May 19, 2026",
+ "sections": [
+  {
+   "course": "GART-1210",
+   "faculty": "Arts, Humanities, Soc Science",
+   "department": null,
+   "title": "An Intro to Indigenous Topics",
+   "section": "91",
+   "full": true,
+   "credits": 3.0,
+   "type": "LEC",
+   "mode": null,
+   "room": "",
+   "professor": "",
+   "meetings": []
+  },
+  {
+   "course": "GART-1210",
+   "faculty": "Arts, Humanities, Soc Science",
+   "department": null,
+   "title": "An Intro to Indigenous Topics",
+   "section": "92",
+   "full": true,
+   "credits": 3.0,
+   "type": "LEC",
+   "mode": null,
+   "room": "",
+   "professor": "",
+   "meetings": []
+  },
+  {
+   "course": "GART-3980",
+   "faculty": "Arts, Humanities, Soc Science",
+   "department": null,
+   "title": "Co-op Work Term II",
+   "section": "1",
+   "full": false,
+   "credits": 3.0,
+   "type": "LEC",
+   "mode": null,
+   "room": "",
+   "professor": "",
+   "meetings": []
+  },
+  {
+   "course": "GART-4980",
+   "faculty": "Arts, Humanities, Soc Science",
+   "department": null,
+   "title": "Co-op Work Term III",
+   "section": "1",
+   "full": false,
+   "credits": 3.0,
+   "type": "LEC",
+   "mode": null,
+   "room": "",
+   "professor": "",
+   "meetings": []
+  },
+  {
+   "course": "SOSC-1210",
+   "faculty": "Arts, Humanities, Soc Science",
+   "department": null,
+   "title": "An Intro to Indigenous Topics",
+   "section": "91",
+   "full": false,
+   "credits": 3.0,
+   "type": "LEC",
+   "mode": null,
+   "room": "",
+   "professor": "",
+   "meetings": []
+  },
+  {
+   "course": "SOSC-1210",
+   "faculty": "Arts, Humanities, Soc Science",
+   "department": null,
+   "title": "An Intro to Indigenous Topics",
+   "section": "92",
+   "full": true,
+   "credits": 3.0,
+   "type": "LEC",
+   "mode": null,
+   "room": "",
+   "professor": "",
+   "meetings": []
+  },
+  {
+   "course": "SOSC-2500",
+   "faculty": "Arts, Humanities, Soc Science",
+   "department": null,
+   "title": "Basic Quantitative Methods",
+   "section": "1",
+   "full": false,
+   "credits": 3.0,
+   "type": "LEC",
+   "mode": null,
+   "room": "",
+   "professor": "",
+   "meetings": [
+    {
+     "days": [
+      "T",
+      "TH"
+     ],
+     "start": "11:30",
+     "stop": "14:20",
+     "start_date": "2026-05-04",
+     "end_date": "2026-06-15"
+    }
+   ]
+  },
+  {
+   "course": "SOSC-2500",
+   "faculty": "Arts, Humanities, Soc Science",
+   "department": null,
+   "title": "Laboratory",
+   "section": "51",
+   "full": false,
+   "credits": 3.0,
+   "type": "LAB",
+   "mode": null,
+   "room": "",
+   "professor": "",
+   "meetings": [
+    {
+     "days": [
+      "T"
+     ],
+     "start": "09:00",
+     "stop": "09:50",
+     "start_date": "2026-05-04",
+     "end_date": "2026-06-15"
+    }
+   ]
+  },
+  {
+   "course": "SOSC-2500",
+   "faculty": "Arts, Humanities, Soc Science",
+   "department": null,
+   "title": "Laboratory",
+   "section": "52",
+   "full": false,
+   "credits": 3.0,
+   "type": "LAB",
+   "mode": null,
+   "room": "",
+   "professor": "",
+   "meetings": [
+    {
+     "days": [
+      "T"
+     ],
+     "start": "10:00",
+     "stop": "10:50",
+     "start_date": "2026-05-04",
+     "end_date": "2026-06-15"
+    }
+   ]
+  },
+  {
+   "course": "SOSC-2500",
+   "faculty": "Arts, Humanities, Soc Science",
+   "department": null,
+   "title": "Laboratory",
+   "section": "53",
+   "full": false,
+   "credits": 3.0,
+   "type": "LAB",
+   "mode": null,
+   "room": "",
+   "professor": "",
+   "meetings": [
+    {
+     "days": [
+      "W"
+     ],
+     "start": "15:00",
+     "stop": "15:50",
+     "start_date": "2026-05-04",
+     "end_date": "2026-06-15"
+    }
+   ]
+  },
+  {
+   "course": "SOSC-2500",
+   "faculty": "Arts, Humanities, Soc Science",
+   "department": null,
+   "title": "Laboratory",
+   "section": "54",
+   "full": false,
+   "credits": 3.0,
+   "type": "LAB",
+   "mode": null,
+   "room": "",
+   "professor": "",
+   "meetings": [
+    {
+     "days": [
+      "TH"
+     ],
+     "start": "10:00",
+     "stop": "10:50",
+     "start_date": "2026-05-04",
+     "end_date": "2026-06-15"
+    }
+   ]
+  },
+  {
+   "course": "SOSC-2500",
+   "faculty": "Arts, Humanities, Soc Science",
+   "department": null,
+   "title": "Laboratory",
+   "section": "55",
+   "full": false,
+   "credits": 3.0,
+   "type": "LAB",
+   "mode": null,
+   "room": "",
+   "professor": "",
+   "meetings": [
+    {
+     "days": [
+      "TH"
+     ],
+     "start": "15:00",
+     "stop": "15:50",
+     "start_date": "2026-05-04",
+     "end_date": "2026-06-15"
+    }
+   ]
+  },
+  {
+   "course": "CMAF-2250",
+   "faculty": "Arts, Humanities, Soc Science",
+   "department": "Communication, Media, Film",
+   "title": "Media Literacy",
+   "section": "1",
+   "full": false,
+   "credits": 3.0,
+   "type": "LEC",
+   "mode": null,
+   "room": "",
+   "professor": "",
+   "meetings": [
+    {
+     "days": [
+      "T",
+      "TH"
+     ],
+     "start": "16:00",
+     "stop": "18:50",
+     "start_date": "2026-05-04",
+     "end_date": "2026-06-15"
+    }
+   ]
+  },
+  {
+   "course": "CMAF-3990",
+   "faculty": "Arts, Humanities, Soc Science",
+   "department": "Communication, Media, Film",
+   "title": "Internship I",
+   "section": "1",
+   "full": false,
+   "credits": 3.0,
+   "type": "LEC",
+   "mode": null,
+   "room": "",
+   "professor": "",
+   "meetings": []
+  },
+  {
+   "course": "CMAF-3990",
+   "faculty": "Arts, Humanities, Soc Science",
+   "department": "Communication, Media, Film",
+   "title": "Internship I",
+   "section": "2",
+   "full": false,
+   "credits": 6.0,
+   "type": "LEC",
+   "mode": null,
+   "room": "",
+   "professor": "",
+   "meetings": []
+  },
+  {
+   "course": "CMAF-4990",
+   "faculty": "Arts, Humanities, Soc Science",
+   "department": "Communication, Media, Film",
+   "title": "Internship II",
+   "section": "1",
+   "full": false,
+   "credits": 3.0,
+   "type": "LEC",
+   "mode": null,
+   "room": "",
+   "professor": "",
+   "meetings": []
+  },
+  {
+   "course": "CMAF-4990",
+   "faculty": "Arts, Humanities, Soc Science",
+   "department": "Communication, Media, Film",
+   "title": "Internship II",
+   "section": "2",
+   "full": false,
+   "credits": 6.0,
+   "type": "LEC",
+   "mode": null,
+   "room": "",
+   "professor": "",
+   "meetings": []
+  },
+  {
+   "course": "VABE-3100",
+   "faculty": "Arts, Humanities, Soc Science",
+   "department": "Creative Arts",
+   "title": "Architectural Design V",
+   "section": "1",
+   "full": true,
+   "credits": 3.0,
+   "type": "LEC",
+   "mode": null,
+   "room": "",
+   "professor": "",
+   "meetings": []
+  },
+  {
+   "course": "VABE-3200",
+   "faculty": "Arts, Humanities, Soc Science",
+   "department": "Creative Arts",
+   "title": "Architectural Design VI",
+   "section": "1",
+   "full": false,
+   "credits": 3.0,
+   "type": "LEC",
+   "mode": null,
+   "room": "",
+   "professor": "",
+   "meetings": []
+  },
+  {
+   "course": "VSAR-3800",
+   "faculty": "Arts, Humanities, Soc Science",
+   "department": "Creative Arts",
+   "title": "Visual Arts Internship",
+   "section": "1",
+   "full": true,
+   "credits": 3.0,
+   "type": "LEC",
+   "mode": null,
+   "room": "",
+   "professor": "",
+   "meetings": []
+  },
+  {
+   "course": "DRAM-3520",
+   "faculty": "Arts, Humanities, Soc Science",
+   "department": "Dramatic Arts",
+   "title": "Production Problems",
+   "section": "1",
+   "full": true,
+   "credits": 3.0,
+   "type": "LEC",
+   "mode": null,
+   "room": "",
+   "professor": "",
+   "meetings": []
+  },
+  {
+   "course": "DRAM-3520",
+   "faculty": "Arts, Humanities, Soc Science",
+   "department": "Dramatic Arts",
+   "title": "Production Problems",
+   "section": "2",
+   "full": false,
+   "credits": 3.0,
+   "type": "LEC",
+   "mode": null,
+   "room": "",
+   "professor": "",
+   "meetings": []
+  },
+  {
+   "course": "DRAM-3980",
+   "faculty": "Arts, Humanities, Soc Science",
+   "department": "Dramatic Arts",
+   "title": "Intership I: Arts Mgmt Cert",
+   "section": "1",
+   "full": false,
+   "credits": 3.0,
+   "type": "LEC",
+   "mode": null,
+   "room": "",
+   "professor": "",
+   "meetings": []
+  },
+  {
+   "course": "DRAM-4000",
+   "faculty": "Arts, Humanities, Soc Science",
+   "department": "Dramatic Arts",
+   "title": "Voice and Text - Stratford",
+   "section": "1",
+   "full": true,
+   "credits": 3.0,
+   "type": "LEC",
+   "mode": null,
+   "room": "",
+   "professor": "",
+   "meetings": [
+    {
+     "days": [
+      "M",
+      "T",
+      "W",
+      "TH",
+      "F",
+      "SA"
+     ],
+     "start": "09:00",
+     "stop": "12:00",
+     "start_date": "2026-06-01",
+     "end_date": "2026-06-13"
+    }
+   ]
+  },
+  {
+   "course": "ENGL-1010",
+   "faculty": "Arts, Humanities, Soc Science",
+   "department": "English and Creative Writing",
+   "title": "Academic Writing",
+   "section": "1",
+   "full": true,
+   "credits": 3.0,
+   "type": "LEC",
+   "mode": null,
+   "room": "",
+   "professor": "",
+   "meetings": []
+  },
+  {
+   "course": "ENGL-1010",
+   "faculty": "Arts, Humanities, Soc Science",
+   "department": "English and Creative Writing",
+   "title": "",
+   "section": "51",
+   "full": true,
+   "credits": null,
+   "type": "LAB",
+   "mode": null,
+   "room": "",
+   "professor": "",
+   "meetings": [
+    {
+     "days": [
+      "T"
+     ],
+     "start": "14:30",
+     "stop": "17:20",
+     "start_date": "2026-05-04",
+     "end_date": "2026-06-15"
+    }
+   ]
+  },
+  {
+   "course": "ENGL-1010",
+   "faculty": "Arts, Humanities, Soc Science",
+   "department": "English and Creative Writing",
+   "title": "",
+   "section": "52",
+   "full": true,
+   "credits": null,
+   "type": "LAB",
+   "mode": null,
+   "room": "",
+   "professor": "",
+   "meetings": [
+    {
+     "days": [
+      "W"
+     ],
+     "start": "10:00",
+     "stop": "12:50",
+     "start_date": "2026-05-04",
+     "end_date": "2026-06-15"
+    }
+   ]
+  },
+  {
+   "course": "ENGL-2510",
+   "faculty": "Arts, Humanities, Soc Science",
+   "department": "English and Creative Writing",
+   "title": "The Short Story",
+   "section": "1",
+   "full": false,
+   "credits": 3.0,
+   "type": "LEC",
+   "mode": null,
+   "room": "",
+   "professor": "",
+   "meetings": [
+    {
+     "days": [
+      "T",
+      "TH"
+     ],
+     "start": "10:00",
+     "stop": "12:50",
+     "start_date": "2026-05-04",
+     "end_date": "2026-06-15"
+    }
+   ]
+  },
+  {
+   "course": "ENGL-2510",
+   "faculty": "Arts, Humanities, Soc Science",
+   "department": "English and Creative Writing",
+   "title": "Poetics Shakespeare-Atwood",
+   "section": "2",
+   "full": false,
+   "credits": 3.0,
+   "type": "LEC",
+   "mode": null,
+   "room": "",
+   "professor": "",
+   "meetings": [
+    {
+     "days": [
+      "T",
+      "TH"
+     ],
+     "start": "10:00",
+     "stop": "12:50",
+     "start_date": "2026-06-22",
+     "end_date": "2026-08-04"
+    }
+   ]
+  },
+  {
+   "course": "ENGL-2530",
+   "faculty": "Arts, Humanities, Soc Science",
+   "department": "English and Creative Writing",
+   "title": "Shakespeare in Performance",
+   "section": "1",
+   "full": true,
+   "credits": 3.0,
+   "type": "LEC",
+   "mode": null,
+   "room": "",
+   "professor": "",
+   "meetings": []
+  },
+  {
+   "course": "HIST-1140",
+   "faculty": "Arts, Humanities, Soc Science",
+   "department": "History",
+   "title": "Eur: Age of Discvry 15-18 Cent",
+   "section": "1",
+   "full": false,
+   "credits": 3.0,
+   "type": "LEC",
+   "mode": null,
+   "room": "",
+   "professor": "",
+   "meetings": [
+    {
+     "days": [
+      "M",
+      "W"
+     ],
+     "start": "08:30",
+     "stop": "11:20",
+     "start_date": "2026-06-22",
+     "end_date": "2026-08-04"
+    }
+   ]
+  },
+  {
+   "course": "HIST-1970",
+   "faculty": "Arts, Humanities, Soc Science",
+   "department": "History",
+   "title": "Queer History of Canada",
+   "section": "1",
+   "full": false,
+   "credits": 3.0,
+   "type": "LEC",
+   "mode": null,
+   "room": "",
+   "professor": "",
+   "meetings": [
+    {
+     "days": [
+      "M",
+      "W"
+     ],
+     "start": "14:30",
+     "stop": "17:20",
+     "start_date": "2026-05-04",
+     "end_date": "2026-06-15"
+    }
+   ]
+  },
+  {
+   "course": "ICWG-1200",
+   "faculty": "Arts, Humanities, Soc Science",
+   "department": "Interdisc &Critical Studies",
+   "title": "Gal Pals: Women and Friendship",
+   "section": "1",
+   "full": false,
+   "credits": 3.0,
+   "type": "LEC",
+   "mode": null,
+   "room": "",
+   "professor": "",
+   "meetings": [
+    {
+     "days": [
+      "T",
+      "TH"
+     ],
+     "start": "10:00",
+     "stop": "12:50",
+     "start_date": "2026-05-04",
+     "end_date": "2026-06-15"
+    },
+    {
+     "days": [
+      "TH"
+     ],
+     "start": "10:00",
+     "stop": "13:00",
+     "start_date": "2026-05-04",
+     "end_date": "2026-06-15"
+    }
+   ]
+  },
+  {
+   "course": "ICWG-2110",
+   "faculty": "Arts, Humanities, Soc Science",
+   "department": "Interdisc &Critical Studies",
+   "title": "Women and Politics",
+   "section": "1",
+   "full": true,
+   "credits": 3.0,
+   "type": "LEC",
+   "mode": null,
+   "room": "",
+   "professor": "",
+   "meetings": []
+  },
+  {
+   "course": "ICWG-3540",
+   "faculty": "Arts, Humanities, Soc Science",
+   "department": "Interdisc &Critical Studies",
+   "title": "Home/Work/Leisure/ Digital Age",
+   "section": "1",
+   "full": false,
+   "credits": 3.0,
+   "type": "LEC",
+   "mode": null,
+   "room": "",
+   "professor": "",
+   "meetings": [
+    {
+     "days": [
+      "T",
+      "TH"
+     ],
+     "start": "10:00",
+     "stop": "12:50",
+     "start_date": "2026-06-22",
+     "end_date": "2026-08-04"
+    }
+   ]
+  },
+  {
+   "course": "FREN-4970",
+   "faculty": "Arts, Humanities, Soc Science",
+   "department": "Languages, Literature, Culture",
+   "title": "&quot;Les Philosophes&quot; & the French",
+   "section": "1",
+   "full": true,
+   "credits": 3.0,
+   "type": "LEC",
+   "mode": null,
+   "room": "",
+   "professor": "",
+   "meetings": []
+  },
+  {
+   "course": "PHIL-2250",
+   "faculty": "Arts, Humanities, Soc Science",
+   "department": "Philosophy",
+   "title": "Ethics of LIfe, Death & Health",
+   "section": "1",
+   "full": false,
+   "credits": 3.0,
+   "type": "LEC",
+   "mode": null,
+   "room": "",
+   "professor": "",
+   "meetings": [
+    {
+     "days": [
+      "M",
+      "W"
+     ],
+     "start": "11:30",
+     "stop": "14:20",
+     "start_date": "2026-06-22",
+     "end_date": "2026-08-04"
+    }
+   ]
+  },
+  {
+   "course": "PHIL-2250",
+   "faculty": "Arts, Humanities, Soc Science",
+   "department": "Philosophy",
+   "title": "",
+   "section": "1",
+   "full": false,
+   "credits": 3.0,
+   "type": "LEC",
+   "mode": null,
+   "room": "",
+   "professor": "",
+   "meetings": [
+    {
+     "days": [
+      "T",
+      "TH"
+     ],
+     "start": "11:30",
+     "stop": "14:20",
+     "start_date": "2026-06-22",
+     "end_date": "2026-08-04"
+    }
+   ]
+  },
+  {
+   "course": "PHIL-2660",
+   "faculty": "Arts, Humanities, Soc Science",
+   "department": "Philosophy",
+   "title": "Reasoning About Weird Things",
+   "section": "1",
+   "full": false,
+   "credits": 3.0,
+   "type": "LEC",
+   "mode": null,
+   "room": "",
+   "professor": "",
+   "meetings": [
+    {
+     "days": [
+      "M",
+      "W"
+     ],
+     "start": "13:00",
+     "stop": "15:50",
+     "start_date": "2026-05-04",
+     "end_date": "2026-06-15"
+    }
+   ]
+  },
+  {
+   "course": "POLS-2110",
+   "faculty": "Arts, Humanities, Soc Science",
+   "department": "Political Science",
+   "title": "Women and Politics",
+   "section": "1",
+   "full": false,
+   "credits": 3.0,
+   "type": "LEC",
+   "mode": null,
+   "room": "",
+   "professor": "",
+   "meetings": []
+  },
+  {
+   "course": "POLS-2600",
+   "faculty": "Arts, Humanities, Soc Science",
+   "department": "Political Science",
+   "title": "Politics, Hist & Asian Religns",
+   "section": "1",
+   "full": false,
+   "credits": 3.0,
+   "type": "LEC",
+   "mode": null,
+   "room": "",
+   "professor": "",
+   "meetings": []
+  },
+  {
+   "course": "POLS-4880",
+   "faculty": "Arts, Humanities, Soc Science",
+   "department": "Political Science",
+   "title": "European Union Study Abroad",
+   "section": "1",
+   "full": false,
+   "credits": 3.0,
+   "type": "LEC",
+   "mode": null,
+   "room": "",
+   "professor": "",
+   "meetings": []
+  },
+  {
+   "course": "POLS-4990",
+   "faculty": "Arts, Humanities, Soc Science",
+   "department": "Political Science",
+   "title": "Contem Cdn Pol Issues (in Fren",
+   "section": "1",
+   "full": false,
+   "credits": 3.0,
+   "type": "LEC",
+   "mode": null,
+   "room": "",
+   "professor": "",
+   "meetings": []
+  },
+  {
+   "course": "PSYC-1150",
+   "faculty": "Arts, Humanities, Soc Science",
+   "department": "Psychology",
+   "title": "Intro: Psyc / Behavioural Scie",
+   "section": "1",
+   "full": false,
+   "credits": 3.0,
+   "type": "LEC",
+   "mode": null,
+   "room": "",
+   "professor": "",
+   "meetings": [
+    {
+     "days": [
+      "T",
+      "TH"
+     ],
+     "start": "08:30",
+     "stop": "11:20",
+     "start_date": "2026-05-04",
+     "end_date": "2026-06-15"
+    }
+   ]
+  },
+  {
+   "course": "PSYC-2230",
+   "faculty": "Arts, Humanities, Soc Science",
+   "department": "Psychology",
+   "title": "Devl Psychology: The Child",
+   "section": "91",
+   "full": true,
+   "credits": 3.0,
+   "type": "LEC",
+   "mode": null,
+   "room": "",
+   "professor": "",
+   "meetings": []
+  },
+  {
+   "course": "PSYC-2280",
+   "faculty": "Arts, Humanities, Soc Science",
+   "department": "Psychology",
+   "title": "Psychological Disorders",
+   "section": "1",
+   "full": false,
+   "credits": 3.0,
+   "type": "LEC",
+   "mode": null,
+   "room": "",
+   "professor": "",
+   "meetings": [
+    {
+     "days": [
+      "T",
+      "TH"
+     ],
+     "start": "08:30",
+     "stop": "11:20",
+     "start_date": "2026-06-22",
+     "end_date": "2026-08-04"
+    }
+   ]
+  },
+  {
+   "course": "PSYC-3100",
+   "faculty": "Arts, Humanities, Soc Science",
+   "department": "Psychology",
+   "title": "LGBTQ & Sex & Mental Health Se",
+   "section": "1",
+   "full": true,
+   "credits": 3.0,
+   "type": "LEC",
+   "mode": null,
+   "room": "",
+   "professor": "",
+   "meetings": []
+  },
+  {
+   "course": "PSYC-3390",
+   "faculty": "Arts, Humanities, Soc Science",
+   "department": "Psychology",
+   "title": "Health Psychology",
+   "section": "91",
+   "full": true,
+   "credits": 3.0,
+   "type": "LEC",
+   "mode": null,
+   "room": "",
+   "professor": "",
+   "meetings": []
+  },
+  {
+   "course": "SWRK-2000",
+   "faculty": "Arts, Humanities, Soc Science",
+   "department": "Social Work",
+   "title": "Statistics for Social Workers",
+   "section": "91",
+   "full": false,
+   "credits": 3.0,
+   "type": "LEC",
+   "mode": null,
+   "room": "",
+   "professor": "",
+   "meetings": []
+  },
+  {
+   "course": "SWRK-2000",
+   "faculty": "Arts, Humanities, Soc Science",
+   "department": "Social Work",
+   "title": "Statistics for Social Workers",
+   "section": "92",
+   "full": false,
+   "credits": 3.0,
+   "type": "LEC",
+   "mode": null,
+   "room": "",
+   "professor": "",
+   "meetings": []
+  },
+  {
+   "course": "SACR-3540",
+   "faculty": "Arts, Humanities, Soc Science",
+   "department": "Sociology/Criminology",
+   "title": "Home/Work/Leisure/ Digital Age",
+   "section": "1",
+   "full": false,
+   "credits": 3.0,
+   "type": "LEC",
+   "mode": null,
+   "room": "",
+   "professor": "",
+   "meetings": [
+    {
+     "days": [
+      "T",
+      "TH"
+     ],
+     "start": "10:00",
+     "stop": "12:50",
+     "start_date": "2026-06-22",
+     "end_date": "2026-08-04"
+    }
+   ]
+  },
+  {
+   "course": "SACR-4220",
+   "faculty": "Arts, Humanities, Soc Science",
+   "department": "Sociology/Criminology",
+   "title": "Adv Sem: Race and Ethnicity",
+   "section": "1",
+   "full": false,
+   "credits": 3.0,
+   "type": "LEC",
+   "mode": null,
+   "room": "",
+   "professor": "",
+   "meetings": [
+    {
+     "days": [
+      "W",
+      "F"
+     ],
+     "start": "14:30",
+     "stop": "17:20",
+     "start_date": "2026-05-04",
+     "end_date": "2026-06-15"
+    }
+   ]
+  },
+  {
+   "course": "CIVL-3550",
+   "faculty": "Faculty of Engineering",
+   "department": null,
+   "title": "Geotechnical Engineering I",
+   "section": "1",
+   "full": false,
+   "credits": 3.0,
+   "type": "LEC",
+   "mode": null,
+   "room": "",
+   "professor": "",
+   "meetings": [
+    {
+     "days": [
+      "M",
+      "W"
+     ],
+     "start": "10:00",
+     "stop": "11:20",
+     "start_date": "2026-05-04",
+     "end_date": "2026-08-05"
+    }
+   ]
+  },
+  {
+   "course": "CIVL-3550",
+   "faculty": "Faculty of Engineering",
+   "department": null,
+   "title": "Laboratory",
+   "section": "51",
+   "full": false,
+   "credits": null,
+   "type": "LAB",
+   "mode": null,
+   "room": "",
+   "professor": "",
+   "meetings": [
+    {
+     "days": [
+      "M"
+     ],
+     "start": "16:30",
+     "stop": "19:20",
+     "start_date": "2026-05-04",
+     "end_date": "2026-08-05"
+    },
+    {
+     "days": [
+      "M"
+     ],
+     "start": "16:30",
+     "stop": "19:20",
+     "start_date": "2026-05-04",
+     "end_date": "2026-08-05"
+    }
+   ]
+  },
+  {
+   "course": "CIVL-3610",
+   "faculty": "Faculty of Engineering",
+   "department": null,
+   "title": "Masonry and Concrete Design",
+   "section": "1",
+   "full": false,
+   "credits": 3.0,
+   "type": "LEC",
+   "mode": null,
+   "room": "",
+   "professor": "",
+   "meetings": [
+    {
+     "days": [
+      "T",
+      "TH"
+     ],
+     "start": "13:00",
+     "stop": "14:20",
+     "start_date": "2026-05-04",
+     "end_date": "2026-08-05"
+    }
+   ]
+  },
+  {
+   "course": "CIVL-3610",
+   "faculty": "Faculty of Engineering",
+   "department": null,
+   "title": "Laboratory",
+   "section": "51",
+   "full": false,
+   "credits": null,
+   "type": "LAB",
+   "mode": null,
+   "room": "",
+   "professor": "",
+   "meetings": [
+    {
+     "days": [
+      "M"
+     ],
+     "start": "14:30",
+     "stop": "16:20",
+     "start_date": "2026-05-04",
+     "end_date": "2026-08-05"
+    }
+   ]
+  },
+  {
+   "course": "CIVL-3620",
+   "faculty": "Faculty of Engineering",
+   "department": null,
+   "title": "Finite Element-Analysis&Design",
+   "section": "1",
+   "full": false,
+   "credits": 3.0,
+   "type": "LEC",
+   "mode": null,
+   "room": "",
+   "professor": "",
+   "meetings": [
+    {
+     "days": [
+      "T",
+      "TH"
+     ],
+     "start": "11:30",
+     "stop": "12:50",
+     "start_date": "2026-05-04",
+     "end_date": "2026-08-05"
+    }
+   ]
+  },
+  {
+   "course": "CIVL-3620",
+   "faculty": "Faculty of Engineering",
+   "department": null,
+   "title": "Laboratory",
+   "section": "51",
+   "full": false,
+   "credits": null,
+   "type": "LAB",
+   "mode": null,
+   "room": "",
+   "professor": "",
+   "meetings": [
+    {
+     "days": [
+      "T"
+     ],
+     "start": "17:30",
+     "stop": "19:20",
+     "start_date": "2026-05-04",
+     "end_date": "2026-08-05"
+    }
+   ]
+  },
+  {
+   "course": "CIVL-3640",
+   "faculty": "Faculty of Engineering",
+   "department": null,
+   "title": "Structural Steel Design",
+   "section": "1",
+   "full": false,
+   "credits": 3.0,
+   "type": "LEC",
+   "mode": null,
+   "room": "",
+   "professor": "",
+   "meetings": [
+    {
+     "days": [
+      "T",
+      "TH"
+     ],
+     "start": "10:00",
+     "stop": "11:20",
+     "start_date": "2026-05-04",
+     "end_date": "2026-08-05"
+    }
+   ]
+  },
+  {
+   "course": "CIVL-3640",
+   "faculty": "Faculty of Engineering",
+   "department": null,
+   "title": "Laboratory",
+   "section": "51",
+   "full": false,
+   "credits": null,
+   "type": "LAB",
+   "mode": null,
+   "room": "",
+   "professor": "",
+   "meetings": [
+    {
+     "days": [
+      "TH"
+     ],
+     "start": "16:00",
+     "stop": "17:50",
+     "start_date": "2026-05-04",
+     "end_date": "2026-08-05"
+    }
+   ]
+  },
+  {
+   "course": "CIVL-4000B",
+   "faculty": "Faculty of Engineering",
+   "department": null,
+   "title": "Capstone Design Project",
+   "section": "1",
+   "full": false,
+   "credits": 3.0,
+   "type": "LEC",
+   "mode": null,
+   "room": "",
+   "professor": "",
+   "meetings": [
+    {
+     "days": [
+      "F"
+     ],
+     "start": "08:30",
+     "stop": "10:20",
+     "start_date": "2026-05-04",
+     "end_date": "2026-08-05"
+    }
+   ]
+  },
+  {
+   "course": "CIVL-4710",
+   "faculty": "Faculty of Engineering",
+   "department": null,
+   "title": "Hydrology",
+   "section": "1",
+   "full": false,
+   "credits": 3.0,
+   "type": "LEC",
+   "mode": null,
+   "room": "",
+   "professor": "",
+   "meetings": [
+    {
+     "days": [
+      "T",
+      "TH"
+     ],
+     "start": "08:30",
+     "stop": "09:50",
+     "start_date": "2026-05-04",
+     "end_date": "2026-08-05"
+    }
+   ]
+  },
+  {
+   "course": "CIVL-4710",
+   "faculty": "Faculty of Engineering",
+   "department": null,
+   "title": "Laboratory",
+   "section": "51",
+   "full": false,
+   "credits": null,
+   "type": "LAB",
+   "mode": null,
+   "room": "",
+   "professor": "",
+   "meetings": [
+    {
+     "days": [
+      "T"
+     ],
+     "start": "15:30",
+     "stop": "17:20",
+     "start_date": "2026-05-04",
+     "end_date": "2026-08-05"
+    }
+   ]
+  },
+  {
+   "course": "CIVL-4810",
+   "faculty": "Faculty of Engineering",
+   "department": null,
+   "title": "Highway Design & Construction",
+   "section": "1",
+   "full": false,
+   "credits": 3.0,
+   "type": "LEC",
+   "mode": null,
+   "room": "",
+   "professor": "",
+   "meetings": [
+    {
+     "days": [
+      "T",
+      "TH"
+     ],
+     "start": "14:30",
+     "stop": "15:50",
+     "start_date": "2026-05-04",
+     "end_date": "2026-08-05"
+    }
+   ]
+  },
+  {
+   "course": "CIVL-4810",
+   "faculty": "Faculty of Engineering",
+   "department": null,
+   "title": "Laboratory",
+   "section": "51",
+   "full": false,
+   "credits": null,
+   "type": "LAB",
+   "mode": null,
+   "room": "",
+   "professor": "",
+   "meetings": [
+    {
+     "days": [
+      "F"
+     ],
+     "start": "12:30",
+     "stop": "14:30",
+     "start_date": "2026-05-04",
+     "end_date": "2026-08-05"
+    }
+   ]
+  },
+  {
+   "course": "CIVL-4820",
+   "faculty": "Faculty of Engineering",
+   "department": null,
+   "title": "Planning and Construction Mgmt",
+   "section": "1",
+   "full": false,
+   "credits": 3.0,
+   "type": "LEC",
+   "mode": null,
+   "room": "",
+   "professor": "",
+   "meetings": [
+    {
+     "days": [
+      "T",
+      "TH"
+     ],
+     "start": "08:30",
+     "stop": "09:50",
+     "start_date": "2026-05-04",
+     "end_date": "2026-08-05"
+    }
+   ]
+  },
+  {
+   "course": "CIVL-4820",
+   "faculty": "Faculty of Engineering",
+   "department": null,
+   "title": "Laboratory",
+   "section": "51",
+   "full": false,
+   "credits": null,
+   "type": "LAB",
+   "mode": null,
+   "room": "",
+   "professor": "",
+   "meetings": [
+    {
+     "days": [
+      "M"
+     ],
+     "start": "14:30",
+     "stop": "16:20",
+     "start_date": "2026-05-04",
+     "end_date": "2026-08-05"
+    }
+   ]
+  },
+  {
+   "course": "CIVL-4920",
+   "faculty": "Faculty of Engineering",
+   "department": null,
+   "title": "Adv Topics: Structural Design",
+   "section": "1",
+   "full": false,
+   "credits": 3.0,
+   "type": "LEC",
+   "mode": null,
+   "room": "",
+   "professor": "",
+   "meetings": [
+    {
+     "days": [
+      "T",
+      "TH"
+     ],
+     "start": "16:00",
+     "stop": "17:20",
+     "start_date": "2026-05-04",
+     "end_date": "2026-08-05"
+    }
+   ]
+  },
+  {
+   "course": "CIVL-4920",
+   "faculty": "Faculty of Engineering",
+   "department": null,
+   "title": "Laboratory",
+   "section": "51",
+   "full": false,
+   "credits": null,
+   "type": "LAB",
+   "mode": null,
+   "room": "",
+   "professor": "",
+   "meetings": [
+    {
+     "days": [
+      "TH"
+     ],
+     "start": "17:30",
+     "stop": "19:20",
+     "start_date": "2026-05-04",
+     "end_date": "2026-08-05"
+    }
+   ]
+  },
+  {
+   "course": "CIVL-4940",
+   "faculty": "Faculty of Engineering",
+   "department": null,
+   "title": "Transport Systems Analysis",
+   "section": "1",
+   "full": false,
+   "credits": 3.0,
+   "type": "LEC",
+   "mode": null,
+   "room": "",
+   "professor": "",
+   "meetings": [
+    {
+     "days": [
+      "M"
+     ],
+     "start": "13:30",
+     "stop": "14:20",
+     "start_date": "2026-05-04",
+     "end_date": "2026-08-05"
+    },
+    {
+     "days": [
+      "W"
+     ],
+     "start": "12:30",
+     "stop": "14:20",
+     "start_date": "2026-05-04",
+     "end_date": "2026-08-05"
+    }
+   ]
+  },
+  {
+   "course": "CIVL-4940",
+   "faculty": "Faculty of Engineering",
+   "department": null,
+   "title": "Laboratory",
+   "section": "51",
+   "full": false,
+   "credits": null,
+   "type": "LAB",
+   "mode": null,
+   "room": "",
+   "professor": "",
+   "meetings": [
+    {
+     "days": [
+      "W"
+     ],
+     "start": "16:30",
+     "stop": "18:20",
+     "start_date": "2026-05-04",
+     "end_date": "2026-08-05"
+    }
+   ]
+  },
+  {
+   "course": "CIVL-4970",
+   "faculty": "Faculty of Engineering",
+   "department": null,
+   "title": "Life Cycle Thinking",
+   "section": "1",
+   "full": false,
+   "credits": 3.0,
+   "type": "LEC",
+   "mode": null,
+   "room": "",
+   "professor": "",
+   "meetings": [
+    {
+     "days": [
+      "T",
+      "TH"
+     ],
+     "start": "11:30",
+     "stop": "12:50",
+     "start_date": "2026-05-04",
+     "end_date": "2026-08-05"
+    }
+   ]
+  },
+  {
+   "course": "CIVL-4970",
+   "faculty": "Faculty of Engineering",
+   "department": null,
+   "title": "Laboratory",
+   "section": "51",
+   "full": false,
+   "credits": null,
+   "type": "LAB",
+   "mode": null,
+   "room": "",
+   "professor": "",
+   "meetings": [
+    {
+     "days": [
+      "W"
+     ],
+     "start": "14:30",
+     "stop": "15:50",
+     "start_date": "2026-05-04",
+     "end_date": "2026-08-05"
+    }
+   ]
+  },
+  {
+   "course": "ENVE-3630",
+   "faculty": "Faculty of Engineering",
+   "department": null,
+   "title": "Water and Wastewater Treatment",
+   "section": "1",
+   "full": false,
+   "credits": 3.0,
+   "type": "LEC",
+   "mode": null,
+   "room": "",
+   "professor": "",
+   "meetings": [
+    {
+     "days": [
+      "M",
+      "W"
+     ],
+     "start": "08:30",
+     "stop": "09:50",
+     "start_date": "2026-05-04",
+     "end_date": "2026-08-05"
+    }
+   ]
+  },
+  {
+   "course": "ENVE-3630",
+   "faculty": "Faculty of Engineering",
+   "department": null,
+   "title": "Laboratory",
+   "section": "51",
+   "full": false,
+   "credits": null,
+   "type": "LAB",
+   "mode": null,
+   "room": "",
+   "professor": "",
+   "meetings": [
+    {
+     "days": [
+      "F"
+     ],
+     "start": "14:30",
+     "stop": "17:20",
+     "start_date": "2026-05-04",
+     "end_date": "2026-08-05"
+    }
+   ]
+  },
+  {
+   "course": "ENVE-3630",
+   "faculty": "Faculty of Engineering",
+   "department": null,
+   "title": "",
+   "section": "1",
+   "full": false,
+   "credits": 3.0,
+   "type": "LEC",
+   "mode": null,
+   "room": "",
+   "professor": "",
+   "meetings": [
+    {
+     "days": [
+      "F"
+     ],
+     "start": "08:30",
+     "stop": "10:20",
+     "start_date": "2026-05-04",
+     "end_date": "2026-08-05"
+    }
+   ]
+  },
+  {
+   "course": "ENVE-4810",
+   "faculty": "Faculty of Engineering",
+   "department": null,
+   "title": "Sustainability in Engineering",
+   "section": "1",
+   "full": false,
+   "credits": 3.0,
+   "type": "LEC",
+   "mode": null,
+   "room": "",
+   "professor": "",
+   "meetings": [
+    {
+     "days": [
+      "M"
+     ],
+     "start": "11:30",
+     "stop": "12:20",
+     "start_date": "2026-05-04",
+     "end_date": "2026-08-05"
+    },
+    {
+     "days": [
+      "W",
+      "F"
+     ],
+     "start": "11:30",
+     "stop": "12:20",
+     "start_date": "2026-05-04",
+     "end_date": "2026-08-05"
+    }
+   ]
+  },
+  {
+   "course": "ENVE-4810",
+   "faculty": "Faculty of Engineering",
+   "department": null,
+   "title": "Laboratory",
+   "section": "51",
+   "full": false,
+   "credits": null,
+   "type": "LAB",
+   "mode": null,
+   "room": "",
+   "professor": "",
+   "meetings": [
+    {
+     "days": [
+      "M"
+     ],
+     "start": "12:30",
+     "stop": "14:20",
+     "start_date": "2026-05-04",
+     "end_date": "2026-08-05"
+    }
+   ]
+  },
+  {
+   "course": "ENVE-4811",
+   "faculty": "Faculty of Engineering",
+   "department": null,
+   "title": "Climate Change/Infrastructure",
+   "section": "1",
+   "full": false,
+   "credits": 3.0,
+   "type": "LEC",
+   "mode": null,
+   "room": "",
+   "professor": "",
+   "meetings": [
+    {
+     "days": [
+      "T",
+      "TH"
+     ],
+     "start": "13:00",
+     "stop": "14:20",
+     "start_date": "2026-05-04",
+     "end_date": "2026-08-05"
+    }
+   ]
+  },
+  {
+   "course": "ENVE-4811",
+   "faculty": "Faculty of Engineering",
+   "department": null,
+   "title": "Laboratory",
+   "section": "51",
+   "full": false,
+   "credits": null,
+   "type": "LAB",
+   "mode": null,
+   "room": "",
+   "professor": "",
+   "meetings": [
+    {
+     "days": [
+      "M"
+     ],
+     "start": "16:30",
+     "stop": "17:50",
+     "start_date": "2026-05-04",
+     "end_date": "2026-08-05"
+    }
+   ]
+  },
+  {
+   "course": "ENVE-4820",
+   "faculty": "Faculty of Engineering",
+   "department": null,
+   "title": "Hydrogeological Engineering",
+   "section": "1",
+   "full": false,
+   "credits": 3.0,
+   "type": "LEC",
+   "mode": null,
+   "room": "",
+   "professor": "",
+   "meetings": [
+    {
+     "days": [
+      "M",
+      "W"
+     ],
+     "start": "10:00",
+     "stop": "11:20",
+     "start_date": "2026-05-04",
+     "end_date": "2026-08-05"
+    }
+   ]
+  },
+  {
+   "course": "ENVE-4820",
+   "faculty": "Faculty of Engineering",
+   "department": null,
+   "title": "Laboratory",
+   "section": "51",
+   "full": false,
+   "credits": null,
+   "type": "LAB",
+   "mode": null,
+   "room": "",
+   "professor": "",
+   "meetings": [
+    {
+     "days": [
+      "W"
+     ],
+     "start": "14:30",
+     "stop": "16:20",
+     "start_date": "2026-05-04",
+     "end_date": "2026-08-05"
+    }
+   ]
+  },
+  {
+   "course": "ELEC-3030",
+   "faculty": "Faculty of Engineering",
+   "department": null,
+   "title": "Physical Electronics",
+   "section": "1",
+   "full": false,
+   "credits": 3.0,
+   "type": "LEC",
+   "mode": null,
+   "room": "",
+   "professor": "",
+   "meetings": [
+    {
+     "days": [
+      "T",
+      "TH"
+     ],
+     "start": "11:30",
+     "stop": "12:50",
+     "start_date": "2026-05-04",
+     "end_date": "2026-08-05"
+    }
+   ]
+  },
+  {
+   "course": "ELEC-3240",
+   "faculty": "Faculty of Engineering",
+   "department": null,
+   "title": "Control Systems I",
+   "section": "1",
+   "full": false,
+   "credits": 3.0,
+   "type": "LEC",
+   "mode": null,
+   "room": "",
+   "professor": "",
+   "meetings": [
+    {
+     "days": [
+      "M",
+      "W"
+     ],
+     "start": "11:30",
+     "stop": "12:50",
+     "start_date": "2026-05-04",
+     "end_date": "2026-08-05"
+    }
+   ]
+  },
+  {
+   "course": "ELEC-3240",
+   "faculty": "Faculty of Engineering",
+   "department": null,
+   "title": "Laboratory",
+   "section": "51",
+   "full": false,
+   "credits": null,
+   "type": "LAB",
+   "mode": null,
+   "room": "",
+   "professor": "",
+   "meetings": [],
+   "problem": "2 start times, 1 stop times, dates [1, 1]"
+  },
+  {
+   "course": "ELEC-3240",
+   "faculty": "Faculty of Engineering",
+   "department": null,
+   "title": "Laboratory",
+   "section": "52",
+   "full": false,
+   "credits": null,
+   "type": "LAB",
+   "mode": null,
+   "room": "",
+   "professor": "",
+   "meetings": [
+    {
+     "days": [
+      "TH"
+     ],
+     "start": "13:00",
+     "stop": "15:50",
+     "start_date": "2026-05-04",
+     "end_date": "2026-08-05"
+    },
+    {
+     "days": [
+      "TH"
+     ],
+     "start": "13:00",
+     "stop": "15:50",
+     "start_date": "2026-05-04",
+     "end_date": "2026-08-05"
+    }
+   ]
+  },
+  {
+   "course": "ELEC-3270",
+   "faculty": "Faculty of Engineering",
+   "department": null,
+   "title": "Microprocessors",
+   "section": "1",
+   "full": false,
+   "credits": 3.0,
+   "type": "LEC",
+   "mode": null,
+   "room": "",
+   "professor": "",
+   "meetings": [
+    {
+     "days": [
+      "M",
+      "W"
+     ],
+     "start": "10:00",
+     "stop": "11:20",
+     "start_date": "2026-05-04",
+     "end_date": "2026-08-05"
+    }
+   ]
+  },
+  {
+   "course": "ELEC-3270",
+   "faculty": "Faculty of Engineering",
+   "department": null,
+   "title": "Laboratory",
+   "section": "51",
+   "full": false,
+   "credits": null,
+   "type": "LAB",
+   "mode": null,
+   "room": "",
+   "professor": "",
+   "meetings": [],
+   "problem": "3 start times, 2 stop times, dates [2, 2]"
+  },
+  {
+   "course": "ELEC-3290",
+   "faculty": "Faculty of Engineering",
+   "department": null,
+   "title": "Analog Communications",
+   "section": "1",
+   "full": true,
+   "credits": 3.0,
+   "type": "LEC",
+   "mode": null,
+   "room": "",
+   "professor": "",
+   "meetings": [
+    {
+     "days": [
+      "T",
+      "TH"
+     ],
+     "start": "10:00",
+     "stop": "11:20",
+     "start_date": "2026-05-04",
+     "end_date": "2026-08-05"
+    }
+   ]
+  },
+  {
+   "course": "ELEC-4000B",
+   "faculty": "Faculty of Engineering",
+   "department": null,
+   "title": "Capstone Design Project",
+   "section": "1",
+   "full": false,
+   "credits": 3.0,
+   "type": "LEC",
+   "mode": null,
+   "room": "",
+   "professor": "",
+   "meetings": [
+    {
+     "days": [
+      "F"
+     ],
+     "start": "08:30",
+     "stop": "10:20",
+     "start_date": "2026-05-04",
+     "end_date": "2026-08-05"
+    }
+   ]
+  },
+  {
+   "course": "ELEC-4100",
+   "faculty": "Faculty of Engineering",
+   "department": null,
+   "title": "Industrial Control Systems",
+   "section": "60",
+   "full": false,
+   "credits": 3.0,
+   "type": "LEC",
+   "mode": null,
+   "room": "",
+   "professor": "",
+   "meetings": [
+    {
+     "days": [
+      "SA"
+     ],
+     "start": "13:30",
+     "stop": "16:20",
+     "start_date": "2026-05-04",
+     "end_date": "2026-08-05"
+    }
+   ]
+  },
+  {
+   "course": "ELEC-4100",
+   "faculty": "Faculty of Engineering",
+   "department": null,
+   "title": "Engineering Project Management",
+   "section": "61",
+   "full": false,
+   "credits": 3.0,
+   "type": "LEC",
+   "mode": null,
+   "room": "",
+   "professor": "",
+   "meetings": [
+    {
+     "days": [
+      "W"
+     ],
+     "start": "17:30",
+     "stop": "20:20",
+     "start_date": "2026-05-04",
+     "end_date": "2026-08-05"
+    }
+   ]
+  },
+  {
+   "course": "ELEC-4320",
+   "faculty": "Faculty of Engineering",
+   "department": null,
+   "title": "EM Waves & Radiating Systems",
+   "section": "1",
+   "full": false,
+   "credits": 3.0,
+   "type": "LEC",
+   "mode": null,
+   "room": "",
+   "professor": "",
+   "meetings": [
+    {
+     "days": [
+      "M",
+      "W"
+     ],
+     "start": "10:00",
+     "stop": "11:20",
+     "start_date": "2026-05-04",
+     "end_date": "2026-08-05"
+    }
+   ]
+  },
+  {
+   "course": "ELEC-4320",
+   "faculty": "Faculty of Engineering",
+   "department": null,
+   "title": "Laboratory",
+   "section": "51",
+   "full": false,
+   "credits": null,
+   "type": "LAB",
+   "mode": null,
+   "room": "",
+   "professor": "",
+   "meetings": [],
+   "problem": "3 start times, 2 stop times, dates [2, 2]"
+  },
+  {
+   "course": "ELEC-4330",
+   "faculty": "Faculty of Engineering",
+   "department": null,
+   "title": "Digl Integrated Circuit Desgn",
+   "section": "1",
+   "full": false,
+   "credits": 3.0,
+   "type": "LEC",
+   "mode": null,
+   "room": "",
+   "professor": "",
+   "meetings": [
+    {
+     "days": [
+      "T",
+      "TH"
+     ],
+     "start": "14:30",
+     "stop": "15:50",
+     "start_date": "2026-05-04",
+     "end_date": "2026-08-05"
+    }
+   ]
+  },
+  {
+   "course": "ELEC-4330",
+   "faculty": "Faculty of Engineering",
+   "department": null,
+   "title": "Laboratory",
+   "section": "51",
+   "full": false,
+   "credits": null,
+   "type": "LAB",
+   "mode": null,
+   "room": "",
+   "professor": "",
+   "meetings": [
+    {
+     "days": [
+      "M"
+     ],
+     "start": "13:00",
+     "stop": "14:50",
+     "start_date": "2026-05-04",
+     "end_date": "2026-08-05"
+    }
+   ]
+  },
+  {
+   "course": "ELEC-4340",
+   "faculty": "Faculty of Engineering",
+   "department": null,
+   "title": "Automotive Electronics",
+   "section": "1",
+   "full": false,
+   "credits": 3.0,
+   "type": "LEC",
+   "mode": null,
+   "room": "",
+   "professor": "",
+   "meetings": [
+    {
+     "days": [
+      "M",
+      "W"
+     ],
+     "start": "11:30",
+     "stop": "12:50",
+     "start_date": "2026-05-04",
+     "end_date": "2026-08-05"
+    }
+   ]
+  },
+  {
+   "course": "ELEC-4340",
+   "faculty": "Faculty of Engineering",
+   "department": null,
+   "title": "Laboratory",
+   "section": "51",
+   "full": false,
+   "credits": null,
+   "type": "LAB",
+   "mode": null,
+   "room": "",
+   "professor": "",
+   "meetings": [
+    {
+     "days": [
+      "F"
+     ],
+     "start": "13:00",
+     "stop": "14:50",
+     "start_date": "2026-05-04",
+     "end_date": "2026-08-05"
+    }
+   ]
+  },
+  {
+   "course": "ELEC-4400",
+   "faculty": "Faculty of Engineering",
+   "department": null,
+   "title": "Wireless Communications",
+   "section": "1",
+   "full": false,
+   "credits": 3.0,
+   "type": "LEC",
+   "mode": null,
+   "room": "",
+   "professor": "",
+   "meetings": [
+    {
+     "days": [
+      "T",
+      "TH"
+     ],
+     "start": "16:00",
+     "stop": "17:20",
+     "start_date": "2026-05-04",
+     "end_date": "2026-08-05"
+    }
+   ]
+  },
+  {
+   "course": "ELEC-4400",
+   "faculty": "Faculty of Engineering",
+   "department": null,
+   "title": "Laboratory",
+   "section": "51",
+   "full": false,
+   "credits": null,
+   "type": "LAB",
+   "mode": null,
+   "room": "",
+   "professor": "",
+   "meetings": [
+    {
+     "days": [
+      "W"
+     ],
+     "start": "16:00",
+     "stop": "17:50",
+     "start_date": "2026-05-04",
+     "end_date": "2026-08-05"
+    }
+   ]
+  },
+  {
+   "course": "ELEC-4470",
+   "faculty": "Faculty of Engineering",
+   "department": null,
+   "title": "Computer Networks Security",
+   "section": "1",
+   "full": false,
+   "credits": 3.0,
+   "type": "LEC",
+   "mode": null,
+   "room": "",
+   "professor": "",
+   "meetings": [
+    {
+     "days": [
+      "T",
+      "TH"
+     ],
+     "start": "11:30",
+     "stop": "12:50",
+     "start_date": "2026-05-04",
+     "end_date": "2026-08-05"
+    }
+   ]
+  },
+  {
+   "course": "ELEC-4470",
+   "faculty": "Faculty of Engineering",
+   "department": null,
+   "title": "Laboratory",
+   "section": "51",
+   "full": false,
+   "credits": null,
+   "type": "LAB",
+   "mode": null,
+   "room": "",
+   "professor": "",
+   "meetings": [
+    {
+     "days": [
+      "T",
+      "TH"
+     ],
+     "start": "08:30",
+     "stop": "09:50",
+     "start_date": "2026-05-04",
+     "end_date": "2026-08-05"
+    }
+   ]
+  },
+  {
+   "course": "ELEC-4490",
+   "faculty": "Faculty of Engineering",
+   "department": null,
+   "title": "Sensor and Vision Systems",
+   "section": "60",
+   "full": false,
+   "credits": 3.0,
+   "type": "LEC",
+   "mode": null,
+   "room": "",
+   "professor": "",
+   "meetings": [
+    {
+     "days": [
+      "F"
+     ],
+     "start": "17:30",
+     "stop": "20:20",
+     "start_date": "2026-05-04",
+     "end_date": "2026-08-05"
+    },
+    {
+     "days": [
+      "F"
+     ],
+     "start": "17:30",
+     "stop": "20:20",
+     "start_date": "2026-05-04",
+     "end_date": "2026-08-05"
+    }
+   ]
+  },
+  {
+   "course": "ELEC-4600",
+   "faculty": "Faculty of Engineering",
+   "department": null,
+   "title": "Power Systems II",
+   "section": "1",
+   "full": false,
+   "credits": 3.0,
+   "type": "LEC",
+   "mode": null,
+   "room": "",
+   "professor": "",
+   "meetings": [],
+   "problem": "3 start times, 2 stop times, dates [2, 2]"
+  },
+  {
+   "course": "ELEC-4600",
+   "faculty": "Faculty of Engineering",
+   "department": null,
+   "title": "Laboratory",
+   "section": "51",
+   "full": false,
+   "credits": null,
+   "type": "LAB",
+   "mode": null,
+   "room": "",
+   "professor": "",
+   "meetings": [],
+   "problem": "3 start times, 2 stop times, dates [2, 2]"
+  },
+  {
+   "course": "GENG-1101",
+   "faculty": "Faculty of Engineering",
+   "department": null,
+   "title": "Engineering 1",
+   "section": "1",
+   "full": false,
+   "credits": 3.0,
+   "type": "LEC",
+   "mode": null,
+   "room": "",
+   "professor": "",
+   "meetings": [
+    {
+     "days": [
+      "T",
+      "TH"
+     ],
+     "start": "11:30",
+     "stop": "12:50",
+     "start_date": "2026-05-04",
+     "end_date": "2026-08-05"
+    }
+   ]
+  },
+  {
+   "course": "GENG-1101",
+   "faculty": "Faculty of Engineering",
+   "department": null,
+   "title": "Laboratory",
+   "section": "51",
+   "full": false,
+   "credits": null,
+   "type": "LAB",
+   "mode": null,
+   "room": "",
+   "professor": "",
+   "meetings": [
+    {
+     "days": [
+      "W"
+     ],
+     "start": "14:30",
+     "stop": "15:50",
+     "start_date": "2026-05-04",
+     "end_date": "2026-08-05"
+    }
+   ]
+  },
+  {
+   "course": "GENG-1110",
+   "faculty": "Faculty of Engineering",
+   "department": null,
+   "title": "Engineering Mechanics I",
+   "section": "1",
+   "full": false,
+   "credits": 3.0,
+   "type": "LEC",
+   "mode": null,
+   "room": "",
+   "professor": "",
+   "meetings": [
+    {
+     "days": [
+      "T",
+      "TH"
+     ],
+     "start": "16:00",
+     "stop": "17:20",
+     "start_date": "2026-05-04",
+     "end_date": "2026-08-05"
+    }
+   ]
+  },
+  {
+   "course": "GENG-1110",
+   "faculty": "Faculty of Engineering",
+   "department": null,
+   "title": "Laboratory",
+   "section": "51",
+   "full": false,
+   "credits": null,
+   "type": "LAB",
+   "mode": null,
+   "room": "",
+   "professor": "",
+   "meetings": [
+    {
+     "days": [
+      "F"
+     ],
+     "start": "09:30",
+     "stop": "11:20",
+     "start_date": "2026-05-04",
+     "end_date": "2026-08-05"
+    }
+   ]
+  },
+  {
+   "course": "GENG-1201",
+   "faculty": "Faculty of Engineering",
+   "department": null,
+   "title": "Cornerstone Design",
+   "section": "1",
+   "full": false,
+   "credits": 3.0,
+   "type": "LEC",
+   "mode": null,
+   "room": "",
+   "professor": "",
+   "meetings": [
+    {
+     "days": [
+      "W"
+     ],
+     "start": "10:00",
+     "stop": "12:50",
+     "start_date": "2026-05-04",
+     "end_date": "2026-08-05"
+    }
+   ]
+  },
+  {
+   "course": "GENG-1201",
+   "faculty": "Faculty of Engineering",
+   "department": null,
+   "title": "Laboratory",
+   "section": "51",
+   "full": false,
+   "credits": null,
+   "type": "LAB",
+   "mode": null,
+   "room": "",
+   "professor": "",
+   "meetings": [
+    {
+     "days": [
+      "W"
+     ],
+     "start": "13:00",
+     "stop": "14:20",
+     "start_date": "2026-05-04",
+     "end_date": "2026-08-05"
+    }
+   ]
+  },
+  {
+   "course": "GENG-1202",
+   "faculty": "Faculty of Engineering",
+   "department": null,
+   "title": "Intro Electrical /Computer Eng",
+   "section": "1",
+   "full": false,
+   "credits": 3.0,
+   "type": "LEC",
+   "mode": null,
+   "room": "",
+   "professor": "",
+   "meetings": [
+    {
+     "days": [
+      "M"
+     ],
+     "start": "10:00",
+     "stop": "12:50",
+     "start_date": "2026-05-04",
+     "end_date": "2026-08-05"
+    }
+   ]
+  },
+  {
+   "course": "GENG-1202",
+   "faculty": "Faculty of Engineering",
+   "department": null,
+   "title": "Laboratory",
+   "section": "51",
+   "full": false,
+   "credits": null,
+   "type": "LAB",
+   "mode": null,
+   "room": "",
+   "professor": "",
+   "meetings": [
+    {
+     "days": [
+      "M"
+     ],
+     "start": "13:00",
+     "stop": "15:50",
+     "start_date": "2026-05-04",
+     "end_date": "2026-08-05"
+    }
+   ]
+  },
+  {
+   "course": "GENG-2180",
+   "faculty": "Faculty of Engineering",
+   "department": null,
+   "title": "Mechanics of Deformable Bodies",
+   "section": "1",
+   "full": false,
+   "credits": 3.0,
+   "type": "LEC",
+   "mode": null,
+   "room": "",
+   "professor": "",
+   "meetings": [
+    {
+     "days": [
+      "T",
+      "TH"
+     ],
+     "start": "15:30",
+     "stop": "16:50",
+     "start_date": "2026-05-04",
+     "end_date": "2026-08-05"
+    }
+   ]
+  },
+  {
+   "course": "GENG-2180",
+   "faculty": "Faculty of Engineering",
+   "department": null,
+   "title": "Laboratory",
+   "section": "51",
+   "full": false,
+   "credits": null,
+   "type": "LAB",
+   "mode": null,
+   "room": "",
+   "professor": "",
+   "meetings": [
+    {
+     "days": [
+      "F"
+     ],
+     "start": "12:00",
+     "stop": "14:50",
+     "start_date": "2026-05-04",
+     "end_date": "2026-08-05"
+    }
+   ]
+  },
+  {
+   "course": "GENG-2980",
+   "faculty": "Faculty of Engineering",
+   "department": null,
+   "title": "Work Term I",
+   "section": "1",
+   "full": true,
+   "credits": 3.0,
+   "type": "LEC",
+   "mode": null,
+   "room": "",
+   "professor": "",
+   "meetings": []
+  },
+  {
+   "course": "GENG-3201",
+   "faculty": "Faculty of Engineering",
+   "department": null,
+   "title": "Engineering Design III",
+   "section": "1",
+   "full": false,
+   "credits": 3.0,
+   "type": "LEC",
+   "mode": null,
+   "room": "",
+   "professor": "",
+   "meetings": [
+    {
+     "days": [
+      "T",
+      "TH"
+     ],
+     "start": "11:30",
+     "stop": "12:50",
+     "start_date": "2026-05-04",
+     "end_date": "2026-08-05"
+    }
+   ]
+  },
+  {
+   "course": "GENG-3980",
+   "faculty": "Faculty of Engineering",
+   "department": null,
+   "title": "Work Term II",
+   "section": "1",
+   "full": false,
+   "credits": 3.0,
+   "type": "LEC",
+   "mode": null,
+   "room": "",
+   "professor": "",
+   "meetings": []
+  },
+  {
+   "course": "GENG-4210",
+   "faculty": "Faculty of Engineering",
+   "department": null,
+   "title": "Engineering & Society",
+   "section": "1",
+   "full": true,
+   "credits": 3.0,
+   "type": "LEC",
+   "mode": null,
+   "room": "",
+   "professor": "",
+   "meetings": [
+    {
+     "days": [
+      "T",
+      "TH"
+     ],
+     "start": "13:00",
+     "stop": "14:20",
+     "start_date": "2026-05-04",
+     "end_date": "2026-08-05"
+    }
+   ]
+  },
+  {
+   "course": "GENG-4210",
+   "faculty": "Faculty of Engineering",
+   "department": null,
+   "title": "Engineering & Society",
+   "section": "2",
+   "full": false,
+   "credits": 3.0,
+   "type": "LEC",
+   "mode": null,
+   "room": "",
+   "professor": "",
+   "meetings": [
+    {
+     "days": [
+      "T",
+      "TH"
+     ],
+     "start": "13:00",
+     "stop": "14:20",
+     "start_date": "2026-05-04",
+     "end_date": "2026-08-05"
+    }
+   ]
+  },
+  {
+   "course": "GENG-4600",
+   "faculty": "Faculty of Engineering",
+   "department": null,
+   "title": "Introduction to Robotics",
+   "section": "60",
+   "full": false,
+   "credits": 3.0,
+   "type": "LEC",
+   "mode": null,
+   "room": "",
+   "professor": "",
+   "meetings": [
+    {
+     "days": [
+      "SA"
+     ],
+     "start": "09:00",
+     "stop": "11:50",
+     "start_date": "2026-05-04",
+     "end_date": "2026-08-05"
+    }
+   ]
+  },
+  {
+   "course": "GENG-4800",
+   "faculty": "Faculty of Engineering",
+   "department": null,
+   "title": "Capstone Mechatronics",
+   "section": "60",
+   "full": false,
+   "credits": 3.0,
+   "type": "LEC",
+   "mode": null,
+   "room": "",
+   "professor": "",
+   "meetings": [
+    {
+     "days": [
+      "M"
+     ],
+     "start": "17:30",
+     "stop": "20:20",
+     "start_date": "2026-05-04",
+     "end_date": "2026-08-05"
+    }
+   ]
+  },
+  {
+   "course": "GENG-4980",
+   "faculty": "Faculty of Engineering",
+   "department": null,
+   "title": "Work Term III",
+   "section": "1",
+   "full": false,
+   "credits": 3.0,
+   "type": "LEC",
+   "mode": null,
+   "room": "",
+   "professor": "",
+   "meetings": []
+  },
+  {
+   "course": "GENG-4980",
+   "faculty": "Faculty of Engineering",
+   "department": null,
+   "title": "Work Term III",
+   "section": "2",
+   "full": false,
+   "credits": 3.0,
+   "type": "LEC",
+   "mode": null,
+   "room": "",
+   "professor": "",
+   "meetings": []
+  },
+  {
+   "course": "INDE-3020",
+   "faculty": "Faculty of Engineering",
+   "department": "Mech, Auto, Materials Eng",
+   "title": "Health, Safety & Human Factors",
+   "section": "1",
+   "full": false,
+   "credits": 3.0,
+   "type": "LEC",
+   "mode": null,
+   "room": "",
+   "professor": "",
+   "meetings": [
+    {
+     "days": [
+      "M",
+      "W"
+     ],
+     "start": "11:30",
+     "stop": "12:50",
+     "start_date": "2026-05-04",
+     "end_date": "2026-08-05"
+    }
+   ]
+  },
+  {
+   "course": "INDE-3020",
+   "faculty": "Faculty of Engineering",
+   "department": "Mech, Auto, Materials Eng",
+   "title": "Laboratory",
+   "section": "51",
+   "full": false,
+   "credits": null,
+   "type": "LAB",
+   "mode": null,
+   "room": "",
+   "professor": "",
+   "meetings": [
+    {
+     "days": [
+      "TH"
+     ],
+     "start": "13:30",
+     "stop": "15:20",
+     "start_date": "2026-05-04",
+     "end_date": "2026-08-05"
+    },
+    {
+     "days": [
+      "TH"
+     ],
+     "start": "13:30",
+     "stop": "15:20",
+     "start_date": "2026-05-04",
+     "end_date": "2026-08-05"
+    }
+   ]
+  },
+  {
+   "course": "INDE-3110",
+   "faculty": "Faculty of Engineering",
+   "department": "Mech, Auto, Materials Eng",
+   "title": "Comp-Aided Des/Comp Aided Mfg",
+   "section": "1",
+   "full": false,
+   "credits": 3.0,
+   "type": "LEC",
+   "mode": null,
+   "room": "",
+   "professor": "",
+   "meetings": [
+    {
+     "days": [
+      "T",
+      "TH"
+     ],
+     "start": "10:00",
+     "stop": "11:20",
+     "start_date": "2026-05-04",
+     "end_date": "2026-08-05"
+    },
+    {
+     "days": [
+      "T",
+      "TH"
+     ],
+     "start": "10:00",
+     "stop": "11:20",
+     "start_date": "2026-05-04",
+     "end_date": "2026-08-05"
+    }
+   ]
+  },
+  {
+   "course": "INDE-3110",
+   "faculty": "Faculty of Engineering",
+   "department": "Mech, Auto, Materials Eng",
+   "title": "Laboratory",
+   "section": "51",
+   "full": false,
+   "credits": null,
+   "type": "LAB",
+   "mode": null,
+   "room": "",
+   "professor": "",
+   "meetings": [
+    {
+     "days": [
+      "T"
+     ],
+     "start": "14:30",
+     "stop": "16:20",
+     "start_date": "2026-05-04",
+     "end_date": "2026-08-05"
+    }
+   ]
+  },
+  {
+   "course": "INDE-3270",
+   "faculty": "Faculty of Engineering",
+   "department": "Mech, Auto, Materials Eng",
+   "title": "Product Quality & Reliability",
+   "section": "1",
+   "full": false,
+   "credits": 3.0,
+   "type": "LEC",
+   "mode": null,
+   "room": "",
+   "professor": "",
+   "meetings": [
+    {
+     "days": [
+      "T",
+      "TH"
+     ],
+     "start": "11:30",
+     "stop": "12:50",
+     "start_date": "2026-05-04",
+     "end_date": "2026-08-05"
+    }
+   ]
+  },
+  {
+   "course": "INDE-3270",
+   "faculty": "Faculty of Engineering",
+   "department": "Mech, Auto, Materials Eng",
+   "title": "Laboratory",
+   "section": "51",
+   "full": false,
+   "credits": null,
+   "type": "LAB",
+   "mode": null,
+   "room": "",
+   "professor": "",
+   "meetings": [
+    {
+     "days": [
+      "W"
+     ],
+     "start": "14:30",
+     "stop": "16:20",
+     "start_date": "2026-05-04",
+     "end_date": "2026-08-05"
+    }
+   ]
+  },
+  {
+   "course": "INDE-3910",
+   "faculty": "Faculty of Engineering",
+   "department": "Mech, Auto, Materials Eng",
+   "title": "Supply Chain Engineering",
+   "section": "1",
+   "full": false,
+   "credits": 3.0,
+   "type": "LEC",
+   "mode": null,
+   "room": "",
+   "professor": "",
+   "meetings": [
+    {
+     "days": [
+      "M",
+      "W"
+     ],
+     "start": "10:00",
+     "stop": "11:20",
+     "start_date": "2026-05-04",
+     "end_date": "2026-08-05"
+    }
+   ]
+  },
+  {
+   "course": "INDE-3910",
+   "faculty": "Faculty of Engineering",
+   "department": "Mech, Auto, Materials Eng",
+   "title": "Laboratory",
+   "section": "51",
+   "full": false,
+   "credits": null,
+   "type": "LAB",
+   "mode": null,
+   "room": "",
+   "professor": "",
+   "meetings": [
+    {
+     "days": [
+      "M"
+     ],
+     "start": "14:00",
+     "stop": "15:50",
+     "start_date": "2026-05-04",
+     "end_date": "2026-08-05"
+    }
+   ]
+  },
+  {
+   "course": "INDE-4000B",
+   "faculty": "Faculty of Engineering",
+   "department": "Mech, Auto, Materials Eng",
+   "title": "Capstone Indl Design Projects",
+   "section": "1",
+   "full": false,
+   "credits": 3.0,
+   "type": "LEC",
+   "mode": null,
+   "room": "",
+   "professor": "",
+   "meetings": [
+    {
+     "days": [
+      "F"
+     ],
+     "start": "08:30",
+     "stop": "10:20",
+     "start_date": "2026-05-04",
+     "end_date": "2026-08-05"
+    }
+   ]
+  },
+  {
+   "course": "INDE-4000B",
+   "faculty": "Faculty of Engineering",
+   "department": "Mech, Auto, Materials Eng",
+   "title": "Laboratory",
+   "section": "51",
+   "full": false,
+   "credits": null,
+   "type": "LAB",
+   "mode": null,
+   "room": "",
+   "professor": "",
+   "meetings": [
+    {
+     "days": [
+      "F"
+     ],
+     "start": "13:00",
+     "stop": "17:00",
+     "start_date": "2026-05-04",
+     "end_date": "2026-08-05"
+    }
+   ]
+  },
+  {
+   "course": "INDE-4120",
+   "faculty": "Faculty of Engineering",
+   "department": "Mech, Auto, Materials Eng",
+   "title": "Operations Research II",
+   "section": "1",
+   "full": false,
+   "credits": 3.0,
+   "type": "LEC",
+   "mode": null,
+   "room": "",
+   "professor": "",
+   "meetings": [
+    {
+     "days": [
+      "M",
+      "W"
+     ],
+     "start": "11:30",
+     "stop": "12:50",
+     "start_date": "2026-05-04",
+     "end_date": "2026-08-05"
+    }
+   ]
+  },
+  {
+   "course": "INDE-4120",
+   "faculty": "Faculty of Engineering",
+   "department": "Mech, Auto, Materials Eng",
+   "title": "Laboratory",
+   "section": "51",
+   "full": false,
+   "credits": null,
+   "type": "LAB",
+   "mode": null,
+   "room": "",
+   "professor": "",
+   "meetings": [
+    {
+     "days": [
+      "TH"
+     ],
+     "start": "14:30",
+     "stop": "16:20",
+     "start_date": "2026-05-04",
+     "end_date": "2026-08-05"
+    }
+   ]
+  },
+  {
+   "course": "INDE-4350",
+   "faculty": "Faculty of Engineering",
+   "department": "Mech, Auto, Materials Eng",
+   "title": "DOE Techniques for Mfg",
+   "section": "1",
+   "full": false,
+   "credits": 3.0,
+   "type": "LEC",
+   "mode": null,
+   "room": "",
+   "professor": "",
+   "meetings": [
+    {
+     "days": [
+      "T"
+     ],
+     "start": "10:00",
+     "stop": "12:50",
+     "start_date": "2026-05-04",
+     "end_date": "2026-08-05"
+    }
+   ]
+  },
+  {
+   "course": "INDE-4350",
+   "faculty": "Faculty of Engineering",
+   "department": "Mech, Auto, Materials Eng",
+   "title": "Laboratory",
+   "section": "51",
+   "full": false,
+   "credits": null,
+   "type": "LAB",
+   "mode": null,
+   "room": "",
+   "professor": "",
+   "meetings": [
+    {
+     "days": [
+      "W"
+     ],
+     "start": "13:00",
+     "stop": "14:50",
+     "start_date": "2026-05-04",
+     "end_date": "2026-08-05"
+    }
+   ]
+  },
+  {
+   "course": "MECH-3215",
+   "faculty": "Faculty of Engineering",
+   "department": "Mech, Auto, Materials Eng",
+   "title": "Mechanical Vibrations",
+   "section": "1",
+   "full": false,
+   "credits": 3.0,
+   "type": "LEC",
+   "mode": null,
+   "room": "",
+   "professor": "",
+   "meetings": [
+    {
+     "days": [
+      "T",
+      "TH"
+     ],
+     "start": "11:30",
+     "stop": "12:50",
+     "start_date": "2026-05-04",
+     "end_date": "2026-08-05"
+    }
+   ]
+  },
+  {
+   "course": "MECH-3215",
+   "faculty": "Faculty of Engineering",
+   "department": "Mech, Auto, Materials Eng",
+   "title": "Laboratory",
+   "section": "51",
+   "full": false,
+   "credits": null,
+   "type": "LAB",
+   "mode": null,
+   "room": "",
+   "professor": "",
+   "meetings": [
+    {
+     "days": [
+      "T"
+     ],
+     "start": "15:00",
+     "stop": "15:50",
+     "start_date": "2026-05-04",
+     "end_date": "2026-08-05"
+    }
+   ]
+  },
+  {
+   "course": "MECH-3217",
+   "faculty": "Faculty of Engineering",
+   "department": "Mech, Auto, Materials Eng",
+   "title": "Applied Thermodynamics",
+   "section": "1",
+   "full": true,
+   "credits": 3.0,
+   "type": "LEC",
+   "mode": null,
+   "room": "",
+   "professor": "",
+   "meetings": [
+    {
+     "days": [
+      "T",
+      "TH"
+     ],
+     "start": "10:00",
+     "stop": "11:20",
+     "start_date": "2026-05-04",
+     "end_date": "2026-08-05"
+    }
+   ]
+  },
+  {
+   "course": "MECH-3217",
+   "faculty": "Faculty of Engineering",
+   "department": "Mech, Auto, Materials Eng",
+   "title": "Applied Thermodynamics",
+   "section": "2",
+   "full": false,
+   "credits": 3.0,
+   "type": "LEC",
+   "mode": null,
+   "room": "",
+   "professor": "",
+   "meetings": [
+    {
+     "days": [
+      "T",
+      "TH"
+     ],
+     "start": "10:00",
+     "stop": "11:20",
+     "start_date": "2026-05-04",
+     "end_date": "2026-08-05"
+    }
+   ]
+  },
+  {
+   "course": "MECH-3217",
+   "faculty": "Faculty of Engineering",
+   "department": "Mech, Auto, Materials Eng",
+   "title": "Laboratory",
+   "section": "51",
+   "full": false,
+   "credits": null,
+   "type": "LAB",
+   "mode": null,
+   "room": "",
+   "professor": "",
+   "meetings": [
+    {
+     "days": [
+      "F"
+     ],
+     "start": "13:30",
+     "stop": "15:20",
+     "start_date": "2026-05-04",
+     "end_date": "2026-08-05"
+    }
+   ]
+  },
+  {
+   "course": "MECH-3217",
+   "faculty": "Faculty of Engineering",
+   "department": "Mech, Auto, Materials Eng",
+   "title": "Laboratory",
+   "section": "52",
+   "full": true,
+   "credits": null,
+   "type": "LAB",
+   "mode": null,
+   "room": "",
+   "professor": "",
+   "meetings": [
+    {
+     "days": [
+      "F"
+     ],
+     "start": "09:30",
+     "stop": "11:20",
+     "start_date": "2026-05-04",
+     "end_date": "2026-08-05"
+    }
+   ]
+  },
+  {
+   "course": "MECH-3220",
+   "faculty": "Faculty of Engineering",
+   "department": "Mech, Auto, Materials Eng",
+   "title": "Fluid Mechanics II",
+   "section": "1",
+   "full": true,
+   "credits": 3.0,
+   "type": "LEC",
+   "mode": null,
+   "room": "",
+   "professor": "",
+   "meetings": [
+    {
+     "days": [
+      "M",
+      "W"
+     ],
+     "start": "10:00",
+     "stop": "11:20",
+     "start_date": "2026-05-04",
+     "end_date": "2026-08-05"
+    }
+   ]
+  },
+  {
+   "course": "MECH-3220",
+   "faculty": "Faculty of Engineering",
+   "department": "Mech, Auto, Materials Eng",
+   "title": "Fluid Mechanics II",
+   "section": "2",
+   "full": false,
+   "credits": 3.0,
+   "type": "LEC",
+   "mode": null,
+   "room": "",
+   "professor": "",
+   "meetings": [
+    {
+     "days": [
+      "M",
+      "W"
+     ],
+     "start": "10:00",
+     "stop": "11:20",
+     "start_date": "2026-05-04",
+     "end_date": "2026-08-05"
+    }
+   ]
+  },
+  {
+   "course": "MECH-3220",
+   "faculty": "Faculty of Engineering",
+   "department": "Mech, Auto, Materials Eng",
+   "title": "",
+   "section": "52",
+   "full": false,
+   "credits": null,
+   "type": "LAB",
+   "mode": null,
+   "room": "",
+   "professor": "",
+   "meetings": [
+    {
+     "days": [
+      "W"
+     ],
+     "start": "16:00",
+     "stop": "17:50",
+     "start_date": "2026-05-04",
+     "end_date": "2026-08-05"
+    },
+    {
+     "days": [
+      "TH"
+     ],
+     "start": "16:00",
+     "stop": "17:50",
+     "start_date": "2026-05-04",
+     "end_date": "2026-08-05"
+    }
+   ]
+  },
+  {
+   "course": "MECH-3221",
+   "faculty": "Faculty of Engineering",
+   "department": "Mech, Auto, Materials Eng",
+   "title": "Control Theory",
+   "section": "1",
+   "full": false,
+   "credits": 3.0,
+   "type": "LEC",
+   "mode": null,
+   "room": "",
+   "professor": "",
+   "meetings": [
+    {
+     "days": [
+      "T",
+      "TH"
+     ],
+     "start": "10:00",
+     "stop": "11:20",
+     "start_date": "2026-05-04",
+     "end_date": "2026-08-05"
+    }
+   ]
+  },
+  {
+   "course": "MECH-3221",
+   "faculty": "Faculty of Engineering",
+   "department": "Mech, Auto, Materials Eng",
+   "title": "Laboratory",
+   "section": "51",
+   "full": true,
+   "credits": null,
+   "type": "LAB",
+   "mode": null,
+   "room": "",
+   "professor": "",
+   "meetings": [],
+   "problem": "3 start times, 2 stop times, dates [2, 2]"
+  },
+  {
+   "course": "MECH-3221",
+   "faculty": "Faculty of Engineering",
+   "department": "Mech, Auto, Materials Eng",
+   "title": "Laboratory",
+   "section": "52",
+   "full": false,
+   "credits": null,
+   "type": "LAB",
+   "mode": null,
+   "room": "",
+   "professor": "",
+   "meetings": [],
+   "problem": "4 start times, 3 stop times, dates [3, 3]"
+  },
+  {
+   "course": "MECH-3228",
+   "faculty": "Faculty of Engineering",
+   "department": "Mech, Auto, Materials Eng",
+   "title": "Heat Transfer",
+   "section": "1",
+   "full": true,
+   "credits": 3.0,
+   "type": "LEC",
+   "mode": null,
+   "room": "",
+   "professor": "",
+   "meetings": [
+    {
+     "days": [
+      "M",
+      "W"
+     ],
+     "start": "08:30",
+     "stop": "09:50",
+     "start_date": "2026-05-04",
+     "end_date": "2026-08-05"
+    }
+   ]
+  },
+  {
+   "course": "MECH-3228",
+   "faculty": "Faculty of Engineering",
+   "department": "Mech, Auto, Materials Eng",
+   "title": "Heat Transfer",
+   "section": "2",
+   "full": false,
+   "credits": 3.0,
+   "type": "LEC",
+   "mode": null,
+   "room": "",
+   "professor": "",
+   "meetings": [
+    {
+     "days": [
+      "M",
+      "W"
+     ],
+     "start": "08:30",
+     "stop": "09:50",
+     "start_date": "2026-05-04",
+     "end_date": "2026-08-05"
+    }
+   ]
+  },
+  {
+   "course": "MECH-3228",
+   "faculty": "Faculty of Engineering",
+   "department": "Mech, Auto, Materials Eng",
+   "title": "Laboratory",
+   "section": "51",
+   "full": true,
+   "credits": null,
+   "type": "LAB",
+   "mode": null,
+   "room": "",
+   "professor": "",
+   "meetings": [
+    {
+     "days": [
+      "TH"
+     ],
+     "start": "16:00",
+     "stop": "17:50",
+     "start_date": "2026-05-04",
+     "end_date": "2026-08-05"
+    },
+    {
+     "days": [
+      "TH"
+     ],
+     "start": "16:00",
+     "stop": "17:50",
+     "start_date": "2026-05-04",
+     "end_date": "2026-08-05"
+    }
+   ]
+  },
+  {
+   "course": "MECH-3228",
+   "faculty": "Faculty of Engineering",
+   "department": "Mech, Auto, Materials Eng",
+   "title": "Laboratory",
+   "section": "52",
+   "full": false,
+   "credits": null,
+   "type": "LAB",
+   "mode": null,
+   "room": "",
+   "professor": "",
+   "meetings": [],
+   "problem": "4 start times, 3 stop times, dates [3, 3]"
+  },
+  {
+   "course": "MECH-3430",
+   "faculty": "Faculty of Engineering",
+   "department": "Mech, Auto, Materials Eng",
+   "title": "Laboratory",
+   "section": "51",
+   "full": false,
+   "credits": null,
+   "type": "LAB",
+   "mode": null,
+   "room": "",
+   "professor": "",
+   "meetings": [
+    {
+     "days": [
+      "M"
+     ],
+     "start": "11:30",
+     "stop": "14:20",
+     "start_date": "2026-05-04",
+     "end_date": "2026-08-05"
+    }
+   ]
+  },
+  {
+   "course": "MECH-3670",
+   "faculty": "Faculty of Engineering",
+   "department": "Mech, Auto, Materials Eng",
+   "title": "Aerospace Engg Fundamentals",
+   "section": "1",
+   "full": false,
+   "credits": 3.0,
+   "type": "LEC",
+   "mode": null,
+   "room": "",
+   "professor": "",
+   "meetings": [
+    {
+     "days": [
+      "M",
+      "W"
+     ],
+     "start": "11:30",
+     "stop": "12:50",
+     "start_date": "2026-05-04",
+     "end_date": "2026-08-05"
+    }
+   ]
+  },
+  {
+   "course": "MECH-3670",
+   "faculty": "Faculty of Engineering",
+   "department": "Mech, Auto, Materials Eng",
+   "title": "",
+   "section": "51",
+   "full": false,
+   "credits": null,
+   "type": "LAB",
+   "mode": null,
+   "room": "",
+   "professor": "",
+   "meetings": [
+    {
+     "days": [
+      "W"
+     ],
+     "start": "13:00",
+     "stop": "14:50",
+     "start_date": "2026-05-04",
+     "end_date": "2026-08-05"
+    }
+   ]
+  },
+  {
+   "course": "MECH-3830",
+   "faculty": "Faculty of Engineering",
+   "department": "Mech, Auto, Materials Eng",
+   "title": "Materials and Their Properties",
+   "section": "1",
+   "full": false,
+   "credits": 3.0,
+   "type": "LEC",
+   "mode": null,
+   "room": "",
+   "professor": "",
+   "meetings": [
+    {
+     "days": [
+      "M",
+      "W"
+     ],
+     "start": "11:30",
+     "stop": "12:50",
+     "start_date": "2026-05-04",
+     "end_date": "2026-08-05"
+    },
+    {
+     "days": [
+      "M"
+     ],
+     "start": "14:30",
+     "stop": "16:20",
+     "start_date": "2026-05-04",
+     "end_date": "2026-08-05"
+    }
+   ]
+  },
+  {
+   "course": "MECH-4200B",
+   "faculty": "Faculty of Engineering",
+   "department": "Mech, Auto, Materials Eng",
+   "title": "Capstone Design",
+   "section": "1",
+   "full": false,
+   "credits": 3.0,
+   "type": "LEC",
+   "mode": null,
+   "room": "",
+   "professor": "",
+   "meetings": [
+    {
+     "days": [
+      "F"
+     ],
+     "start": "08:30",
+     "stop": "10:20",
+     "start_date": "2026-05-04",
+     "end_date": "2026-08-05"
+    }
+   ]
+  },
+  {
+   "course": "MECH-4200B",
+   "faculty": "Faculty of Engineering",
+   "department": "Mech, Auto, Materials Eng",
+   "title": "Laboratory",
+   "section": "51",
+   "full": true,
+   "credits": null,
+   "type": "LAB",
+   "mode": null,
+   "room": "",
+   "professor": "",
+   "meetings": [
+    {
+     "days": [
+      "F"
+     ],
+     "start": "13:30",
+     "stop": "17:20",
+     "start_date": "2026-05-04",
+     "end_date": "2026-08-05"
+    }
+   ]
+  },
+  {
+   "course": "MECH-4200B",
+   "faculty": "Faculty of Engineering",
+   "department": "Mech, Auto, Materials Eng",
+   "title": "Laboratory",
+   "section": "52",
+   "full": true,
+   "credits": null,
+   "type": "LAB",
+   "mode": null,
+   "room": "",
+   "professor": "",
+   "meetings": [
+    {
+     "days": [
+      "F"
+     ],
+     "start": "13:30",
+     "stop": "17:20",
+     "start_date": "2026-05-04",
+     "end_date": "2026-08-05"
+    }
+   ]
+  },
+  {
+   "course": "MECH-4200B",
+   "faculty": "Faculty of Engineering",
+   "department": "Mech, Auto, Materials Eng",
+   "title": "Laboratory",
+   "section": "53",
+   "full": true,
+   "credits": null,
+   "type": "LAB",
+   "mode": null,
+   "room": "",
+   "professor": "",
+   "meetings": [
+    {
+     "days": [
+      "F"
+     ],
+     "start": "13:30",
+     "stop": "17:20",
+     "start_date": "2026-05-04",
+     "end_date": "2026-08-05"
+    }
+   ]
+  },
+  {
+   "course": "MECH-4200B",
+   "faculty": "Faculty of Engineering",
+   "department": "Mech, Auto, Materials Eng",
+   "title": "Laboratory",
+   "section": "54",
+   "full": true,
+   "credits": null,
+   "type": "LAB",
+   "mode": null,
+   "room": "",
+   "professor": "",
+   "meetings": [
+    {
+     "days": [
+      "F"
+     ],
+     "start": "13:30",
+     "stop": "17:20",
+     "start_date": "2026-05-04",
+     "end_date": "2026-08-05"
+    }
+   ]
+  },
+  {
+   "course": "MECH-4200B",
+   "faculty": "Faculty of Engineering",
+   "department": "Mech, Auto, Materials Eng",
+   "title": "Laboratory",
+   "section": "55",
+   "full": true,
+   "credits": null,
+   "type": "LAB",
+   "mode": null,
+   "room": "",
+   "professor": "",
+   "meetings": [
+    {
+     "days": [
+      "F"
+     ],
+     "start": "13:30",
+     "stop": "17:20",
+     "start_date": "2026-05-04",
+     "end_date": "2026-08-05"
+    }
+   ]
+  },
+  {
+   "course": "MECH-4200B",
+   "faculty": "Faculty of Engineering",
+   "department": "Mech, Auto, Materials Eng",
+   "title": "Laboratory",
+   "section": "56",
+   "full": false,
+   "credits": null,
+   "type": "LAB",
+   "mode": null,
+   "room": "",
+   "professor": "",
+   "meetings": [
+    {
+     "days": [
+      "F"
+     ],
+     "start": "13:30",
+     "stop": "17:20",
+     "start_date": "2026-05-04",
+     "end_date": "2026-08-05"
+    }
+   ]
+  },
+  {
+   "course": "MECH-4200B",
+   "faculty": "Faculty of Engineering",
+   "department": "Mech, Auto, Materials Eng",
+   "title": "Laboratory",
+   "section": "57",
+   "full": true,
+   "credits": null,
+   "type": "LAB",
+   "mode": null,
+   "room": "",
+   "professor": "",
+   "meetings": [
+    {
+     "days": [
+      "F"
+     ],
+     "start": "13:30",
+     "stop": "17:20",
+     "start_date": "2026-05-04",
+     "end_date": "2026-08-05"
+    }
+   ]
+  },
+  {
+   "course": "MECH-4200B",
+   "faculty": "Faculty of Engineering",
+   "department": "Mech, Auto, Materials Eng",
+   "title": "Laboratory",
+   "section": "58",
+   "full": true,
+   "credits": null,
+   "type": "LAB",
+   "mode": null,
+   "room": "",
+   "professor": "",
+   "meetings": [
+    {
+     "days": [
+      "F"
+     ],
+     "start": "13:30",
+     "stop": "17:20",
+     "start_date": "2026-05-04",
+     "end_date": "2026-08-05"
+    }
+   ]
+  },
+  {
+   "course": "MECH-4200B",
+   "faculty": "Faculty of Engineering",
+   "department": "Mech, Auto, Materials Eng",
+   "title": "Laboratory",
+   "section": "59",
+   "full": true,
+   "credits": null,
+   "type": "LAB",
+   "mode": null,
+   "room": "",
+   "professor": "",
+   "meetings": [
+    {
+     "days": [
+      "F"
+     ],
+     "start": "13:30",
+     "stop": "17:20",
+     "start_date": "2026-05-04",
+     "end_date": "2026-08-05"
+    }
+   ]
+  },
+  {
+   "course": "MECH-4200B",
+   "faculty": "Faculty of Engineering",
+   "department": "Mech, Auto, Materials Eng",
+   "title": "Laboratory",
+   "section": "60",
+   "full": false,
+   "credits": null,
+   "type": "LAB",
+   "mode": null,
+   "room": "",
+   "professor": "",
+   "meetings": [
+    {
+     "days": [
+      "F"
+     ],
+     "start": "13:30",
+     "stop": "17:20",
+     "start_date": "2026-05-04",
+     "end_date": "2026-08-05"
+    }
+   ]
+  },
+  {
+   "course": "MECH-4200B",
+   "faculty": "Faculty of Engineering",
+   "department": "Mech, Auto, Materials Eng",
+   "title": "Laboratory",
+   "section": "61",
+   "full": true,
+   "credits": null,
+   "type": "LAB",
+   "mode": null,
+   "room": "",
+   "professor": "",
+   "meetings": [
+    {
+     "days": [
+      "F"
+     ],
+     "start": "13:30",
+     "stop": "17:20",
+     "start_date": "2026-05-04",
+     "end_date": "2026-08-05"
+    }
+   ]
+  },
+  {
+   "course": "MECH-4200B",
+   "faculty": "Faculty of Engineering",
+   "department": "Mech, Auto, Materials Eng",
+   "title": "Laboratory",
+   "section": "62",
+   "full": true,
+   "credits": null,
+   "type": "LAB",
+   "mode": null,
+   "room": "",
+   "professor": "",
+   "meetings": [
+    {
+     "days": [
+      "F"
+     ],
+     "start": "13:30",
+     "stop": "17:20",
+     "start_date": "2026-05-04",
+     "end_date": "2026-08-05"
+    }
+   ]
+  },
+  {
+   "course": "MECH-4200B",
+   "faculty": "Faculty of Engineering",
+   "department": "Mech, Auto, Materials Eng",
+   "title": "Laboratory",
+   "section": "63",
+   "full": false,
+   "credits": null,
+   "type": "LAB",
+   "mode": null,
+   "room": "",
+   "professor": "",
+   "meetings": [
+    {
+     "days": [
+      "F"
+     ],
+     "start": "13:30",
+     "stop": "17:20",
+     "start_date": "2026-05-04",
+     "end_date": "2026-08-05"
+    }
+   ]
+  },
+  {
+   "course": "MECH-4200B",
+   "faculty": "Faculty of Engineering",
+   "department": "Mech, Auto, Materials Eng",
+   "title": "Laboratory",
+   "section": "64",
+   "full": true,
+   "credits": null,
+   "type": "LAB",
+   "mode": null,
+   "room": "",
+   "professor": "",
+   "meetings": [
+    {
+     "days": [
+      "F"
+     ],
+     "start": "13:30",
+     "stop": "17:20",
+     "start_date": "2026-05-04",
+     "end_date": "2026-08-05"
+    }
+   ]
+  },
+  {
+   "course": "MECH-4200B",
+   "faculty": "Faculty of Engineering",
+   "department": "Mech, Auto, Materials Eng",
+   "title": "Laboratory",
+   "section": "65",
+   "full": true,
+   "credits": null,
+   "type": "LAB",
+   "mode": null,
+   "room": "",
+   "professor": "",
+   "meetings": [
+    {
+     "days": [
+      "F"
+     ],
+     "start": "13:30",
+     "stop": "17:20",
+     "start_date": "2026-05-04",
+     "end_date": "2026-08-05"
+    }
+   ]
+  },
+  {
+   "course": "MECH-4200B",
+   "faculty": "Faculty of Engineering",
+   "department": "Mech, Auto, Materials Eng",
+   "title": "Laboratory",
+   "section": "66",
+   "full": false,
+   "credits": null,
+   "type": "LAB",
+   "mode": null,
+   "room": "",
+   "professor": "",
+   "meetings": [
+    {
+     "days": [
+      "F"
+     ],
+     "start": "13:30",
+     "stop": "17:20",
+     "start_date": "2026-05-04",
+     "end_date": "2026-08-05"
+    }
+   ]
+  },
+  {
+   "course": "MECH-4200B",
+   "faculty": "Faculty of Engineering",
+   "department": "Mech, Auto, Materials Eng",
+   "title": "Laboratory",
+   "section": "67",
+   "full": false,
+   "credits": null,
+   "type": "LAB",
+   "mode": null,
+   "room": "",
+   "professor": "",
+   "meetings": [
+    {
+     "days": [
+      "F"
+     ],
+     "start": "13:30",
+     "stop": "17:20",
+     "start_date": "2026-05-04",
+     "end_date": "2026-08-05"
+    }
+   ]
+  },
+  {
+   "course": "MECH-4200B",
+   "faculty": "Faculty of Engineering",
+   "department": "Mech, Auto, Materials Eng",
+   "title": "Laboratory",
+   "section": "68",
+   "full": true,
+   "credits": null,
+   "type": "LAB",
+   "mode": null,
+   "room": "",
+   "professor": "",
+   "meetings": [
+    {
+     "days": [
+      "F"
+     ],
+     "start": "13:30",
+     "stop": "17:20",
+     "start_date": "2026-05-04",
+     "end_date": "2026-08-05"
+    }
+   ]
+  },
+  {
+   "course": "MECH-4212",
+   "faculty": "Faculty of Engineering",
+   "department": "Mech, Auto, Materials Eng",
+   "title": "Mechatronics",
+   "section": "1",
+   "full": false,
+   "credits": 3.0,
+   "type": "LEC",
+   "mode": null,
+   "room": "",
+   "professor": "",
+   "meetings": [
+    {
+     "days": [
+      "W"
+     ],
+     "start": "12:30",
+     "stop": "14:20",
+     "start_date": "2026-05-04",
+     "end_date": "2026-08-05"
+    }
+   ]
+  },
+  {
+   "course": "MECH-4228",
+   "faculty": "Faculty of Engineering",
+   "department": "Mech, Auto, Materials Eng",
+   "title": "Sustainability in Engineering",
+   "section": "1",
+   "full": false,
+   "credits": 3.0,
+   "type": "LEC",
+   "mode": null,
+   "room": "",
+   "professor": "",
+   "meetings": [
+    {
+     "days": [
+      "M"
+     ],
+     "start": "11:30",
+     "stop": "12:20",
+     "start_date": "2026-05-04",
+     "end_date": "2026-08-05"
+    },
+    {
+     "days": [
+      "W",
+      "F"
+     ],
+     "start": "11:30",
+     "stop": "12:20",
+     "start_date": "2026-05-04",
+     "end_date": "2026-08-05"
+    }
+   ]
+  },
+  {
+   "course": "MECH-4228",
+   "faculty": "Faculty of Engineering",
+   "department": "Mech, Auto, Materials Eng",
+   "title": "Laboratory",
+   "section": "51",
+   "full": false,
+   "credits": null,
+   "type": "LAB",
+   "mode": null,
+   "room": "",
+   "professor": "",
+   "meetings": [
+    {
+     "days": [
+      "M"
+     ],
+     "start": "12:30",
+     "stop": "14:20",
+     "start_date": "2026-05-04",
+     "end_date": "2026-08-05"
+    }
+   ]
+  },
+  {
+   "course": "MECH-4240",
+   "faculty": "Faculty of Engineering",
+   "department": "Mech, Auto, Materials Eng",
+   "title": "Welding Engineering",
+   "section": "6",
+   "full": false,
+   "credits": 3.0,
+   "type": "LEC",
+   "mode": null,
+   "room": "",
+   "professor": "",
+   "meetings": [
+    {
+     "days": [
+      "M",
+      "W"
+     ],
+     "start": "10:00",
+     "stop": "11:20",
+     "start_date": "2026-05-04",
+     "end_date": "2026-08-05"
+    },
+    {
+     "days": [
+      "T"
+     ],
+     "start": "16:00",
+     "stop": "16:50",
+     "start_date": "2026-05-04",
+     "end_date": "2026-08-05"
+    }
+   ]
+  },
+  {
+   "course": "MECH-4240",
+   "faculty": "Faculty of Engineering",
+   "department": "Mech, Auto, Materials Eng",
+   "title": "Biomedical Instrumentation",
+   "section": "61",
+   "full": false,
+   "credits": 3.0,
+   "type": "LEC",
+   "mode": null,
+   "room": "",
+   "professor": "",
+   "meetings": [
+    {
+     "days": [
+      "W"
+     ],
+     "start": "13:00",
+     "stop": "15:50",
+     "start_date": "2026-05-04",
+     "end_date": "2026-08-05"
+    }
+   ]
+  },
+  {
+   "course": "MECH-4240",
+   "faculty": "Faculty of Engineering",
+   "department": "Mech, Auto, Materials Eng",
+   "title": "Fundamentals/Electro-Mech Sys.",
+   "section": "7",
+   "full": false,
+   "credits": 3.0,
+   "type": "LEC",
+   "mode": null,
+   "room": "",
+   "professor": "",
+   "meetings": [
+    {
+     "days": [
+      "M"
+     ],
+     "start": "17:30",
+     "stop": "20:20",
+     "start_date": "2026-05-04",
+     "end_date": "2026-08-05"
+    },
+    {
+     "days": [
+      "M"
+     ],
+     "start": "17:30",
+     "stop": "20:20",
+     "start_date": "2026-05-04",
+     "end_date": "2026-08-05"
+    }
+   ]
+  },
+  {
+   "course": "MECH-4240",
+   "faculty": "Faculty of Engineering",
+   "department": "Mech, Auto, Materials Eng",
+   "title": "Materials and their Properties",
+   "section": "9",
+   "full": false,
+   "credits": 3.0,
+   "type": "LEC",
+   "mode": null,
+   "room": "",
+   "professor": "",
+   "meetings": [
+    {
+     "days": [
+      "M",
+      "W"
+     ],
+     "start": "11:30",
+     "stop": "12:50",
+     "start_date": "2026-05-04",
+     "end_date": "2026-08-05"
+    },
+    {
+     "days": [
+      "M"
+     ],
+     "start": "14:30",
+     "stop": "16:20",
+     "start_date": "2026-05-04",
+     "end_date": "2026-08-05"
+    }
+   ]
+  },
+  {
+   "course": "MECH-4241",
+   "faculty": "Faculty of Engineering",
+   "department": "Mech, Auto, Materials Eng",
+   "title": "Life Cycle Thinking for Engine",
+   "section": "1",
+   "full": true,
+   "credits": 3.0,
+   "type": "LEC",
+   "mode": null,
+   "room": "",
+   "professor": "",
+   "meetings": [
+    {
+     "days": [
+      "T",
+      "TH"
+     ],
+     "start": "11:30",
+     "stop": "12:50",
+     "start_date": "2026-05-04",
+     "end_date": "2026-08-05"
+    }
+   ]
+  },
+  {
+   "course": "MECH-4255",
+   "faculty": "Faculty of Engineering",
+   "department": "Mech, Auto, Materials Eng",
+   "title": "Envl Effects/Control of Noise",
+   "section": "1",
+   "full": false,
+   "credits": 3.0,
+   "type": "LEC",
+   "mode": null,
+   "room": "",
+   "professor": "",
+   "meetings": [
+    {
+     "days": [
+      "M",
+      "W"
+     ],
+     "start": "14:30",
+     "stop": "15:50",
+     "start_date": "2026-05-04",
+     "end_date": "2026-08-05"
+    }
+   ]
+  },
+  {
+   "course": "MECH-4255",
+   "faculty": "Faculty of Engineering",
+   "department": "Mech, Auto, Materials Eng",
+   "title": "Laboratory",
+   "section": "51",
+   "full": false,
+   "credits": null,
+   "type": "LAB",
+   "mode": null,
+   "room": "",
+   "professor": "",
+   "meetings": [
+    {
+     "days": [
+      "M"
+     ],
+     "start": "16:00",
+     "stop": "16:50",
+     "start_date": "2026-05-04",
+     "end_date": "2026-08-05"
+    }
+   ]
+  },
+  {
+   "course": "MECH-4258",
+   "faculty": "Faculty of Engineering",
+   "department": "Mech, Auto, Materials Eng",
+   "title": "Computational Fluid Dynamics",
+   "section": "1",
+   "full": false,
+   "credits": 3.0,
+   "type": "LEC",
+   "mode": null,
+   "room": "",
+   "professor": "",
+   "meetings": [
+    {
+     "days": [
+      "T",
+      "TH"
+     ],
+     "start": "09:00",
+     "stop": "09:50",
+     "start_date": "2026-05-04",
+     "end_date": "2026-08-05"
+    }
+   ]
+  },
+  {
+   "course": "MECH-4258",
+   "faculty": "Faculty of Engineering",
+   "department": "Mech, Auto, Materials Eng",
+   "title": "Laboratory",
+   "section": "51",
+   "full": false,
+   "credits": null,
+   "type": "LAB",
+   "mode": null,
+   "room": "",
+   "professor": "",
+   "meetings": [
+    {
+     "days": [
+      "F"
+     ],
+     "start": "11:30",
+     "stop": "12:50",
+     "start_date": "2026-05-04",
+     "end_date": "2026-08-05"
+    },
+    {
+     "days": [
+      "TH"
+     ],
+     "start": "14:30",
+     "stop": "15:50",
+     "start_date": "2026-05-04",
+     "end_date": "2026-08-05"
+    }
+   ]
+  },
+  {
+   "course": "MECH-4259",
+   "faculty": "Faculty of Engineering",
+   "department": "Mech, Auto, Materials Eng",
+   "title": "Computer Aided Engg - CAE",
+   "section": "1",
+   "full": false,
+   "credits": 3.0,
+   "type": "LEC",
+   "mode": null,
+   "room": "",
+   "professor": "",
+   "meetings": [
+    {
+     "days": [
+      "T",
+      "TH"
+     ],
+     "start": "09:00",
+     "stop": "09:50",
+     "start_date": "2026-05-04",
+     "end_date": "2026-08-05"
+    }
+   ]
+  },
+  {
+   "course": "MECH-4440",
+   "faculty": "Faculty of Engineering",
+   "department": "Mech, Auto, Materials Eng",
+   "title": "Fundamentals/Electro-Mech Sys",
+   "section": "7",
+   "full": false,
+   "credits": 3.0,
+   "type": "LEC",
+   "mode": null,
+   "room": "",
+   "professor": "",
+   "meetings": [
+    {
+     "days": [
+      "M"
+     ],
+     "start": "17:30",
+     "stop": "20:20",
+     "start_date": "2026-05-04",
+     "end_date": "2026-08-05"
+    },
+    {
+     "days": [
+      "M"
+     ],
+     "start": "17:30",
+     "stop": "20:20",
+     "start_date": "2026-05-04",
+     "end_date": "2026-08-05"
+    }
+   ]
+  },
+  {
+   "course": "MECH-4467",
+   "faculty": "Faculty of Engineering",
+   "department": "Mech, Auto, Materials Eng",
+   "title": "Vehicle Thermal Management",
+   "section": "1",
+   "full": false,
+   "credits": 3.0,
+   "type": "LEC",
+   "mode": null,
+   "room": "",
+   "professor": "",
+   "meetings": [
+    {
+     "days": [
+      "M",
+      "W"
+     ],
+     "start": "10:00",
+     "stop": "11:20",
+     "start_date": "2026-05-04",
+     "end_date": "2026-08-05"
+    }
+   ]
+  },
+  {
+   "course": "MECH-4467",
+   "faculty": "Faculty of Engineering",
+   "department": "Mech, Auto, Materials Eng",
+   "title": "Laboratory",
+   "section": "51",
+   "full": false,
+   "credits": null,
+   "type": "LAB",
+   "mode": null,
+   "room": "",
+   "professor": "",
+   "meetings": [],
+   "problem": "3 start times, 2 stop times, dates [2, 2]"
+  },
+  {
+   "course": "MECH-4671",
+   "faculty": "Faculty of Engineering",
+   "department": "Mech, Auto, Materials Eng",
+   "title": "Aerodynamics and Performance",
+   "section": "1",
+   "full": false,
+   "credits": 3.0,
+   "type": "LEC",
+   "mode": null,
+   "room": "",
+   "professor": "",
+   "meetings": [
+    {
+     "days": [
+      "M",
+      "W"
+     ],
+     "start": "10:00",
+     "stop": "11:20",
+     "start_date": "2026-05-04",
+     "end_date": "2026-08-05"
+    },
+    {
+     "days": [
+      "M",
+      "W"
+     ],
+     "start": "10:00",
+     "stop": "11:20",
+     "start_date": "2026-05-04",
+     "end_date": "2026-08-05"
+    }
+   ]
+  },
+  {
+   "course": "MECH-4671",
+   "faculty": "Faculty of Engineering",
+   "department": "Mech, Auto, Materials Eng",
+   "title": "Laboratory",
+   "section": "51",
+   "full": false,
+   "credits": null,
+   "type": "LAB",
+   "mode": null,
+   "room": "",
+   "professor": "",
+   "meetings": [],
+   "problem": "3 start times, 2 stop times, dates [2, 2]"
+  },
+  {
+   "course": "MECH-4672",
+   "faculty": "Faculty of Engineering",
+   "department": "Mech, Auto, Materials Eng",
+   "title": "Flight Dynamcs&Ctrl-Unman Veh",
+   "section": "1",
+   "full": false,
+   "credits": 3.0,
+   "type": "LEC",
+   "mode": null,
+   "room": "",
+   "professor": "",
+   "meetings": [
+    {
+     "days": [
+      "M",
+      "W"
+     ],
+     "start": "11:30",
+     "stop": "12:50",
+     "start_date": "2026-05-04",
+     "end_date": "2026-08-05"
+    },
+    {
+     "days": [
+      "M",
+      "W"
+     ],
+     "start": "11:30",
+     "stop": "12:50",
+     "start_date": "2026-05-04",
+     "end_date": "2026-08-05"
+    }
+   ]
+  },
+  {
+   "course": "MECH-4672",
+   "faculty": "Faculty of Engineering",
+   "department": "Mech, Auto, Materials Eng",
+   "title": "Laboratory",
+   "section": "51",
+   "full": false,
+   "credits": null,
+   "type": "LAB",
+   "mode": null,
+   "room": "",
+   "professor": "",
+   "meetings": [],
+   "problem": "3 start times, 2 stop times, dates [2, 2]"
+  },
+  {
+   "course": "MECH-4820",
+   "faculty": "Faculty of Engineering",
+   "department": "Mech, Auto, Materials Eng",
+   "title": "Ceramic Materials",
+   "section": "1",
+   "full": false,
+   "credits": 3.0,
+   "type": "LEC",
+   "mode": null,
+   "room": "",
+   "professor": "",
+   "meetings": [
+    {
+     "days": [
+      "M",
+      "W"
+     ],
+     "start": "11:30",
+     "stop": "12:50",
+     "start_date": "2026-05-04",
+     "end_date": "2026-08-05"
+    }
+   ]
+  },
+  {
+   "course": "MECH-4820",
+   "faculty": "Faculty of Engineering",
+   "department": "Mech, Auto, Materials Eng",
+   "title": "Laboratory",
+   "section": "51",
+   "full": false,
+   "credits": 3.0,
+   "type": "LAB",
+   "mode": null,
+   "room": "",
+   "professor": "",
+   "meetings": [
+    {
+     "days": [
+      "W"
+     ],
+     "start": "14:30",
+     "stop": "16:20",
+     "start_date": "2026-05-04",
+     "end_date": "2026-08-05"
+    }
+   ]
+  },
+  {
+   "course": "MECH-4850",
+   "faculty": "Faculty of Engineering",
+   "department": "Mech, Auto, Materials Eng",
+   "title": "Welding Engineering",
+   "section": "1",
+   "full": true,
+   "credits": 3.0,
+   "type": "LEC",
+   "mode": null,
+   "room": "",
+   "professor": "",
+   "meetings": [
+    {
+     "days": [
+      "M",
+      "W"
+     ],
+     "start": "10:00",
+     "stop": "11:20",
+     "start_date": "2026-05-04",
+     "end_date": "2026-08-05"
+    },
+    {
+     "days": [
+      "T"
+     ],
+     "start": "16:00",
+     "stop": "16:50",
+     "start_date": "2026-05-04",
+     "end_date": "2026-08-05"
+    }
+   ]
+  },
+  {
+   "course": "TRON-4035",
+   "faculty": "Faculty of Engineering",
+   "department": "Mech, Auto, Materials Eng",
+   "title": "Computer Integrated Manufactur",
+   "section": "1",
+   "full": false,
+   "credits": 3.0,
+   "type": "LEC",
+   "mode": null,
+   "room": "",
+   "professor": "",
+   "meetings": [
+    {
+     "days": [
+      "T"
+     ],
+     "start": "16:30",
+     "stop": "19:20",
+     "start_date": "2026-05-04",
+     "end_date": "2026-08-05"
+    }
+   ]
+  },
+  {
+   "course": "TRON-4035",
+   "faculty": "Faculty of Engineering",
+   "department": "Mech, Auto, Materials Eng",
+   "title": "Laboratory",
+   "section": "51",
+   "full": false,
+   "credits": null,
+   "type": "LAB",
+   "mode": null,
+   "room": "",
+   "professor": "",
+   "meetings": [
+    {
+     "days": [
+      "W"
+     ],
+     "start": "18:30",
+     "stop": "20:20",
+     "start_date": "2026-05-04",
+     "end_date": "2026-08-05"
+    }
+   ]
+  },
+  {
+   "course": "KINE-2690",
+   "faculty": "Faculty of Human Kinetics",
+   "department": null,
+   "title": "Measurement and Evaluation",
+   "section": "1",
+   "full": true,
+   "credits": 3.0,
+   "type": "LEC",
+   "mode": null,
+   "room": "",
+   "professor": "",
+   "meetings": []
+  },
+  {
+   "course": "KINE-2850",
+   "faculty": "Faculty of Human Kinetics",
+   "department": null,
+   "title": "Human Growth & Development",
+   "section": "1",
+   "full": false,
+   "credits": 3.0,
+   "type": "LEC",
+   "mode": null,
+   "room": "",
+   "professor": "",
+   "meetings": [
+    {
+     "days": [
+      "M",
+      "T",
+      "W",
+      "TH"
+     ],
+     "start": "10:00",
+     "stop": "11:20",
+     "start_date": "2026-05-04",
+     "end_date": "2026-06-15"
+    }
+   ]
+  },
+  {
+   "course": "KINE-2990",
+   "faculty": "Faculty of Human Kinetics",
+   "department": null,
+   "title": "Co-op Work Experience I",
+   "section": "1",
+   "full": false,
+   "credits": 3.0,
+   "type": "LEC",
+   "mode": null,
+   "room": "",
+   "professor": "",
+   "meetings": []
+  },
+  {
+   "course": "KINE-3990",
+   "faculty": "Faculty of Human Kinetics",
+   "department": null,
+   "title": "Co-op Work Experience II",
+   "section": "1",
+   "full": false,
+   "credits": 3.0,
+   "type": "LEC",
+   "mode": null,
+   "room": "",
+   "professor": "",
+   "meetings": []
+  },
+  {
+   "course": "KINE-4750",
+   "faculty": "Faculty of Human Kinetics",
+   "department": null,
+   "title": "Individual Studies",
+   "section": "1",
+   "full": false,
+   "credits": 3.0,
+   "type": "LEC",
+   "mode": null,
+   "room": "",
+   "professor": "",
+   "meetings": []
+  },
+  {
+   "course": "KINE-4980",
+   "faculty": "Faculty of Human Kinetics",
+   "department": null,
+   "title": "Internship",
+   "section": "1",
+   "full": true,
+   "credits": 3.0,
+   "type": "LEC",
+   "mode": null,
+   "room": "",
+   "professor": "",
+   "meetings": []
+  },
+  {
+   "course": "KINE-4990",
+   "faculty": "Faculty of Human Kinetics",
+   "department": null,
+   "title": "Co-op Work Experience III",
+   "section": "1",
+   "full": false,
+   "credits": 3.0,
+   "type": "LEC",
+   "mode": null,
+   "room": "",
+   "professor": "",
+   "meetings": []
+  },
+  {
+   "course": "KINE-4990",
+   "faculty": "Faculty of Human Kinetics",
+   "department": null,
+   "title": "Co-op Work Experience III",
+   "section": "2",
+   "full": false,
+   "credits": 3.0,
+   "type": "LEC",
+   "mode": null,
+   "room": "",
+   "professor": "",
+   "meetings": []
+  },
+  {
+   "course": "NURS-2622",
+   "faculty": "Faculty of Nursing",
+   "department": null,
+   "title": "Consolidated Practicum II",
+   "section": "70",
+   "full": false,
+   "credits": 3.0,
+   "type": "LEC",
+   "mode": null,
+   "room": "",
+   "professor": "",
+   "meetings": []
+  },
+  {
+   "course": "NURS-2622",
+   "faculty": "Faculty of Nursing",
+   "department": null,
+   "title": "Consolidated Practicum II",
+   "section": "71",
+   "full": false,
+   "credits": 3.0,
+   "type": "LEC",
+   "mode": null,
+   "room": "",
+   "professor": "",
+   "meetings": []
+  },
+  {
+   "course": "NURS-3632",
+   "faculty": "Faculty of Nursing",
+   "department": null,
+   "title": "Consolidated Practicum III",
+   "section": "70",
+   "full": false,
+   "credits": 3.0,
+   "type": "LEC",
+   "mode": null,
+   "room": "",
+   "professor": "",
+   "meetings": []
+  },
+  {
+   "course": "NURS-3632",
+   "faculty": "Faculty of Nursing",
+   "department": null,
+   "title": "Consolidated Practicum III",
+   "section": "71",
+   "full": false,
+   "credits": 3.0,
+   "type": "LEC",
+   "mode": null,
+   "room": "",
+   "professor": "",
+   "meetings": []
+  },
+  {
+   "course": "NURS-3632",
+   "faculty": "Faculty of Nursing",
+   "department": null,
+   "title": "Consolidated Practicum III",
+   "section": "72",
+   "full": false,
+   "credits": 3.0,
+   "type": "LEC",
+   "mode": null,
+   "room": "",
+   "professor": "",
+   "meetings": []
+  },
+  {
+   "course": "NURS-3830",
+   "faculty": "Faculty of Nursing",
+   "department": null,
+   "title": "Adult Health & Health Alt. III",
+   "section": "1",
+   "full": false,
+   "credits": 3.0,
+   "type": "LEC",
+   "mode": null,
+   "room": "",
+   "professor": "",
+   "meetings": [
+    {
+     "days": [
+      "M",
+      "W"
+     ],
+     "start": "08:30",
+     "stop": "11:20",
+     "start_date": "2026-06-22",
+     "end_date": "2026-08-04"
+    }
+   ]
+  },
+  {
+   "course": "NURS-4562",
+   "faculty": "Faculty of Nursing",
+   "department": null,
+   "title": "Integrtd Clin. Pract:Community",
+   "section": "1",
+   "full": false,
+   "credits": 6.0,
+   "type": "LEC",
+   "mode": null,
+   "room": "",
+   "professor": "",
+   "meetings": []
+  },
+  {
+   "course": "NURS-4562",
+   "faculty": "Faculty of Nursing",
+   "department": null,
+   "title": "Integrtd Clin. Pract:Community",
+   "section": "60",
+   "full": true,
+   "credits": 6.0,
+   "type": "LEC",
+   "mode": null,
+   "room": "",
+   "professor": "",
+   "meetings": []
+  },
+  {
+   "course": "NURS-4562",
+   "faculty": "Faculty of Nursing",
+   "department": null,
+   "title": "Integrtd Clin. Pract:Community",
+   "section": "61",
+   "full": true,
+   "credits": 6.0,
+   "type": "LEC",
+   "mode": null,
+   "room": "",
+   "professor": "",
+   "meetings": []
+  },
+  {
+   "course": "NURS-4562",
+   "faculty": "Faculty of Nursing",
+   "department": null,
+   "title": "Integrtd Clin. Pract:Community",
+   "section": "62",
+   "full": true,
+   "credits": 6.0,
+   "type": "LEC",
+   "mode": null,
+   "room": "",
+   "professor": "",
+   "meetings": []
+  },
+  {
+   "course": "NURS-4562",
+   "faculty": "Faculty of Nursing",
+   "department": null,
+   "title": "Integrtd Clin. Pract:Community",
+   "section": "63",
+   "full": true,
+   "credits": 6.0,
+   "type": "LEC",
+   "mode": null,
+   "room": "",
+   "professor": "",
+   "meetings": []
+  },
+  {
+   "course": "NURS-4562",
+   "faculty": "Faculty of Nursing",
+   "department": null,
+   "title": "Integrtd Clin. Pract:Community",
+   "section": "64",
+   "full": true,
+   "credits": 6.0,
+   "type": "LEC",
+   "mode": null,
+   "room": "",
+   "professor": "",
+   "meetings": []
+  },
+  {
+   "course": "NURS-4562",
+   "faculty": "Faculty of Nursing",
+   "department": null,
+   "title": "Integrtd Clin. Pract:Community",
+   "section": "65",
+   "full": true,
+   "credits": 6.0,
+   "type": "LEC",
+   "mode": null,
+   "room": "",
+   "professor": "",
+   "meetings": []
+  },
+  {
+   "course": "NURS-4572",
+   "faculty": "Faculty of Nursing",
+   "department": null,
+   "title": "Integrated Clinical Prac: Hosp",
+   "section": "1",
+   "full": false,
+   "credits": 6.0,
+   "type": "LEC",
+   "mode": null,
+   "room": "",
+   "professor": "",
+   "meetings": []
+  },
+  {
+   "course": "NURS-4572",
+   "faculty": "Faculty of Nursing",
+   "department": null,
+   "title": "Integrated Clinical Prac: Hosp",
+   "section": "60",
+   "full": true,
+   "credits": 6.0,
+   "type": "LEC",
+   "mode": null,
+   "room": "",
+   "professor": "",
+   "meetings": []
+  },
+  {
+   "course": "NURS-4572",
+   "faculty": "Faculty of Nursing",
+   "department": null,
+   "title": "Integrated Clinical Prac: Hosp",
+   "section": "61",
+   "full": true,
+   "credits": 6.0,
+   "type": "LEC",
+   "mode": null,
+   "room": "",
+   "professor": "",
+   "meetings": []
+  },
+  {
+   "course": "NURS-4572",
+   "faculty": "Faculty of Nursing",
+   "department": null,
+   "title": "Integrated Clinical Prac: Hosp",
+   "section": "62",
+   "full": true,
+   "credits": 6.0,
+   "type": "LEC",
+   "mode": null,
+   "room": "",
+   "professor": "",
+   "meetings": []
+  },
+  {
+   "course": "NURS-4572",
+   "faculty": "Faculty of Nursing",
+   "department": null,
+   "title": "Integrated Clinical Prac: Hosp",
+   "section": "63",
+   "full": true,
+   "credits": 6.0,
+   "type": "LEC",
+   "mode": null,
+   "room": "",
+   "professor": "",
+   "meetings": []
+  },
+  {
+   "course": "NURS-4572",
+   "faculty": "Faculty of Nursing",
+   "department": null,
+   "title": "Integrated Clinical Prac: Hosp",
+   "section": "64",
+   "full": true,
+   "credits": 6.0,
+   "type": "LEC",
+   "mode": null,
+   "room": "",
+   "professor": "",
+   "meetings": []
+  },
+  {
+   "course": "NURS-4572",
+   "faculty": "Faculty of Nursing",
+   "department": null,
+   "title": "Integrated Clinical Prac: Hosp",
+   "section": "65",
+   "full": true,
+   "credits": 6.0,
+   "type": "LEC",
+   "mode": null,
+   "room": "",
+   "professor": "",
+   "meetings": []
+  },
+  {
+   "course": "NURS-4572",
+   "faculty": "Faculty of Nursing",
+   "department": null,
+   "title": "Integrated Clinical Prac: Hosp",
+   "section": "66",
+   "full": true,
+   "credits": 6.0,
+   "type": "LEC",
+   "mode": null,
+   "room": "",
+   "professor": "",
+   "meetings": []
+  },
+  {
+   "course": "NURS-4572",
+   "faculty": "Faculty of Nursing",
+   "department": null,
+   "title": "Integrated Clinical Prac: Hosp",
+   "section": "70",
+   "full": false,
+   "credits": 6.0,
+   "type": "LEC",
+   "mode": null,
+   "room": "",
+   "professor": "",
+   "meetings": []
+  },
+  {
+   "course": "NURS-4951",
+   "faculty": "Faculty of Nursing",
+   "department": null,
+   "title": "The Human Meaning of Death",
+   "section": "95",
+   "full": true,
+   "credits": 3.0,
+   "type": "LEC",
+   "mode": null,
+   "room": "",
+   "professor": "",
+   "meetings": [
+    {
+     "days": [
+      "M",
+      "W"
+     ],
+     "start": "12:00",
+     "stop": "14:50",
+     "start_date": "2026-06-22",
+     "end_date": "2026-08-04"
+    }
+   ]
+  },
+  {
+   "course": "NURS-4999",
+   "faculty": "Faculty of Nursing",
+   "department": null,
+   "title": "Introduction to Psychotherapy",
+   "section": "4",
+   "full": false,
+   "credits": 3.0,
+   "type": "LEC",
+   "mode": null,
+   "room": "",
+   "professor": "",
+   "meetings": [
+    {
+     "days": [
+      "M",
+      "TH"
+     ],
+     "start": "17:00",
+     "stop": "19:50",
+     "start_date": "2026-06-22",
+     "end_date": "2026-08-04"
+    }
+   ]
+  },
+  {
+   "course": "BIOM-2021",
+   "faculty": "Faculty of Science",
+   "department": "Biomedical Sciences",
+   "title": "Laboratory",
+   "section": "51",
+   "full": true,
+   "credits": null,
+   "type": "LAB",
+   "mode": null,
+   "room": "",
+   "professor": "",
+   "meetings": [
+    {
+     "days": [
+      "M",
+      "T",
+      "W",
+      "TH",
+      "F"
+     ],
+     "start": "09:30",
+     "stop": "11:50",
+     "start_date": "2026-05-04",
+     "end_date": "2026-08-05"
+    }
+   ]
+  },
+  {
+   "course": "BIOM-2021",
+   "faculty": "Faculty of Science",
+   "department": "Biomedical Sciences",
+   "title": "Laboratory",
+   "section": "52",
+   "full": true,
+   "credits": null,
+   "type": "LAB",
+   "mode": null,
+   "room": "",
+   "professor": "",
+   "meetings": [
+    {
+     "days": [
+      "M",
+      "T",
+      "W",
+      "TH",
+      "F"
+     ],
+     "start": "13:30",
+     "stop": "15:50",
+     "start_date": "2026-05-04",
+     "end_date": "2026-08-05"
+    }
+   ]
+  },
+  {
+   "course": "BIOM-2021",
+   "faculty": "Faculty of Science",
+   "department": "Biomedical Sciences",
+   "title": "Human Anatomy",
+   "section": "95",
+   "full": true,
+   "credits": 3.0,
+   "type": "LEC",
+   "mode": null,
+   "room": "",
+   "professor": "",
+   "meetings": []
+  },
+  {
+   "course": "BIOC-2010",
+   "faculty": "Faculty of Science",
+   "department": "Chemistry and Biochemistry",
+   "title": "Organic Chem of Biomolecules",
+   "section": "1",
+   "full": false,
+   "credits": 3.0,
+   "type": "LEC",
+   "mode": null,
+   "room": "",
+   "professor": "",
+   "meetings": [
+    {
+     "days": [
+      "T",
+      "TH"
+     ],
+     "start": "08:30",
+     "stop": "11:20",
+     "start_date": "2026-06-22",
+     "end_date": "2026-08-04"
+    }
+   ]
+  },
+  {
+   "course": "BIOC-2010",
+   "faculty": "Faculty of Science",
+   "department": "Chemistry and Biochemistry",
+   "title": "Laboratory",
+   "section": "51",
+   "full": false,
+   "credits": null,
+   "type": "LAB",
+   "mode": null,
+   "room": "",
+   "professor": "",
+   "meetings": [
+    {
+     "days": [
+      "T",
+      "TH"
+     ],
+     "start": "11:30",
+     "stop": "14:20",
+     "start_date": "2026-06-22",
+     "end_date": "2026-08-04"
+    }
+   ]
+  },
+  {
+   "course": "BIOC-2010",
+   "faculty": "Faculty of Science",
+   "department": "Chemistry and Biochemistry",
+   "title": "Laboratory",
+   "section": "52",
+   "full": false,
+   "credits": null,
+   "type": "LAB",
+   "mode": null,
+   "room": "",
+   "professor": "",
+   "meetings": [
+    {
+     "days": [
+      "T",
+      "TH"
+     ],
+     "start": "14:30",
+     "stop": "17:20",
+     "start_date": "2026-06-22",
+     "end_date": "2026-08-04"
+    }
+   ]
+  },
+  {
+   "course": "BIOC-2015",
+   "faculty": "Faculty of Science",
+   "department": "Chemistry and Biochemistry",
+   "title": "Organic Chem of Biomolecules",
+   "section": "1",
+   "full": false,
+   "credits": 3.0,
+   "type": "LEC",
+   "mode": null,
+   "room": "",
+   "professor": "",
+   "meetings": [
+    {
+     "days": [
+      "T",
+      "TH"
+     ],
+     "start": "08:30",
+     "stop": "11:20",
+     "start_date": "2026-06-22",
+     "end_date": "2026-08-04"
+    }
+   ]
+  },
+  {
+   "course": "CHEM-2300",
+   "faculty": "Faculty of Science",
+   "department": "Chemistry and Biochemistry",
+   "title": "Introductory Organic Chemistry",
+   "section": "1",
+   "full": true,
+   "credits": 3.0,
+   "type": "LEC",
+   "mode": null,
+   "room": "",
+   "professor": "",
+   "meetings": [
+    {
+     "days": [
+      "T",
+      "TH"
+     ],
+     "start": "08:30",
+     "stop": "11:20",
+     "start_date": "2026-05-04",
+     "end_date": "2026-06-15"
+    }
+   ]
+  },
+  {
+   "course": "CHEM-2300",
+   "faculty": "Faculty of Science",
+   "department": "Chemistry and Biochemistry",
+   "title": "Introductory Organic Chemistry",
+   "section": "2",
+   "full": true,
+   "credits": 3.0,
+   "type": "LEC",
+   "mode": null,
+   "room": "",
+   "professor": "",
+   "meetings": [
+    {
+     "days": [
+      "T",
+      "TH"
+     ],
+     "start": "08:30",
+     "stop": "11:20",
+     "start_date": "2026-05-04",
+     "end_date": "2026-06-15"
+    }
+   ]
+  },
+  {
+   "course": "CHEM-2300",
+   "faculty": "Faculty of Science",
+   "department": "Chemistry and Biochemistry",
+   "title": "Laboratory",
+   "section": "51",
+   "full": true,
+   "credits": null,
+   "type": "LAB",
+   "mode": null,
+   "room": "",
+   "professor": "",
+   "meetings": [
+    {
+     "days": [
+      "T",
+      "TH"
+     ],
+     "start": "11:30",
+     "stop": "14:20",
+     "start_date": "2026-05-04",
+     "end_date": "2026-06-15"
+    }
+   ]
+  },
+  {
+   "course": "CHEM-2300",
+   "faculty": "Faculty of Science",
+   "department": "Chemistry and Biochemistry",
+   "title": "Laboratory",
+   "section": "52",
+   "full": true,
+   "credits": null,
+   "type": "LAB",
+   "mode": null,
+   "room": "",
+   "professor": "",
+   "meetings": [
+    {
+     "days": [
+      "T",
+      "TH"
+     ],
+     "start": "14:30",
+     "stop": "17:20",
+     "start_date": "2026-05-04",
+     "end_date": "2026-06-15"
+    }
+   ]
+  },
+  {
+   "course": "CHEM-2305",
+   "faculty": "Faculty of Science",
+   "department": "Chemistry and Biochemistry",
+   "title": "Introductory Organic Chemistry",
+   "section": "1",
+   "full": false,
+   "credits": 3.0,
+   "type": "LEC",
+   "mode": null,
+   "room": "",
+   "professor": "",
+   "meetings": [
+    {
+     "days": [
+      "T",
+      "TH"
+     ],
+     "start": "08:30",
+     "stop": "11:20",
+     "start_date": "2026-05-04",
+     "end_date": "2026-06-15"
+    }
+   ]
+  },
+  {
+   "course": "CHEM-3909",
+   "faculty": "Faculty of Science",
+   "department": "Chemistry and Biochemistry",
+   "title": "Internship Work Term I",
+   "section": "1",
+   "full": false,
+   "credits": 3.0,
+   "type": "LEC",
+   "mode": null,
+   "room": "",
+   "professor": "",
+   "meetings": []
+  },
+  {
+   "course": "CHEM-4908",
+   "faculty": "Faculty of Science",
+   "department": "Chemistry and Biochemistry",
+   "title": "Internship Work Term II",
+   "section": "2",
+   "full": false,
+   "credits": 3.0,
+   "type": "LEC",
+   "mode": null,
+   "room": "",
+   "professor": "",
+   "meetings": []
+  },
+  {
+   "course": "COMP-1000",
+   "faculty": "Faculty of Science",
+   "department": "Computer Science",
+   "title": "Key Concepts in Computer Scie",
+   "section": "1",
+   "full": false,
+   "credits": 3.0,
+   "type": "LEC",
+   "mode": null,
+   "room": "",
+   "professor": "",
+   "meetings": [
+    {
+     "days": [
+      "T",
+      "TH"
+     ],
+     "start": "08:30",
+     "stop": "09:50",
+     "start_date": "2026-05-04",
+     "end_date": "2026-08-05"
+    }
+   ]
+  },
+  {
+   "course": "COMP-1000",
+   "faculty": "Faculty of Science",
+   "department": "Computer Science",
+   "title": "Laboratory",
+   "section": "51",
+   "full": false,
+   "credits": null,
+   "type": "LAB",
+   "mode": null,
+   "room": "",
+   "professor": "",
+   "meetings": [
+    {
+     "days": [
+      "TH"
+     ],
+     "start": "16:00",
+     "stop": "17:20",
+     "start_date": "2026-05-04",
+     "end_date": "2026-08-05"
+    }
+   ]
+  },
+  {
+   "course": "COMP-1047",
+   "faculty": "Faculty of Science",
+   "department": "Computer Science",
+   "title": "Computer Concepts - End-Users",
+   "section": "91",
+   "full": false,
+   "credits": 3.0,
+   "type": "LEC",
+   "mode": null,
+   "room": "",
+   "professor": "",
+   "meetings": []
+  },
+  {
+   "course": "COMP-1400",
+   "faculty": "Faculty of Science",
+   "department": "Computer Science",
+   "title": "Intro: Algorithms & Prog I",
+   "section": "1",
+   "full": false,
+   "credits": 3.0,
+   "type": "LEC",
+   "mode": null,
+   "room": "",
+   "professor": "",
+   "meetings": [
+    {
+     "days": [
+      "M",
+      "W"
+     ],
+     "start": "10:00",
+     "stop": "12:50",
+     "start_date": "2026-05-04",
+     "end_date": "2026-06-15"
+    }
+   ]
+  },
+  {
+   "course": "COMP-1400",
+   "faculty": "Faculty of Science",
+   "department": "Computer Science",
+   "title": "Laboratory",
+   "section": "51",
+   "full": false,
+   "credits": null,
+   "type": "LAB",
+   "mode": null,
+   "room": "",
+   "professor": "",
+   "meetings": [
+    {
+     "days": [
+      "T"
+     ],
+     "start": "17:30",
+     "stop": "20:20",
+     "start_date": "2026-05-04",
+     "end_date": "2026-06-15"
+    }
+   ]
+  },
+  {
+   "course": "COMP-1400",
+   "faculty": "Faculty of Science",
+   "department": "Computer Science",
+   "title": "Laboratory",
+   "section": "52",
+   "full": false,
+   "credits": null,
+   "type": "LAB",
+   "mode": null,
+   "room": "",
+   "professor": "",
+   "meetings": [
+    {
+     "days": [
+      "TH"
+     ],
+     "start": "17:30",
+     "stop": "20:20",
+     "start_date": "2026-05-04",
+     "end_date": "2026-06-15"
+    }
+   ]
+  },
+  {
+   "course": "COMP-1410",
+   "faculty": "Faculty of Science",
+   "department": "Computer Science",
+   "title": "Intro: Algorithms & Prog II",
+   "section": "1",
+   "full": false,
+   "credits": 3.0,
+   "type": "LEC",
+   "mode": null,
+   "room": "",
+   "professor": "",
+   "meetings": [
+    {
+     "days": [
+      "M",
+      "W"
+     ],
+     "start": "10:00",
+     "stop": "12:50",
+     "start_date": "2026-06-22",
+     "end_date": "2026-08-04"
+    }
+   ]
+  },
+  {
+   "course": "COMP-1410",
+   "faculty": "Faculty of Science",
+   "department": "Computer Science",
+   "title": "Laboratory",
+   "section": "51",
+   "full": false,
+   "credits": null,
+   "type": "LAB",
+   "mode": null,
+   "room": "",
+   "professor": "",
+   "meetings": [
+    {
+     "days": [
+      "T"
+     ],
+     "start": "17:30",
+     "stop": "20:20",
+     "start_date": "2026-06-22",
+     "end_date": "2026-08-04"
+    }
+   ]
+  },
+  {
+   "course": "COMP-1410",
+   "faculty": "Faculty of Science",
+   "department": "Computer Science",
+   "title": "Laboratory",
+   "section": "52",
+   "full": false,
+   "credits": null,
+   "type": "LAB",
+   "mode": null,
+   "room": "",
+   "professor": "",
+   "meetings": [
+    {
+     "days": [
+      "TH"
+     ],
+     "start": "17:30",
+     "stop": "20:20",
+     "start_date": "2026-06-22",
+     "end_date": "2026-08-04"
+    }
+   ]
+  },
+  {
+   "course": "COMP-2057",
+   "faculty": "Faculty of Science",
+   "department": "Computer Science",
+   "title": "Introduction to the Internet",
+   "section": "91",
+   "full": false,
+   "credits": 3.0,
+   "type": "LEC",
+   "mode": null,
+   "room": "",
+   "professor": "",
+   "meetings": []
+  },
+  {
+   "course": "COMP-2067",
+   "faculty": "Faculty of Science",
+   "department": "Computer Science",
+   "title": "Programming for Beginners",
+   "section": "95",
+   "full": false,
+   "credits": 3.0,
+   "type": "LEC",
+   "mode": null,
+   "room": "",
+   "professor": "",
+   "meetings": [
+    {
+     "days": [
+      "W"
+     ],
+     "start": "13:00",
+     "stop": "13:50",
+     "start_date": "2026-05-04",
+     "end_date": "2026-08-05"
+    }
+   ]
+  },
+  {
+   "course": "COMP-2097",
+   "faculty": "Faculty of Science",
+   "department": "Computer Science",
+   "title": "Soc Media&Mobile Tech-End User",
+   "section": "91",
+   "full": true,
+   "credits": 3.0,
+   "type": "LEC",
+   "mode": null,
+   "room": "",
+   "professor": "",
+   "meetings": []
+  },
+  {
+   "course": "COMP-2120",
+   "faculty": "Faculty of Science",
+   "department": "Computer Science",
+   "title": "Obj-Orientd Progrmg Using Java",
+   "section": "1",
+   "full": false,
+   "credits": 3.0,
+   "type": "LEC",
+   "mode": null,
+   "room": "",
+   "professor": "",
+   "meetings": [
+    {
+     "days": [
+      "M",
+      "W"
+     ],
+     "start": "08:30",
+     "stop": "09:50",
+     "start_date": "2026-05-04",
+     "end_date": "2026-08-05"
+    }
+   ]
+  },
+  {
+   "course": "COMP-2120",
+   "faculty": "Faculty of Science",
+   "department": "Computer Science",
+   "title": "Laboratory",
+   "section": "51",
+   "full": false,
+   "credits": null,
+   "type": "LAB",
+   "mode": null,
+   "room": "",
+   "professor": "",
+   "meetings": [
+    {
+     "days": [
+      "M"
+     ],
+     "start": "13:00",
+     "stop": "14:20",
+     "start_date": "2026-05-04",
+     "end_date": "2026-08-05"
+    }
+   ]
+  },
+  {
+   "course": "COMP-2120",
+   "faculty": "Faculty of Science",
+   "department": "Computer Science",
+   "title": "",
+   "section": "52",
+   "full": false,
+   "credits": null,
+   "type": "LAB",
+   "mode": null,
+   "room": "",
+   "professor": "",
+   "meetings": [
+    {
+     "days": [
+      "M"
+     ],
+     "start": "16:00",
+     "stop": "17:20",
+     "start_date": "2026-05-04",
+     "end_date": "2026-08-05"
+    }
+   ]
+  },
+  {
+   "course": "COMP-2540",
+   "faculty": "Faculty of Science",
+   "department": "Computer Science",
+   "title": "Data Structures & Algorithms",
+   "section": "1",
+   "full": false,
+   "credits": 3.0,
+   "type": "LEC",
+   "mode": null,
+   "room": "",
+   "professor": "",
+   "meetings": [
+    {
+     "days": [
+      "T",
+      "TH"
+     ],
+     "start": "11:30",
+     "stop": "12:50",
+     "start_date": "2026-05-04",
+     "end_date": "2026-08-05"
+    }
+   ]
+  },
+  {
+   "course": "COMP-2540",
+   "faculty": "Faculty of Science",
+   "department": "Computer Science",
+   "title": "Laboratory",
+   "section": "51",
+   "full": false,
+   "credits": null,
+   "type": "LAB",
+   "mode": null,
+   "room": "",
+   "professor": "",
+   "meetings": [
+    {
+     "days": [
+      "W"
+     ],
+     "start": "13:00",
+     "stop": "14:20",
+     "start_date": "2026-05-04",
+     "end_date": "2026-08-05"
+    }
+   ]
+  },
+  {
+   "course": "COMP-2540",
+   "faculty": "Faculty of Science",
+   "department": "Computer Science",
+   "title": "Laboratory",
+   "section": "52",
+   "full": false,
+   "credits": null,
+   "type": "LAB",
+   "mode": null,
+   "room": "",
+   "professor": "",
+   "meetings": [
+    {
+     "days": [
+      "W"
+     ],
+     "start": "16:00",
+     "stop": "17:20",
+     "start_date": "2026-05-04",
+     "end_date": "2026-08-05"
+    }
+   ]
+  },
+  {
+   "course": "COMP-2560",
+   "faculty": "Faculty of Science",
+   "department": "Computer Science",
+   "title": "System Programming",
+   "section": "1",
+   "full": false,
+   "credits": 3.0,
+   "type": "LEC",
+   "mode": null,
+   "room": "",
+   "professor": "",
+   "meetings": [
+    {
+     "days": [
+      "M",
+      "W"
+     ],
+     "start": "14:30",
+     "stop": "15:50",
+     "start_date": "2026-05-04",
+     "end_date": "2026-08-05"
+    }
+   ]
+  },
+  {
+   "course": "COMP-2560",
+   "faculty": "Faculty of Science",
+   "department": "Computer Science",
+   "title": "Laboratory",
+   "section": "51",
+   "full": false,
+   "credits": null,
+   "type": "LAB",
+   "mode": null,
+   "room": "",
+   "professor": "",
+   "meetings": [
+    {
+     "days": [
+      "T"
+     ],
+     "start": "14:30",
+     "stop": "15:50",
+     "start_date": "2026-05-04",
+     "end_date": "2026-08-05"
+    }
+   ]
+  },
+  {
+   "course": "COMP-2650",
+   "faculty": "Faculty of Science",
+   "department": "Computer Science",
+   "title": "Laboratory",
+   "section": "51",
+   "full": false,
+   "credits": null,
+   "type": "LAB",
+   "mode": null,
+   "room": "",
+   "professor": "",
+   "meetings": [
+    {
+     "days": [
+      "TH"
+     ],
+     "start": "14:30",
+     "stop": "15:50",
+     "start_date": "2026-05-04",
+     "end_date": "2026-08-05"
+    }
+   ]
+  },
+  {
+   "course": "COMP-2707",
+   "faculty": "Faculty of Science",
+   "department": "Computer Science",
+   "title": "Advanced Website Design",
+   "section": "95",
+   "full": false,
+   "credits": 3.0,
+   "type": "LEC",
+   "mode": null,
+   "room": "",
+   "professor": "",
+   "meetings": [],
+   "problem": "1 start times, 1 stop times, dates [2, 2]"
+  },
+  {
+   "course": "COMP-2980",
+   "faculty": "Faculty of Science",
+   "department": "Computer Science",
+   "title": "Co-op Work Term I",
+   "section": "1",
+   "full": false,
+   "credits": 3.0,
+   "type": "LEC",
+   "mode": null,
+   "room": "",
+   "professor": "",
+   "meetings": []
+  },
+  {
+   "course": "COMP-3057",
+   "faculty": "Faculty of Science",
+   "department": "Computer Science",
+   "title": "Cyber-Ethics",
+   "section": "91",
+   "full": false,
+   "credits": 3.0,
+   "type": "LEC",
+   "mode": null,
+   "room": "",
+   "professor": "",
+   "meetings": []
+  },
+  {
+   "course": "COMP-3220",
+   "faculty": "Faculty of Science",
+   "department": "Computer Science",
+   "title": "Obj-Oriented Software Anal/Des",
+   "section": "91",
+   "full": false,
+   "credits": 3.0,
+   "type": "LEC",
+   "mode": null,
+   "room": "",
+   "professor": "",
+   "meetings": [
+    {
+     "days": [
+      "M"
+     ],
+     "start": "19:00",
+     "stop": "21:50",
+     "start_date": "2026-05-04",
+     "end_date": "2026-08-05"
+    }
+   ]
+  },
+  {
+   "course": "COMP-3300",
+   "faculty": "Faculty of Science",
+   "department": "Computer Science",
+   "title": "Operating Systems Fundamentals",
+   "section": "1",
+   "full": false,
+   "credits": 3.0,
+   "type": "LEC",
+   "mode": null,
+   "room": "",
+   "professor": "",
+   "meetings": [
+    {
+     "days": [
+      "M",
+      "W"
+     ],
+     "start": "11:30",
+     "stop": "12:50",
+     "start_date": "2026-05-04",
+     "end_date": "2026-08-05"
+    }
+   ]
+  },
+  {
+   "course": "COMP-3340",
+   "faculty": "Faculty of Science",
+   "department": "Computer Science",
+   "title": "World Wide Web Info System Dev",
+   "section": "91",
+   "full": false,
+   "credits": 3.0,
+   "type": "LEC",
+   "mode": null,
+   "room": "",
+   "professor": "",
+   "meetings": [
+    {
+     "days": [
+      "W"
+     ],
+     "start": "19:00",
+     "stop": "21:50",
+     "start_date": "2026-05-04",
+     "end_date": "2026-08-05"
+    }
+   ]
+  },
+  {
+   "course": "COMP-3670",
+   "faculty": "Faculty of Science",
+   "department": "Computer Science",
+   "title": "Computer Networks",
+   "section": "95",
+   "full": false,
+   "credits": 3.0,
+   "type": "LEC",
+   "mode": null,
+   "room": "",
+   "professor": "",
+   "meetings": [
+    {
+     "days": [
+      "M"
+     ],
+     "start": "16:00",
+     "stop": "18:50",
+     "start_date": "2026-05-04",
+     "end_date": "2026-08-05"
+    },
+    {
+     "days": [
+      "W"
+     ],
+     "start": "13:00",
+     "stop": "13:50",
+     "start_date": "2026-05-04",
+     "end_date": "2026-08-05"
+    }
+   ]
+  },
+  {
+   "course": "COMP-3980",
+   "faculty": "Faculty of Science",
+   "department": "Computer Science",
+   "title": "Co-op Work Term II",
+   "section": "1",
+   "full": false,
+   "credits": 3.0,
+   "type": "LEC",
+   "mode": null,
+   "room": "",
+   "professor": "",
+   "meetings": []
+  },
+  {
+   "course": "COMP-4960B",
+   "faculty": "Faculty of Science",
+   "department": "Computer Science",
+   "title": "Research Project",
+   "section": "1",
+   "full": true,
+   "credits": 3.0,
+   "type": "LEC",
+   "mode": null,
+   "room": "",
+   "professor": "",
+   "meetings": []
+  },
+  {
+   "course": "COMP-4970",
+   "faculty": "Faculty of Science",
+   "department": "Computer Science",
+   "title": "Co-op Work Term III",
+   "section": "1",
+   "full": false,
+   "credits": 3.0,
+   "type": "LEC",
+   "mode": null,
+   "room": "",
+   "professor": "",
+   "meetings": []
+  },
+  {
+   "course": "COMP-4980",
+   "faculty": "Faculty of Science",
+   "department": "Computer Science",
+   "title": "Co-op Work Term IV",
+   "section": "1",
+   "full": false,
+   "credits": 3.0,
+   "type": "LEC",
+   "mode": null,
+   "room": "",
+   "professor": "",
+   "meetings": []
+  },
+  {
+   "course": "COMP-4980",
+   "faculty": "Faculty of Science",
+   "department": "Computer Science",
+   "title": "Co-op Work Term IV",
+   "section": "2",
+   "full": false,
+   "credits": 3.0,
+   "type": "LEC",
+   "mode": null,
+   "room": "",
+   "professor": "",
+   "meetings": []
+  },
+  {
+   "course": "COMP-4990B",
+   "faculty": "Faculty of Science",
+   "department": "Computer Science",
+   "title": "Project Mgmt: Techniques&Tools",
+   "section": "1",
+   "full": true,
+   "credits": 3.0,
+   "type": "LEC",
+   "mode": null,
+   "room": "",
+   "professor": "",
+   "meetings": []
+  },
+  {
+   "course": "ECON-1100",
+   "faculty": "Faculty of Science",
+   "department": "Economics",
+   "title": "Introduction to Economics I",
+   "section": "95",
+   "full": false,
+   "credits": 3.0,
+   "type": "LEC",
+   "mode": null,
+   "room": "",
+   "professor": "",
+   "meetings": [
+    {
+     "days": [
+      "T",
+      "TH"
+     ],
+     "start": "10:00",
+     "stop": "12:50",
+     "start_date": "2026-05-04",
+     "end_date": "2026-06-15"
+    }
+   ]
+  },
+  {
+   "course": "ECON-1110",
+   "faculty": "Faculty of Science",
+   "department": "Economics",
+   "title": "Introduction to Economics II",
+   "section": "95",
+   "full": false,
+   "credits": 3.0,
+   "type": "LEC",
+   "mode": null,
+   "room": "",
+   "professor": "",
+   "meetings": [
+    {
+     "days": [
+      "T",
+      "TH"
+     ],
+     "start": "14:30",
+     "stop": "17:20",
+     "start_date": "2026-05-04",
+     "end_date": "2026-06-15"
+    }
+   ]
+  },
+  {
+   "course": "FRSC-2007",
+   "faculty": "Faculty of Science",
+   "department": null,
+   "title": "Overview of Forensic Science",
+   "section": "91",
+   "full": false,
+   "credits": 3.0,
+   "type": "LEC",
+   "mode": null,
+   "room": "",
+   "professor": "",
+   "meetings": []
+  },
+  {
+   "course": "FRSC-3900",
+   "faculty": "Faculty of Science",
+   "department": null,
+   "title": "Research Methods/ Forensic Sci",
+   "section": "1",
+   "full": false,
+   "credits": 3.0,
+   "type": "LEC",
+   "mode": null,
+   "room": "",
+   "professor": "",
+   "meetings": [
+    {
+     "days": [
+      "M"
+     ],
+     "start": "18:00",
+     "stop": "21:00",
+     "start_date": "2026-05-04",
+     "end_date": "2026-08-05"
+    }
+   ]
+  },
+  {
+   "course": "FRSC-4002",
+   "faculty": "Faculty of Science",
+   "department": null,
+   "title": "Practicum in Forensic Sciences",
+   "section": "91",
+   "full": false,
+   "credits": 3.0,
+   "type": "LEC",
+   "mode": null,
+   "room": "",
+   "professor": "",
+   "meetings": []
+  },
+  {
+   "course": "BIOL-2040",
+   "faculty": "Faculty of Science",
+   "department": "Integrative Biology",
+   "title": "Human Physiology I",
+   "section": "91",
+   "full": false,
+   "credits": 3.0,
+   "type": "LEC",
+   "mode": null,
+   "room": "",
+   "professor": "",
+   "meetings": []
+  },
+  {
+   "course": "BIOL-4008",
+   "faculty": "Faculty of Science",
+   "department": "Integrative Biology",
+   "title": "Integrated Pest Management",
+   "section": "31",
+   "full": true,
+   "credits": 3.0,
+   "type": "LEC",
+   "mode": null,
+   "room": "",
+   "professor": "",
+   "meetings": [
+    {
+     "days": [
+      "M"
+     ],
+     "start": "16:00",
+     "stop": "17:20",
+     "start_date": "2026-05-04",
+     "end_date": "2026-08-05"
+    }
+   ]
+  },
+  {
+   "course": "MATH-1020",
+   "faculty": "Faculty of Science",
+   "department": "Mathematics and Statistics",
+   "title": "Mathematical Foundations",
+   "section": "1",
+   "full": false,
+   "credits": 3.0,
+   "type": "LEC",
+   "mode": null,
+   "room": "",
+   "professor": "",
+   "meetings": [
+    {
+     "days": [
+      "M"
+     ],
+     "start": "13:00",
+     "stop": "14:50",
+     "start_date": "2026-05-04",
+     "end_date": "2026-08-05"
+    }
+   ]
+  },
+  {
+   "course": "MATH-1020",
+   "faculty": "Faculty of Science",
+   "department": "Mathematics and Statistics",
+   "title": "Laboratory",
+   "section": "51",
+   "full": false,
+   "credits": 3.0,
+   "type": "LAB",
+   "mode": null,
+   "room": "",
+   "professor": "",
+   "meetings": [
+    {
+     "days": [
+      "W"
+     ],
+     "start": "13:00",
+     "stop": "14:50",
+     "start_date": "2026-05-04",
+     "end_date": "2026-08-05"
+    }
+   ]
+  },
+  {
+   "course": "MATH-1250",
+   "faculty": "Faculty of Science",
+   "department": "Mathematics and Statistics",
+   "title": "Linear Algebra I",
+   "section": "1",
+   "full": false,
+   "credits": 3.0,
+   "type": "LEC",
+   "mode": null,
+   "room": "",
+   "professor": "",
+   "meetings": [
+    {
+     "days": [
+      "T",
+      "TH"
+     ],
+     "start": "08:30",
+     "stop": "09:50",
+     "start_date": "2026-05-04",
+     "end_date": "2026-08-05"
+    }
+   ]
+  },
+  {
+   "course": "MATH-1250",
+   "faculty": "Faculty of Science",
+   "department": "Mathematics and Statistics",
+   "title": "Laboratory",
+   "section": "51",
+   "full": false,
+   "credits": 3.0,
+   "type": "LAB",
+   "mode": null,
+   "room": "",
+   "professor": "",
+   "meetings": [
+    {
+     "days": [
+      "F"
+     ],
+     "start": "14:30",
+     "stop": "16:20",
+     "start_date": "2026-05-04",
+     "end_date": "2026-08-05"
+    }
+   ]
+  },
+  {
+   "course": "MATH-1730",
+   "faculty": "Faculty of Science",
+   "department": "Mathematics and Statistics",
+   "title": "Integral Calculus",
+   "section": "1",
+   "full": false,
+   "credits": 3.0,
+   "type": "LEC",
+   "mode": null,
+   "room": "",
+   "professor": "",
+   "meetings": [
+    {
+     "days": [
+      "T",
+      "TH"
+     ],
+     "start": "14:30",
+     "stop": "15:50",
+     "start_date": "2026-05-04",
+     "end_date": "2026-08-05"
+    }
+   ]
+  },
+  {
+   "course": "MATH-1730",
+   "faculty": "Faculty of Science",
+   "department": "Mathematics and Statistics",
+   "title": "Laboratory",
+   "section": "51",
+   "full": false,
+   "credits": 3.0,
+   "type": "LAB",
+   "mode": null,
+   "room": "",
+   "professor": "",
+   "meetings": [
+    {
+     "days": [
+      "F"
+     ],
+     "start": "12:30",
+     "stop": "13:20",
+     "start_date": "2026-05-04",
+     "end_date": "2026-08-05"
+    }
+   ]
+  },
+  {
+   "course": "MATH-1980",
+   "faculty": "Faculty of Science",
+   "department": "Mathematics and Statistics",
+   "title": "Mathematics for Business",
+   "section": "1",
+   "full": false,
+   "credits": 3.0,
+   "type": "LEC",
+   "mode": null,
+   "room": "",
+   "professor": "",
+   "meetings": [
+    {
+     "days": [
+      "M",
+      "W"
+     ],
+     "start": "11:30",
+     "stop": "12:50",
+     "start_date": "2026-05-04",
+     "end_date": "2026-08-05"
+    }
+   ]
+  },
+  {
+   "course": "MATH-1980",
+   "faculty": "Faculty of Science",
+   "department": "Mathematics and Statistics",
+   "title": "Laboratory",
+   "section": "51",
+   "full": false,
+   "credits": 3.0,
+   "type": "LAB",
+   "mode": null,
+   "room": "",
+   "professor": "",
+   "meetings": [
+    {
+     "days": [
+      "F"
+     ],
+     "start": "09:30",
+     "stop": "10:20",
+     "start_date": "2026-05-04",
+     "end_date": "2026-08-05"
+    }
+   ]
+  },
+  {
+   "course": "MATH-2780",
+   "faculty": "Faculty of Science",
+   "department": "Mathematics and Statistics",
+   "title": "Vector Calculus",
+   "section": "1",
+   "full": false,
+   "credits": 3.0,
+   "type": "LEC",
+   "mode": null,
+   "room": "",
+   "professor": "",
+   "meetings": [
+    {
+     "days": [
+      "T",
+      "TH"
+     ],
+     "start": "10:00",
+     "stop": "11:20",
+     "start_date": "2026-05-04",
+     "end_date": "2026-08-05"
+    }
+   ]
+  },
+  {
+   "course": "MATH-2780",
+   "faculty": "Faculty of Science",
+   "department": "Mathematics and Statistics",
+   "title": "Laboratory",
+   "section": "51",
+   "full": false,
+   "credits": 3.0,
+   "type": "LAB",
+   "mode": null,
+   "room": "",
+   "professor": "",
+   "meetings": [
+    {
+     "days": [
+      "F"
+     ],
+     "start": "10:30",
+     "stop": "11:20",
+     "start_date": "2026-05-04",
+     "end_date": "2026-08-05"
+    }
+   ]
+  },
+  {
+   "course": "MATH-2790",
+   "faculty": "Faculty of Science",
+   "department": "Mathematics and Statistics",
+   "title": "Differential Equations",
+   "section": "1",
+   "full": false,
+   "credits": 3.0,
+   "type": "LEC",
+   "mode": null,
+   "room": "",
+   "professor": "",
+   "meetings": [
+    {
+     "days": [
+      "T",
+      "TH"
+     ],
+     "start": "11:30",
+     "stop": "12:50",
+     "start_date": "2026-05-04",
+     "end_date": "2026-08-05"
+    }
+   ]
+  },
+  {
+   "course": "MATH-2790",
+   "faculty": "Faculty of Science",
+   "department": "Mathematics and Statistics",
+   "title": "Laboratory",
+   "section": "51",
+   "full": false,
+   "credits": 3.0,
+   "type": "LAB",
+   "mode": null,
+   "room": "",
+   "professor": "",
+   "meetings": [
+    {
+     "days": [
+      "F"
+     ],
+     "start": "11:30",
+     "stop": "12:20",
+     "start_date": "2026-05-04",
+     "end_date": "2026-08-05"
+    }
+   ]
+  },
+  {
+   "course": "STAT-2910",
+   "faculty": "Faculty of Science",
+   "department": "Mathematics and Statistics",
+   "title": "Statistics for the Sciences",
+   "section": "1",
+   "full": false,
+   "credits": 3.0,
+   "type": "LEC",
+   "mode": null,
+   "room": "",
+   "professor": "",
+   "meetings": [
+    {
+     "days": [
+      "T",
+      "TH"
+     ],
+     "start": "13:00",
+     "stop": "14:20",
+     "start_date": "2026-05-04",
+     "end_date": "2026-08-05"
+    }
+   ]
+  },
+  {
+   "course": "STAT-2910",
+   "faculty": "Faculty of Science",
+   "department": "Mathematics and Statistics",
+   "title": "Statistics for the Sciences",
+   "section": "91",
+   "full": false,
+   "credits": 3.0,
+   "type": "LEC",
+   "mode": null,
+   "room": "",
+   "professor": "",
+   "meetings": [],
+   "problem": "1 start times, 0 stop times, dates [1, 1]"
+  },
+  {
+   "course": "STAT-2910",
+   "faculty": "Faculty of Science",
+   "department": "Mathematics and Statistics",
+   "title": "Laboratory",
+   "section": "51",
+   "full": false,
+   "credits": 3.0,
+   "type": "LAB",
+   "mode": null,
+   "room": "",
+   "professor": "",
+   "meetings": [
+    {
+     "days": [
+      "F"
+     ],
+     "start": "16:30",
+     "stop": "17:20",
+     "start_date": "2026-05-04",
+     "end_date": "2026-08-05"
+    }
+   ]
+  },
+  {
+   "course": "STAT-2910",
+   "faculty": "Faculty of Science",
+   "department": "Mathematics and Statistics",
+   "title": "Laboratory",
+   "section": "52",
+   "full": false,
+   "credits": 3.0,
+   "type": "LAB",
+   "mode": null,
+   "room": "",
+   "professor": "",
+   "meetings": []
+  },
+  {
+   "course": "PHYS-1000",
+   "faculty": "Faculty of Science",
+   "department": "Physics",
+   "title": "Introduction to Astronomy I",
+   "section": "91",
+   "full": false,
+   "credits": 3.0,
+   "type": "LEC",
+   "mode": null,
+   "room": "",
+   "professor": "",
+   "meetings": []
+  },
+  {
+   "course": "PHYS-2040",
+   "faculty": "Faculty of Science",
+   "department": "Physics",
+   "title": "History of Astronomy",
+   "section": "91",
+   "full": false,
+   "credits": 3.0,
+   "type": "LEC",
+   "mode": null,
+   "room": "",
+   "professor": "",
+   "meetings": []
+  },
+  {
+   "course": "PHYS-2980",
+   "faculty": "Faculty of Science",
+   "department": "Physics",
+   "title": "Co-op Work Term I",
+   "section": "1",
+   "full": false,
+   "credits": 3.0,
+   "type": "LEC",
+   "mode": null,
+   "room": "",
+   "professor": "",
+   "meetings": []
+  },
+  {
+   "course": "PHYS-3980",
+   "faculty": "Faculty of Science",
+   "department": "Physics",
+   "title": "Co-op Work Term II",
+   "section": "91",
+   "full": false,
+   "credits": 3.0,
+   "type": "LEC",
+   "mode": null,
+   "room": "",
+   "professor": "",
+   "meetings": []
+  },
+  {
+   "course": "PHYS-4980",
+   "faculty": "Faculty of Science",
+   "department": "Physics",
+   "title": "Co-op Work Term III",
+   "section": "1",
+   "full": false,
+   "credits": 3.0,
+   "type": "LEC",
+   "mode": null,
+   "room": "",
+   "professor": "",
+   "meetings": []
+  },
+  {
+   "course": "ESCI-1000",
+   "faculty": "Faculty of Science",
+   "department": "School of the Environment",
+   "title": "Natural Hazards and Disasters",
+   "section": "91",
+   "full": true,
+   "credits": 3.0,
+   "type": "LEC",
+   "mode": null,
+   "room": "",
+   "professor": "",
+   "meetings": []
+  },
+  {
+   "course": "ESCI-1020",
+   "faculty": "Faculty of Science",
+   "department": "School of the Environment",
+   "title": "Intro to Planetary Science",
+   "section": "91",
+   "full": false,
+   "credits": 3.0,
+   "type": "LEC",
+   "mode": null,
+   "room": "",
+   "professor": "",
+   "meetings": []
+  },
+  {
+   "course": "ESCI-1130",
+   "faculty": "Faculty of Science",
+   "department": "School of the Environment",
+   "title": "Atmosphere and Climate",
+   "section": "91",
+   "full": false,
+   "credits": 3.0,
+   "type": "LEC",
+   "mode": null,
+   "room": "",
+   "professor": "",
+   "meetings": []
+  },
+  {
+   "course": "ESCI-3755",
+   "faculty": "Faculty of Science",
+   "department": "School of the Environment",
+   "title": "Meth./Great Lakes Geomicrobiol",
+   "section": "1",
+   "full": false,
+   "credits": 3.0,
+   "type": "LEC",
+   "mode": null,
+   "room": "",
+   "professor": "",
+   "meetings": [
+    {
+     "days": [
+      "M",
+      "T",
+      "W",
+      "TH",
+      "F"
+     ],
+     "start": "09:00",
+     "stop": "16:00",
+     "start_date": "2026-08-17",
+     "end_date": "2026-08-28"
+    }
+   ]
+  },
+  {
+   "course": "ACCT-1510",
+   "faculty": "Odette School of Business",
+   "department": null,
+   "title": "Principles of Financial Acctg",
+   "section": "91",
+   "full": true,
+   "credits": 3.0,
+   "type": "LEC",
+   "mode": null,
+   "room": "",
+   "professor": "",
+   "meetings": [
+    {
+     "days": [
+      "M",
+      "W"
+     ],
+     "start": "17:30",
+     "stop": "18:50",
+     "start_date": "2026-05-04",
+     "end_date": "2026-08-05"
+    }
+   ]
+  },
+  {
+   "course": "ACCT-2510",
+   "faculty": "Odette School of Business",
+   "department": null,
+   "title": "Intro: Financial Acctg Theory",
+   "section": "1",
+   "full": false,
+   "credits": 3.0,
+   "type": "LEC",
+   "mode": null,
+   "room": "",
+   "professor": "",
+   "meetings": [
+    {
+     "days": [
+      "T",
+      "TH"
+     ],
+     "start": "19:00",
+     "stop": "20:20",
+     "start_date": "2026-05-04",
+     "end_date": "2026-08-05"
+    }
+   ]
+  },
+  {
+   "course": "ACCT-2520",
+   "faculty": "Odette School of Business",
+   "department": null,
+   "title": "Accounting Theory I",
+   "section": "1",
+   "full": false,
+   "credits": 3.0,
+   "type": "LEC",
+   "mode": null,
+   "room": "",
+   "professor": "",
+   "meetings": [
+    {
+     "days": [
+      "M",
+      "W"
+     ],
+     "start": "11:30",
+     "stop": "12:50",
+     "start_date": "2026-05-04",
+     "end_date": "2026-08-05"
+    }
+   ]
+  },
+  {
+   "course": "ACCT-2550",
+   "faculty": "Odette School of Business",
+   "department": null,
+   "title": "Principles of Managerial Acctg",
+   "section": "1",
+   "full": false,
+   "credits": 3.0,
+   "type": "LEC",
+   "mode": null,
+   "room": "",
+   "professor": "",
+   "meetings": [
+    {
+     "days": [
+      "T"
+     ],
+     "start": "11:30",
+     "stop": "12:50",
+     "start_date": "2026-05-04",
+     "end_date": "2026-08-05"
+    },
+    {
+     "days": [
+      "TH"
+     ],
+     "start": "11:30",
+     "stop": "12:50",
+     "start_date": "2026-05-04",
+     "end_date": "2026-08-05"
+    }
+   ]
+  },
+  {
+   "course": "ACCT-3520",
+   "faculty": "Odette School of Business",
+   "department": null,
+   "title": "Accounting Theory II",
+   "section": "1",
+   "full": false,
+   "credits": 3.0,
+   "type": "LEC",
+   "mode": null,
+   "room": "",
+   "professor": "",
+   "meetings": [
+    {
+     "days": [
+      "T",
+      "TH"
+     ],
+     "start": "14:30",
+     "stop": "15:50",
+     "start_date": "2026-05-04",
+     "end_date": "2026-08-05"
+    }
+   ]
+  },
+  {
+   "course": "ACCT-3560",
+   "faculty": "Odette School of Business",
+   "department": null,
+   "title": "Adv Mmgt Accounting & Analysis",
+   "section": "1",
+   "full": false,
+   "credits": 3.0,
+   "type": "LEC",
+   "mode": null,
+   "room": "",
+   "professor": "",
+   "meetings": [
+    {
+     "days": [
+      "M",
+      "W"
+     ],
+     "start": "13:00",
+     "stop": "14:20",
+     "start_date": "2026-05-04",
+     "end_date": "2026-08-05"
+    }
+   ]
+  },
+  {
+   "course": "ACCT-3580",
+   "faculty": "Odette School of Business",
+   "department": null,
+   "title": "Accounting Information Systems",
+   "section": "1",
+   "full": false,
+   "credits": 3.0,
+   "type": "LEC",
+   "mode": null,
+   "room": "",
+   "professor": "",
+   "meetings": [
+    {
+     "days": [
+      "T",
+      "TH"
+     ],
+     "start": "16:00",
+     "stop": "17:20",
+     "start_date": "2026-05-04",
+     "end_date": "2026-08-05"
+    }
+   ]
+  },
+  {
+   "course": "ACCT-3600",
+   "faculty": "Odette School of Business",
+   "department": null,
+   "title": "Auditing I",
+   "section": "1",
+   "full": false,
+   "credits": 3.0,
+   "type": "LEC",
+   "mode": null,
+   "room": "",
+   "professor": "",
+   "meetings": [
+    {
+     "days": [
+      "T"
+     ],
+     "start": "13:00",
+     "stop": "14:20",
+     "start_date": "2026-05-04",
+     "end_date": "2026-08-05"
+    },
+    {
+     "days": [
+      "TH"
+     ],
+     "start": "13:00",
+     "stop": "14:20",
+     "start_date": "2026-05-04",
+     "end_date": "2026-08-05"
+    }
+   ]
+  },
+  {
+   "course": "ACCT-3610",
+   "faculty": "Odette School of Business",
+   "department": null,
+   "title": "Taxation I",
+   "section": "1",
+   "full": false,
+   "credits": 3.0,
+   "type": "LEC",
+   "mode": null,
+   "room": "",
+   "professor": "",
+   "meetings": [
+    {
+     "days": [
+      "T",
+      "TH"
+     ],
+     "start": "16:00",
+     "stop": "17:20",
+     "start_date": "2026-05-04",
+     "end_date": "2026-08-05"
+    }
+   ]
+  },
+  {
+   "course": "ACCT-4570",
+   "faculty": "Odette School of Business",
+   "department": null,
+   "title": "Advanced Accounting I",
+   "section": "1",
+   "full": false,
+   "credits": 3.0,
+   "type": "LEC",
+   "mode": null,
+   "room": "",
+   "professor": "",
+   "meetings": [
+    {
+     "days": [
+      "M",
+      "W"
+     ],
+     "start": "19:00",
+     "stop": "20:20",
+     "start_date": "2026-05-04",
+     "end_date": "2026-08-05"
+    }
+   ]
+  },
+  {
+   "course": "ACCT-4590",
+   "faculty": "Odette School of Business",
+   "department": null,
+   "title": "Adv Topics: Managerial Acctg",
+   "section": "1",
+   "full": false,
+   "credits": 3.0,
+   "type": "LEC",
+   "mode": null,
+   "room": "",
+   "professor": "",
+   "meetings": [
+    {
+     "days": [
+      "M",
+      "W"
+     ],
+     "start": "11:30",
+     "stop": "12:50",
+     "start_date": "2026-05-04",
+     "end_date": "2026-08-05"
+    }
+   ]
+  },
+  {
+   "course": "ACCT-4600",
+   "faculty": "Odette School of Business",
+   "department": null,
+   "title": "Auditing II",
+   "section": "1",
+   "full": false,
+   "credits": 3.0,
+   "type": "LEC",
+   "mode": null,
+   "room": "",
+   "professor": "",
+   "meetings": [
+    {
+     "days": [
+      "T",
+      "TH"
+     ],
+     "start": "13:00",
+     "stop": "14:20",
+     "start_date": "2026-05-04",
+     "end_date": "2026-08-05"
+    }
+   ]
+  },
+  {
+   "course": "ACCT-4610",
+   "faculty": "Odette School of Business",
+   "department": null,
+   "title": "Taxation II",
+   "section": "1",
+   "full": false,
+   "credits": 3.0,
+   "type": "LEC",
+   "mode": null,
+   "room": "",
+   "professor": "",
+   "meetings": [
+    {
+     "days": [
+      "M",
+      "W"
+     ],
+     "start": "16:00",
+     "stop": "17:20",
+     "start_date": "2026-05-04",
+     "end_date": "2026-08-05"
+    }
+   ]
+  },
+  {
+   "course": "FINA-2700",
+   "faculty": "Odette School of Business",
+   "department": null,
+   "title": "Business Finance I",
+   "section": "1",
+   "full": false,
+   "credits": 3.0,
+   "type": "LEC",
+   "mode": null,
+   "room": "",
+   "professor": "",
+   "meetings": [
+    {
+     "days": [
+      "M",
+      "W"
+     ],
+     "start": "10:00",
+     "stop": "11:20",
+     "start_date": "2026-05-04",
+     "end_date": "2026-08-05"
+    }
+   ]
+  },
+  {
+   "course": "FINA-2710",
+   "faculty": "Odette School of Business",
+   "department": null,
+   "title": "Business Finance II",
+   "section": "1",
+   "full": false,
+   "credits": 3.0,
+   "type": "LEC",
+   "mode": null,
+   "room": "",
+   "professor": "",
+   "meetings": [
+    {
+     "days": [
+      "T",
+      "TH"
+     ],
+     "start": "10:00",
+     "stop": "11:20",
+     "start_date": "2026-05-04",
+     "end_date": "2026-08-05"
+    }
+   ]
+  },
+  {
+   "course": "FINA-3710",
+   "faculty": "Odette School of Business",
+   "department": null,
+   "title": "Intermediate Finance",
+   "section": "1",
+   "full": false,
+   "credits": 3.0,
+   "type": "LEC",
+   "mode": null,
+   "room": "",
+   "professor": "",
+   "meetings": [
+    {
+     "days": [
+      "M",
+      "W"
+     ],
+     "start": "10:00",
+     "stop": "11:20",
+     "start_date": "2026-05-04",
+     "end_date": "2026-08-05"
+    }
+   ]
+  },
+  {
+   "course": "FINA-3790",
+   "faculty": "Odette School of Business",
+   "department": null,
+   "title": "International Financial Mgmt",
+   "section": "1",
+   "full": false,
+   "credits": 3.0,
+   "type": "LEC",
+   "mode": null,
+   "room": "",
+   "professor": "",
+   "meetings": [
+    {
+     "days": [
+      "M",
+      "W"
+     ],
+     "start": "14:30",
+     "stop": "15:50",
+     "start_date": "2026-05-04",
+     "end_date": "2026-08-05"
+    }
+   ]
+  },
+  {
+   "course": "FINA-4740",
+   "faculty": "Odette School of Business",
+   "department": null,
+   "title": "Corporate Financial Strategy",
+   "section": "1",
+   "full": false,
+   "credits": 3.0,
+   "type": "LEC",
+   "mode": null,
+   "room": "",
+   "professor": "",
+   "meetings": [
+    {
+     "days": [
+      "T",
+      "TH"
+     ],
+     "start": "16:00",
+     "stop": "17:20",
+     "start_date": "2026-05-04",
+     "end_date": "2026-08-05"
+    }
+   ]
+  },
+  {
+   "course": "MGMT-1000",
+   "faculty": "Odette School of Business",
+   "department": null,
+   "title": "Business Communications",
+   "section": "1",
+   "full": false,
+   "credits": 3.0,
+   "type": "LEC",
+   "mode": null,
+   "room": "",
+   "professor": "",
+   "meetings": [
+    {
+     "days": [
+      "M",
+      "W"
+     ],
+     "start": "10:00",
+     "stop": "11:20",
+     "start_date": "2026-05-04",
+     "end_date": "2026-08-05"
+    }
+   ]
+  },
+  {
+   "course": "MGMT-2400",
+   "faculty": "Odette School of Business",
+   "department": null,
+   "title": "Organizational Behaviour",
+   "section": "30",
+   "full": false,
+   "credits": 3.0,
+   "type": "LEC",
+   "mode": null,
+   "room": "",
+   "professor": "",
+   "meetings": [
+    {
+     "days": [
+      "T",
+      "TH"
+     ],
+     "start": "19:00",
+     "stop": "20:20",
+     "start_date": "2026-05-04",
+     "end_date": "2026-08-05"
+    }
+   ]
+  },
+  {
+   "course": "MGMT-2430",
+   "faculty": "Odette School of Business",
+   "department": null,
+   "title": "Human Resources Management",
+   "section": "1",
+   "full": false,
+   "credits": 3.0,
+   "type": "LEC",
+   "mode": null,
+   "room": "",
+   "professor": "",
+   "meetings": [
+    {
+     "days": [
+      "M"
+     ],
+     "start": "19:00",
+     "stop": "21:50",
+     "start_date": "2026-05-04",
+     "end_date": "2026-08-05"
+    }
+   ]
+  },
+  {
+   "course": "MGMT-3000",
+   "faculty": "Odette School of Business",
+   "department": null,
+   "title": "Bus Ethics in a Global Context",
+   "section": "30",
+   "full": false,
+   "credits": 3.0,
+   "type": "LEC",
+   "mode": null,
+   "room": "",
+   "professor": "",
+   "meetings": [
+    {
+     "days": [
+      "T"
+     ],
+     "start": "19:00",
+     "stop": "21:50",
+     "start_date": "2026-05-04",
+     "end_date": "2026-08-05"
+    }
+   ]
+  },
+  {
+   "course": "MGMT-4410",
+   "faculty": "Odette School of Business",
+   "department": null,
+   "title": "Training and Development",
+   "section": "30",
+   "full": false,
+   "credits": 3.0,
+   "type": "LEC",
+   "mode": null,
+   "room": "",
+   "professor": "",
+   "meetings": [
+    {
+     "days": [
+      "W"
+     ],
+     "start": "19:00",
+     "stop": "21:50",
+     "start_date": "2026-05-04",
+     "end_date": "2026-08-05"
+    }
+   ]
+  },
+  {
+   "course": "MGMT-4480",
+   "faculty": "Odette School of Business",
+   "department": null,
+   "title": "Employment Law",
+   "section": "30",
+   "full": false,
+   "credits": 3.0,
+   "type": "LEC",
+   "mode": null,
+   "room": "",
+   "professor": "",
+   "meetings": [
+    {
+     "days": [
+      "M"
+     ],
+     "start": "19:00",
+     "stop": "21:50",
+     "start_date": "2026-05-04",
+     "end_date": "2026-08-05"
+    }
+   ]
+  },
+  {
+   "course": "MKTG-1310",
+   "faculty": "Odette School of Business",
+   "department": null,
+   "title": "Principles of Marketing",
+   "section": "1",
+   "full": true,
+   "credits": 3.0,
+   "type": "LEC",
+   "mode": null,
+   "room": "",
+   "professor": "",
+   "meetings": []
+  },
+  {
+   "course": "MKTG-3340",
+   "faculty": "Odette School of Business",
+   "department": null,
+   "title": "Consumer Behaviour",
+   "section": "1",
+   "full": false,
+   "credits": 3.0,
+   "type": "LEC",
+   "mode": null,
+   "room": "",
+   "professor": "",
+   "meetings": []
+  },
+  {
+   "course": "MKTG-4360",
+   "faculty": "Odette School of Business",
+   "department": null,
+   "title": "Advertising Management",
+   "section": "91",
+   "full": false,
+   "credits": 3.0,
+   "type": "LEC",
+   "mode": null,
+   "room": "",
+   "professor": "",
+   "meetings": []
+  },
+  {
+   "course": "MKTG-4950",
+   "faculty": "Odette School of Business",
+   "department": null,
+   "title": "Mktg Principles/Service Sect",
+   "section": "1",
+   "full": true,
+   "credits": 3.0,
+   "type": "LEC",
+   "mode": null,
+   "room": "",
+   "professor": "",
+   "meetings": []
+  },
+  {
+   "course": "MKTG-4950",
+   "faculty": "Odette School of Business",
+   "department": null,
+   "title": "Social Media Strat/Lux Brands",
+   "section": "2",
+   "full": true,
+   "credits": 3.0,
+   "type": "LEC",
+   "mode": null,
+   "room": "",
+   "professor": "",
+   "meetings": []
+  },
+  {
+   "course": "MKTG-4950",
+   "faculty": "Odette School of Business",
+   "department": null,
+   "title": "Applied Social Media Mktg",
+   "section": "3",
+   "full": true,
+   "credits": 3.0,
+   "type": "LEC",
+   "mode": null,
+   "room": "",
+   "professor": "",
+   "meetings": []
+  },
+  {
+   "course": "MSCI-1000",
+   "faculty": "Odette School of Business",
+   "department": null,
+   "title": "Intro - Business Data Analysis",
+   "section": "1",
+   "full": false,
+   "credits": 3.0,
+   "type": "LEC",
+   "mode": null,
+   "room": "",
+   "professor": "",
+   "meetings": [
+    {
+     "days": [
+      "M",
+      "W"
+     ],
+     "start": "14:30",
+     "stop": "15:50",
+     "start_date": "2026-05-04",
+     "end_date": "2026-08-05"
+    }
+   ]
+  },
+  {
+   "course": "MSCI-2020",
+   "faculty": "Odette School of Business",
+   "department": null,
+   "title": "Business Data Analysis",
+   "section": "1",
+   "full": false,
+   "credits": 3.0,
+   "type": "LEC",
+   "mode": null,
+   "room": "",
+   "professor": "",
+   "meetings": [
+    {
+     "days": [
+      "M",
+      "W"
+     ],
+     "start": "11:30",
+     "stop": "12:50",
+     "start_date": "2026-05-04",
+     "end_date": "2026-08-05"
+    }
+   ]
+  },
+  {
+   "course": "MSCI-2130",
+   "faculty": "Odette School of Business",
+   "department": null,
+   "title": "Intro to Mgmt Info Systems",
+   "section": "1",
+   "full": false,
+   "credits": 3.0,
+   "type": "LEC",
+   "mode": null,
+   "room": "",
+   "professor": "",
+   "meetings": [
+    {
+     "days": [
+      "M",
+      "W"
+     ],
+     "start": "16:00",
+     "stop": "17:20",
+     "start_date": "2026-05-04",
+     "end_date": "2026-08-05"
+    }
+   ]
+  },
+  {
+   "course": "MSCI-2200",
+   "faculty": "Odette School of Business",
+   "department": null,
+   "title": "Quantitative Decision Models I",
+   "section": "1",
+   "full": false,
+   "credits": 3.0,
+   "type": "LEC",
+   "mode": null,
+   "room": "",
+   "professor": "",
+   "meetings": [
+    {
+     "days": [
+      "M",
+      "W"
+     ],
+     "start": "17:30",
+     "stop": "18:50",
+     "start_date": "2026-05-04",
+     "end_date": "2026-08-05"
+    }
+   ]
+  },
+  {
+   "course": "MSCI-3310",
+   "faculty": "Odette School of Business",
+   "department": null,
+   "title": "Operations Management I",
+   "section": "1",
+   "full": false,
+   "credits": 3.0,
+   "type": "LEC",
+   "mode": null,
+   "room": "",
+   "professor": "",
+   "meetings": [
+    {
+     "days": [
+      "T",
+      "TH"
+     ],
+     "start": "17:30",
+     "stop": "18:50",
+     "start_date": "2026-05-04",
+     "end_date": "2026-08-05"
+    }
+   ]
+  },
+  {
+   "course": "MSCI-4950",
+   "faculty": "Odette School of Business",
+   "department": null,
+   "title": "AI & Analytics in Education",
+   "section": "1",
+   "full": true,
+   "credits": 3.0,
+   "type": "LEC",
+   "mode": null,
+   "room": "",
+   "professor": "",
+   "meetings": []
+  },
+  {
+   "course": "STEN-1000",
+   "faculty": "Odette School of Business",
+   "department": null,
+   "title": "Introduction to Business",
+   "section": "30",
+   "full": false,
+   "credits": 3.0,
+   "type": "LEC",
+   "mode": null,
+   "room": "",
+   "professor": "",
+   "meetings": [
+    {
+     "days": [
+      "M",
+      "W"
+     ],
+     "start": "19:00",
+     "stop": "20:20",
+     "start_date": "2026-05-04",
+     "end_date": "2026-08-05"
+    }
+   ]
+  },
+  {
+   "course": "STEN-2050",
+   "faculty": "Odette School of Business",
+   "department": null,
+   "title": "B. Comm. Co-op Work Term I",
+   "section": "1",
+   "full": true,
+   "credits": 3.0,
+   "type": "LEC",
+   "mode": null,
+   "room": "",
+   "professor": "",
+   "meetings": []
+  },
+  {
+   "course": "STEN-2900",
+   "faculty": "Odette School of Business",
+   "department": null,
+   "title": "Fundamentals of Entrepreneur",
+   "section": "1",
+   "full": false,
+   "credits": 3.0,
+   "type": "LEC",
+   "mode": null,
+   "room": "",
+   "professor": "",
+   "meetings": [
+    {
+     "days": [
+      "T"
+     ],
+     "start": "13:00",
+     "stop": "15:50",
+     "start_date": "2026-05-04",
+     "end_date": "2026-08-05"
+    }
+   ]
+  },
+  {
+   "course": "STEN-3050",
+   "faculty": "Odette School of Business",
+   "department": null,
+   "title": "B. Comm. Co-op Work Term II",
+   "section": "1",
+   "full": true,
+   "credits": 3.0,
+   "type": "LEC",
+   "mode": null,
+   "room": "",
+   "professor": "",
+   "meetings": []
+  },
+  {
+   "course": "STEN-3930",
+   "faculty": "Odette School of Business",
+   "department": null,
+   "title": "International Business",
+   "section": "1",
+   "full": false,
+   "credits": 3.0,
+   "type": "LEC",
+   "mode": null,
+   "room": "",
+   "professor": "",
+   "meetings": [
+    {
+     "days": [
+      "M",
+      "W"
+     ],
+     "start": "13:00",
+     "stop": "14:20",
+     "start_date": "2026-05-04",
+     "end_date": "2026-08-05"
+    }
+   ]
+  },
+  {
+   "course": "STEN-3970",
+   "faculty": "Odette School of Business",
+   "department": null,
+   "title": "Law & Business Administration",
+   "section": "1",
+   "full": false,
+   "credits": 3.0,
+   "type": "LEC",
+   "mode": null,
+   "room": "",
+   "professor": "",
+   "meetings": [
+    {
+     "days": [
+      "M",
+      "W"
+     ],
+     "start": "16:00",
+     "stop": "17:20",
+     "start_date": "2026-05-04",
+     "end_date": "2026-08-05"
+    }
+   ]
+  },
+  {
+   "course": "STEN-4050",
+   "faculty": "Odette School of Business",
+   "department": null,
+   "title": "B. Comm. Co-op Work Term III",
+   "section": "1",
+   "full": true,
+   "credits": 3.0,
+   "type": "LEC",
+   "mode": null,
+   "room": "",
+   "professor": "",
+   "meetings": []
+  },
+  {
+   "course": "STEN-4980",
+   "faculty": "Odette School of Business",
+   "department": null,
+   "title": "Strategic Management",
+   "section": "30",
+   "full": true,
+   "credits": 3.0,
+   "type": "LEC",
+   "mode": null,
+   "room": "",
+   "professor": "",
+   "meetings": [
+    {
+     "days": [
+      "TH"
+     ],
+     "start": "19:00",
+     "stop": "21:50",
+     "start_date": "2026-05-04",
+     "end_date": "2026-08-05"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,1847 @@
+{
+ "programs": [
+  {
+   "name": "Bachelor of Computer Science (General)",
+   "total": 30,
+   "items": [
+    {
+     "label": "a",
+     "text": "COMP-1000, COMP-1400, COMP-1410, COMP-2120, COMP-2540, COMP-2560, COMP-2650, COMP- 3057, COMP-3150, COMP-3220, COMP-3300, COMP-3340 (or COMP-3670), plus two additional Computer Science courses (excluding COMP-XXX7).",
+     "required": [
+      [
+       "COMP-1000"
+      ],
+      [
+       "COMP-1400"
+      ],
+      [
+       "COMP-1410"
+      ],
+      [
+       "COMP-2120"
+      ],
+      [
+       "COMP-2540"
+      ],
+      [
+       "COMP-2560"
+      ],
+      [
+       "COMP-2650"
+      ],
+      [
+       "COMP-3057"
+      ],
+      [
+       "COMP-3150"
+      ],
+      [
+       "COMP-3220"
+      ],
+      [
+       "COMP-3300"
+      ],
+      [
+       "COMP-3340",
+       "COMP-3670"
+      ]
+     ],
+     "rule": "two additional Computer Science courses",
+     "notes": [],
+     "options": []
+    },
+    {
+     "label": "b",
+     "text": "MATH-1250 (or MATH-1260), MATH-1720 (or MATH-1760), and STAT-2910",
+     "required": [
+      [
+       "MATH-1250",
+       "MATH-1260"
+      ],
+      [
+       "MATH-1720",
+       "MATH-1760"
+      ],
+      [
+       "STAT-2910"
+      ]
+     ],
+     "rule": null,
+     "notes": [],
+     "options": []
+    },
+    {
+     "label": "c",
+     "text": "one course from Arts/Languages, and one from Social Sciences",
+     "required": [],
+     "rule": "one course from Arts/Languages, and one from Social Sciences",
+     "notes": [],
+     "options": []
+    },
+    {
+     "label": "d",
+     "text": "eleven other courses from any area of study, including Computer Science.",
+     "required": [],
+     "rule": "eleven other courses from any area of study, including Computer Science.",
+     "notes": [],
+     "options": []
+    }
+   ]
+  },
+  {
+   "name": "Bachelor of Computer Science (Honours)",
+   "total": 40,
+   "items": [
+    {
+     "label": "a",
+     "text": "COMP-1000, COMP-1400, COMP-1410, COMP-2120, COMP-2140, COMP-2310, COMP-2540, COMP- 2560, COMP-2650, COMP-3057, COMP-3110, COMP-3150, COMP-3220, COMP-3300, COMP-3540, COMP-3670, COMP-4400, COMP-4540, COMP-4960 or COMP-4990 (both 6.0 credit hour courses), plus one additional Computer Science course at the COMP-3XX0 or COMP-4XX0 level.",
+     "required": [
+      [
+       "COMP-1000"
+      ],
+      [
+       "COMP-1400"
+      ],
+      [
+       "COMP-1410"
+      ],
+      [
+       "COMP-2120"
+      ],
+      [
+       "COMP-2140"
+      ],
+      [
+       "COMP-2310"
+      ],
+      [
+       "COMP-2540"
+      ],
+      [
+       "COMP-2560"
+      ],
+      [
+       "COMP-2650"
+      ],
+      [
+       "COMP-3057"
+      ],
+      [
+       "COMP-3110"
+      ],
+      [
+       "COMP-3150"
+      ],
+      [
+       "COMP-3220"
+      ],
+      [
+       "COMP-3300"
+      ],
+      [
+       "COMP-3540"
+      ],
+      [
+       "COMP-3670"
+      ],
+      [
+       "COMP-4400"
+      ],
+      [
+       "COMP-4540"
+      ],
+      [
+       "COMP-4960",
+       "COMP-4990"
+      ]
+     ],
+     "rule": "one additional Computer Science course at the COMP-3XX0 or COMP-4XX0 level.",
+     "notes": [
+      "both 6.0 credit hour courses"
+     ],
+     "options": []
+    },
+    {
+     "label": "b",
+     "text": "MATH-1020, MATH-1250 (or MATH-1260), MATH-1720 (or MATH-1760), MATH-1730, MATH-3940 (or MATH-3800) and STAT-2910 (or STAT-2920)",
+     "required": [
+      [
+       "MATH-1020"
+      ],
+      [
+       "MATH-1250",
+       "MATH-1260"
+      ],
+      [
+       "MATH-1720",
+       "MATH-1760"
+      ],
+      [
+       "MATH-1730"
+      ],
+      [
+       "MATH-3940",
+       "MATH-3800"
+      ],
+      [
+       "STAT-2910",
+       "STAT-2920"
+      ]
+     ],
+     "rule": null,
+     "notes": [],
+     "options": []
+    },
+    {
+     "label": "c",
+     "text": "three courses from Arts, Languages or Social Sciences, with at least one from Arts/Languages and one from Social Sciences.",
+     "required": [],
+     "rule": "three courses from Arts, Languages or Social Sciences, with at least one from Arts/Languages and one from Social Sciences.",
+     "notes": [],
+     "options": []
+    },
+    {
+     "label": "d",
+     "text": "three courses at the 2XXX-4XXX level from Mathematics/Statistics or Computer Science (excluding COMP-XXX7);*",
+     "required": [],
+     "rule": "three courses at the 2XXX-4XXX level from Mathematics/Statistics or Computer Science *",
+     "notes": [],
+     "options": []
+    },
+    {
+     "label": "e",
+     "text": "seven other courses from any area of study, including Computer Science.",
+     "required": [],
+     "rule": "seven other courses from any area of study, including Computer Science.",
+     "notes": [],
+     "options": []
+    }
+   ]
+  },
+  {
+   "name": "Bachelor of Computer Science (Honours Applied Computing)",
+   "total": 40,
+   "items": [
+    {
+     "label": "a",
+     "text": "COMP-1000, COMP-1400, COMP-1410, COMP-2120, COMP-2540, COMP-2560, COMP-2650, COMP- 3057, COMP-3150, COMP-3220, COMP-3300, COMP-3340, COMP-3400, COMP-3670, COMP-4990 (6 credit course), COMP-4150, COMP-4200, COMP-4220, COMP-4250, and two other Computer Science courses (excluding COMP- XXX7).",
+     "required": [
+      [
+       "COMP-1000"
+      ],
+      [
+       "COMP-1400"
+      ],
+      [
+       "COMP-1410"
+      ],
+      [
+       "COMP-2120"
+      ],
+      [
+       "COMP-2540"
+      ],
+      [
+       "COMP-2560"
+      ],
+      [
+       "COMP-2650"
+      ],
+      [
+       "COMP-3057"
+      ],
+      [
+       "COMP-3150"
+      ],
+      [
+       "COMP-3220"
+      ],
+      [
+       "COMP-3300"
+      ],
+      [
+       "COMP-3340"
+      ],
+      [
+       "COMP-3400"
+      ],
+      [
+       "COMP-3670"
+      ],
+      [
+       "COMP-4990"
+      ],
+      [
+       "COMP-4150"
+      ],
+      [
+       "COMP-4200"
+      ],
+      [
+       "COMP-4220"
+      ],
+      [
+       "COMP-4250"
+      ]
+     ],
+     "rule": null,
+     "notes": [
+      "6 credit course",
+      "two other Computer Science courses"
+     ],
+     "options": []
+    },
+    {
+     "label": "b",
+     "text": "MATH-1250 (or MATH-1260), MATH-1720 (or MATH-1760), and STAT-2910",
+     "required": [
+      [
+       "MATH-1250",
+       "MATH-1260"
+      ],
+      [
+       "MATH-1720",
+       "MATH-1760"
+      ],
+      [
+       "STAT-2910"
+      ]
+     ],
+     "rule": null,
+     "notes": [],
+     "options": []
+    },
+    {
+     "label": "c",
+     "text": "One course from Arts/Languages, and one from Social Sciences",
+     "required": [],
+     "rule": "One course from Arts/Languages, and one from Social Sciences",
+     "notes": [],
+     "options": []
+    },
+    {
+     "label": "d",
+     "text": "Thirteen other courses from any area of study, including Computer Science",
+     "required": [],
+     "rule": "Thirteen other courses from any area of study, including Computer Science",
+     "notes": [],
+     "options": []
+    }
+   ]
+  },
+  {
+   "name": "Bachelor of Science (Honours Computer Information Systems)",
+   "total": 40,
+   "items": [
+    {
+     "label": "a",
+     "text": "Computer Science: COMP-1000, COMP-1400, COMP-1410, COMP-2120, COMP-2540, COMP-2560, COMP-2650, COMP-3057, COMP-3150, COMP-3220, COMP-3300, COMP-3340, COMP-3400, COMP- 4990 (a 6.0 credit hour course), plus two additional Computer Science course at the COMP-3XX0 or COMP-4XX0 level.",
+     "required": [
+      [
+       "COMP-1000"
+      ],
+      [
+       "COMP-1400"
+      ],
+      [
+       "COMP-1410"
+      ],
+      [
+       "COMP-2120"
+      ],
+      [
+       "COMP-2540"
+      ],
+      [
+       "COMP-2560"
+      ],
+      [
+       "COMP-2650"
+      ],
+      [
+       "COMP-3057"
+      ],
+      [
+       "COMP-3150"
+      ],
+      [
+       "COMP-3220"
+      ],
+      [
+       "COMP-3300"
+      ],
+      [
+       "COMP-3340"
+      ],
+      [
+       "COMP-3400"
+      ],
+      [
+       "COMP-4990"
+      ]
+     ],
+     "rule": "two additional Computer Science course at the COMP-3XX0 or COMP-4XX0 level.",
+     "notes": [
+      "a 6.0 credit hour course"
+     ],
+     "options": []
+    },
+    {
+     "label": "b",
+     "text": "Business: ACCT-1510, ACCT-2550, FINA-2700, MKTG-1310, and STEN-1000, plus four additional Business courses, but excluding MSCI-2020, MSCI-2130, MSCI-2200 and MSCI-3200.",
+     "required": [
+      [
+       "ACCT-1510"
+      ],
+      [
+       "ACCT-2550"
+      ],
+      [
+       "FINA-2700"
+      ],
+      [
+       "MKTG-1310"
+      ],
+      [
+       "STEN-1000"
+      ]
+     ],
+     "rule": "four additional Business courses",
+     "notes": [],
+     "options": []
+    },
+    {
+     "label": "c",
+     "text": "MATH-1250 (or MATH-1260), MATH-1720 (or MATH-1760), and STAT-2910",
+     "required": [
+      [
+       "MATH-1250",
+       "MATH-1260"
+      ],
+      [
+       "MATH-1720",
+       "MATH-1760"
+      ],
+      [
+       "STAT-2910"
+      ]
+     ],
+     "rule": null,
+     "notes": [],
+     "options": []
+    },
+    {
+     "label": "d",
+     "text": "three courses from Arts, Languages or Social Sciences, with at least one from Arts/Languages and one from Social Sciences.",
+     "required": [],
+     "rule": "three courses from Arts, Languages or Social Sciences, with at least one from Arts/Languages and one from Social Sciences.",
+     "notes": [],
+     "options": []
+    },
+    {
+     "label": "e",
+     "text": "six additional courses from any area of study excluding Business.",
+     "required": [],
+     "rule": "six additional courses from any area of study",
+     "notes": [],
+     "options": []
+    },
+    {
+     "label": "f",
+     "text": "ECON-1100, ECON-1110.",
+     "required": [
+      [
+       "ECON-1100"
+      ],
+      [
+       "ECON-1110"
+      ]
+     ],
+     "rule": null,
+     "notes": [],
+     "options": []
+    }
+   ]
+  },
+  {
+   "name": "Bachelor of Science (Honours Computer Science with Software Engineering Specialization)",
+   "total": 40,
+   "items": [
+    {
+     "label": "a",
+     "text": "COMP-1000, COMP-1400, COMP-1410, COMP-2120, COMP-2140, COMP-2310, COMP-2540, COMP- 2560, COMP-2650, COMP-2800, COMP-3057, COMP-3110, COMP-3150, COMP-3220, COMP-3300, COMP-3540, COMP-3670, COMP-4110, COMP-4400, COMP-4540, COMP-4800, COMP-4960 or COMP- 4990 (both 6.0 credit hour courses), plus one additional Computer Science course (excluding COMP- XXX7).",
+     "required": [
+      [
+       "COMP-1000"
+      ],
+      [
+       "COMP-1400"
+      ],
+      [
+       "COMP-1410"
+      ],
+      [
+       "COMP-2120"
+      ],
+      [
+       "COMP-2140"
+      ],
+      [
+       "COMP-2310"
+      ],
+      [
+       "COMP-2540"
+      ],
+      [
+       "COMP-2560"
+      ],
+      [
+       "COMP-2650"
+      ],
+      [
+       "COMP-2800"
+      ],
+      [
+       "COMP-3057"
+      ],
+      [
+       "COMP-3110"
+      ],
+      [
+       "COMP-3150"
+      ],
+      [
+       "COMP-3220"
+      ],
+      [
+       "COMP-3300"
+      ],
+      [
+       "COMP-3540"
+      ],
+      [
+       "COMP-3670"
+      ],
+      [
+       "COMP-4110"
+      ],
+      [
+       "COMP-4400"
+      ],
+      [
+       "COMP-4540"
+      ],
+      [
+       "COMP-4800"
+      ],
+      [
+       "COMP-4960",
+       "COMP-4990"
+      ]
+     ],
+     "rule": "one additional Computer Science course",
+     "notes": [
+      "both 6.0 credit hour courses"
+     ],
+     "options": []
+    },
+    {
+     "label": "b",
+     "text": "MATH-1250 (or MATH-1260), MATH-1720 (or MATH-1760), MATH-1730, MATH-1020, and STAT-2920 (or STAT-2910).",
+     "required": [
+      [
+       "MATH-1250",
+       "MATH-1260"
+      ],
+      [
+       "MATH-1720",
+       "MATH-1760"
+      ],
+      [
+       "MATH-1730"
+      ],
+      [
+       "MATH-1020"
+      ],
+      [
+       "STAT-2920",
+       "STAT-2910"
+      ]
+     ],
+     "rule": null,
+     "notes": [],
+     "options": []
+    },
+    {
+     "label": "c",
+     "text": "three courses, one from each category: (i) Dynamics and Psychology: PSYC-1150, PSYC-2180, PHIL- 2280, PHIL-1290, (ii) Professionalism: PHIL-2210, GART-2090, ENGL-1005, IACS-2180, and (iii) Business and Management: MKTG-1310, MGMT-2400, STEN-1000.",
+     "required": [],
+     "rule": "three courses, one from each category: (i) Dynamics and Psychology: PSYC-1150, PSYC-2180, PHIL-2280, PHIL-1290, (ii) Professionalism: PHIL-2210, GART-2090, ENGL-1005, IACS-2180, and (iii) Business and Management: MKTG-1310, MGMT-2400, STEN-1000.",
+     "notes": [],
+     "options": [
+      "PSYC-1150",
+      "PSYC-2180",
+      "PHIL-2280",
+      "PHIL-1290",
+      "PHIL-2210",
+      "GART-2090",
+      "ENGL-1005",
+      "IACS-2180",
+      "MKTG-1310",
+      "MGMT-2400",
+      "STEN-1000"
+     ]
+    },
+    {
+     "label": "d",
+     "text": "two courses from Arts, Languages or Social Sciences, including one from Arts/Languages and one from Social Sciences",
+     "required": [],
+     "rule": "two courses from Arts, Languages or Social Sciences, including one from Arts/Languages and one from Social Sciences",
+     "notes": [],
+     "options": []
+    },
+    {
+     "label": "e",
+     "text": "five additional courses from any area of study, including Computer Science.",
+     "required": [],
+     "rule": "five additional courses from any area of study, including Computer Science.",
+     "notes": [],
+     "options": []
+    },
+    {
+     "label": "f",
+     "text": "one course at the 2XXX-4XXX level from Mathematics/Statistics or Computer Science (excluding COMP-XXX7).",
+     "required": [],
+     "rule": "one course at the 2XXX-4XXX level from Mathematics/Statistics or Computer Science",
+     "notes": [],
+     "options": []
+    }
+   ]
+  },
+  {
+   "name": "Honours Mathematics and Computer Science",
+   "total": 40,
+   "items": [
+    {
+     "label": "a",
+     "text": "Mathematics and Statistics: MATH-1020, MATH-1250 or MATH-1260, MATH-1720 or MATH-1760, MATH-1730, MATH-2250, MATH-2251, MATH-2780, MATH-2790, MATH-3200, MATH-3580, MATH-3581, MATH-3590, STAT-2920, STAT-2950; plus two MATH, STAT or ACSC courses numbered 3XXX or higher.",
+     "required": [
+      [
+       "MATH-1020"
+      ],
+      [
+       "MATH-1250",
+       "MATH-1260"
+      ],
+      [
+       "MATH-1720",
+       "MATH-1760"
+      ],
+      [
+       "MATH-1730"
+      ],
+      [
+       "MATH-2250"
+      ],
+      [
+       "MATH-2251"
+      ],
+      [
+       "MATH-2780"
+      ],
+      [
+       "MATH-2790"
+      ],
+      [
+       "MATH-3200"
+      ],
+      [
+       "MATH-3580"
+      ],
+      [
+       "MATH-3581"
+      ],
+      [
+       "MATH-3590"
+      ],
+      [
+       "STAT-2920"
+      ],
+      [
+       "STAT-2950"
+      ]
+     ],
+     "rule": "two MATH, STAT or ACSC courses numbered 3XXX or higher.",
+     "notes": [],
+     "options": []
+    },
+    {
+     "label": "b",
+     "text": "Computer Science: COMP-1000, COMP-1400, COMP-1410, COMP-2120, COMP-2140, COMP-2310, COMP-2540, COMP-2560, COMP-2650, and COMP-3150; plus three additional COMP courses at the 3XXX level or above.",
+     "required": [
+      [
+       "COMP-1000"
+      ],
+      [
+       "COMP-1400"
+      ],
+      [
+       "COMP-1410"
+      ],
+      [
+       "COMP-2120"
+      ],
+      [
+       "COMP-2140"
+      ],
+      [
+       "COMP-2310"
+      ],
+      [
+       "COMP-2540"
+      ],
+      [
+       "COMP-2560"
+      ],
+      [
+       "COMP-2650"
+      ],
+      [
+       "COMP-3150"
+      ]
+     ],
+     "rule": "three additional COMP courses at the 3XXX level or above.",
+     "notes": [],
+     "options": []
+    },
+    {
+     "label": "c",
+     "text": "four Mathematics, Statistics, or Computer Science courses at the 2000 level or above, excluding COMP-2057, COMP-2067, COMP-2077, COMP-3057 and STAT-2910.",
+     "required": [],
+     "rule": "four Mathematics, Statistics, or Computer Science courses at the 2000 level or above",
+     "notes": [],
+     "options": []
+    },
+    {
+     "label": "d",
+     "text": "seven courses from any area of study.",
+     "required": [],
+     "rule": "seven courses from any area of study.",
+     "notes": [],
+     "options": []
+    }
+   ]
+  },
+  {
+   "name": "Other Combined Honours Computer Science Programs",
+   "total": 40,
+   "items": [
+    {
+     "label": "a",
+     "text": "Computer Science: COMP-1000, COMP-1400, COMP-1410, COMP-2120, COMP-2540, COMP-2560, COMP-2650, COMP-3057, COMP-3150, COMP-3220, COMP-3300, COMP-3400, and COMP-4990, plus three additional Computer Science courses at the 3XXX level or above (excluding COMP-XXX7).",
+     "required": [
+      [
+       "COMP-1000"
+      ],
+      [
+       "COMP-1400"
+      ],
+      [
+       "COMP-1410"
+      ],
+      [
+       "COMP-2120"
+      ],
+      [
+       "COMP-2540"
+      ],
+      [
+       "COMP-2560"
+      ],
+      [
+       "COMP-2650"
+      ],
+      [
+       "COMP-3057"
+      ],
+      [
+       "COMP-3150"
+      ],
+      [
+       "COMP-3220"
+      ],
+      [
+       "COMP-3300"
+      ],
+      [
+       "COMP-3400"
+      ],
+      [
+       "COMP-4990"
+      ]
+     ],
+     "rule": "three additional Computer Science courses at the 3XXX level or above",
+     "notes": [],
+     "options": []
+    },
+    {
+     "label": "b",
+     "text": "Course requirements - Other Subject: courses used to calculate the major average in the other subject area, as prescribed by that area of study.",
+     "required": [],
+     "rule": "Course requirements - Other Subject: courses used to calculate the major average in the other subject area, as prescribed by that area of study.",
+     "notes": [],
+     "options": []
+    },
+    {
+     "label": "c",
+     "text": "MATH-1250 (or MATH-1260), MATH-1720 (or MATH-1760), and STAT-2910 (or STAT-2920);",
+     "required": [
+      [
+       "MATH-1250",
+       "MATH-1260"
+      ],
+      [
+       "MATH-1720",
+       "MATH-1760"
+      ],
+      [
+       "STAT-2910",
+       "STAT-2920"
+      ]
+     ],
+     "rule": null,
+     "notes": [],
+     "options": []
+    },
+    {
+     "label": "d",
+     "text": "any additional courses, excluding courses used to calculate the major average as determined by the second area of study",
+     "required": [],
+     "rule": "any additional courses",
+     "notes": [],
+     "options": []
+    },
+    {
+     "label": "e",
+     "text": "additional courses, if necessary, from any area of study to a total of forty courses.",
+     "required": [],
+     "rule": "additional courses, if necessary, from any area of study to a total of forty courses.",
+     "notes": [],
+     "options": []
+    }
+   ]
+  },
+  {
+   "name": "Bachelor of Computer Science (General) for University Graduates",
+   "total": 16,
+   "items": [
+    {
+     "label": "a",
+     "text": "COMP-1000, COMP-1400, COMP-1410, COMP-2120, COMP-2540, COMP-2560, COMP-2650, COMP- 3057, COMP-3150, COMP-3220, COMP-3300, COMP-3340 or COMP-3670, plus one additional Computer Science course (excluding COMP-XXX7).",
+     "required": [
+      [
+       "COMP-1000"
+      ],
+      [
+       "COMP-1400"
+      ],
+      [
+       "COMP-1410"
+      ],
+      [
+       "COMP-2120"
+      ],
+      [
+       "COMP-2540"
+      ],
+      [
+       "COMP-2560"
+      ],
+      [
+       "COMP-2650"
+      ],
+      [
+       "COMP-3057"
+      ],
+      [
+       "COMP-3150"
+      ],
+      [
+       "COMP-3220"
+      ],
+      [
+       "COMP-3300"
+      ],
+      [
+       "COMP-3340",
+       "COMP-3670"
+      ]
+     ],
+     "rule": "one additional Computer Science course",
+     "notes": [],
+     "options": []
+    },
+    {
+     "label": "b",
+     "text": "MATH-1250 (or MATH-1260 or MATH-1270), MATH-1720 (or MATH-1760), and STAT-2910.",
+     "required": [
+      [
+       "MATH-1250",
+       "MATH-1260",
+       "MATH-1270"
+      ],
+      [
+       "MATH-1720",
+       "MATH-1760"
+      ],
+      [
+       "STAT-2910"
+      ]
+     ],
+     "rule": null,
+     "notes": [],
+     "options": []
+    }
+   ]
+  },
+  {
+   "name": "Bachelor of Computer Science (Honours) for University Graduates",
+   "total": 27,
+   "items": [
+    {
+     "label": "a",
+     "text": "COMP-1000, COMP-1400, COMP-1410, COMP-2120, COMP-2140, COMP-2310, COMP-2540, COMP-2560, COMP-2650 (or ELEC-2170), COMP-3057, COMP-3110, COMP-3150, COMP-3220, COMP-3300, COMP-3540, COMP-3670, COMP-4400, COMP-4540, COMP-4960 or COMP-4990 (both are 6.0 credit hour courses), and one additional Computer Science COMP-3xx0/4xx0 course.",
+     "required": [
+      [
+       "COMP-1000"
+      ],
+      [
+       "COMP-1400"
+      ],
+      [
+       "COMP-1410"
+      ],
+      [
+       "COMP-2120"
+      ],
+      [
+       "COMP-2140"
+      ],
+      [
+       "COMP-2310"
+      ],
+      [
+       "COMP-2540"
+      ],
+      [
+       "COMP-2560"
+      ],
+      [
+       "COMP-2650",
+       "ELEC-2170"
+      ],
+      [
+       "COMP-3057"
+      ],
+      [
+       "COMP-3110"
+      ],
+      [
+       "COMP-3150"
+      ],
+      [
+       "COMP-3220"
+      ],
+      [
+       "COMP-3300"
+      ],
+      [
+       "COMP-3540"
+      ],
+      [
+       "COMP-3670"
+      ],
+      [
+       "COMP-4400"
+      ],
+      [
+       "COMP-4540"
+      ],
+      [
+       "COMP-4960",
+       "COMP-4990"
+      ]
+     ],
+     "rule": null,
+     "notes": [
+      "both are 6.0 credit hour courses",
+      "one additional Computer Science COMP-3xx0/4xx0 course"
+     ],
+     "options": []
+    },
+    {
+     "label": "b",
+     "text": "MATH-1020, MATH-1250 (or MATH-1260 or MATH-1270), MATH-1720 (or MATH-1760), MATH-1730, MATH-3940 (or MATH 3800), and STAT-2910 (or STAT-2920).",
+     "required": [
+      [
+       "MATH-1020"
+      ],
+      [
+       "MATH-1250",
+       "MATH-1260",
+       "MATH-1270"
+      ],
+      [
+       "MATH-1720",
+       "MATH-1760"
+      ],
+      [
+       "MATH-1730"
+      ],
+      [
+       "MATH-3940",
+       "MATH-3800"
+      ],
+      [
+       "STAT-2910",
+       "STAT-2920"
+      ]
+     ],
+     "rule": null,
+     "notes": [],
+     "options": []
+    }
+   ]
+  },
+  {
+   "name": "Bachelor of Computer Science (Honours Applied Computing) for University Graduates",
+   "total": 25,
+   "items": [
+    {
+     "label": "a",
+     "text": "COMP-1000, COMP-1400, COMP-1410, COMP-2120, COMP-2540, COMP-2560, COMP-2650 (or ELEC-2170), COMP-3057, COMP-3150, COMP-3220, COMP-3300, COMP-3340, COMP-3400, COMP- 3670, COMP-4150, COMP-4200, COMP-4220, COMP-4250, COMP-4990 (6 credit course), and two other Computer Science major courses (excluding COMP-XXX7).",
+     "required": [
+      [
+       "COMP-1000"
+      ],
+      [
+       "COMP-1400"
+      ],
+      [
+       "COMP-1410"
+      ],
+      [
+       "COMP-2120"
+      ],
+      [
+       "COMP-2540"
+      ],
+      [
+       "COMP-2560"
+      ],
+      [
+       "COMP-2650",
+       "ELEC-2170"
+      ],
+      [
+       "COMP-3057"
+      ],
+      [
+       "COMP-3150"
+      ],
+      [
+       "COMP-3220"
+      ],
+      [
+       "COMP-3300"
+      ],
+      [
+       "COMP-3340"
+      ],
+      [
+       "COMP-3400"
+      ],
+      [
+       "COMP-3670"
+      ],
+      [
+       "COMP-4150"
+      ],
+      [
+       "COMP-4200"
+      ],
+      [
+       "COMP-4220"
+      ],
+      [
+       "COMP-4250"
+      ],
+      [
+       "COMP-4990"
+      ]
+     ],
+     "rule": null,
+     "notes": [
+      "6 credit course",
+      "two other Computer Science major courses"
+     ],
+     "options": []
+    },
+    {
+     "label": "b",
+     "text": "MATH-1250 (or MATH-1260, or MATH-1270), MATH-1720 (or MATH-1760), and STAT-2910.",
+     "required": [
+      [
+       "MATH-1250",
+       "MATH-1260"
+      ],
+      [
+       "MATH-1270"
+      ],
+      [
+       "MATH-1720",
+       "MATH-1760"
+      ],
+      [
+       "STAT-2910"
+      ]
+     ],
+     "rule": null,
+     "notes": [],
+     "options": []
+    }
+   ]
+  },
+  {
+   "name": "Bachelor of Computer Science (General) for Graduates of Qualifying Ontario and Other College Diploma Holders",
+   "total": 15,
+   "items": [
+    {
+     "label": "a",
+     "text": "COMP-1000, COMP-1410, COMP-2120, COMP-2540, COMP-2560, COMP-2650, COMP-3057, COMP- 3150, COMP-3220, COMP-3300, COMP-3340.*",
+     "required": [
+      [
+       "COMP-1000"
+      ],
+      [
+       "COMP-1410"
+      ],
+      [
+       "COMP-2120"
+      ],
+      [
+       "COMP-2540"
+      ],
+      [
+       "COMP-2560"
+      ],
+      [
+       "COMP-2650"
+      ],
+      [
+       "COMP-3057"
+      ],
+      [
+       "COMP-3150"
+      ],
+      [
+       "COMP-3220"
+      ],
+      [
+       "COMP-3300"
+      ],
+      [
+       "COMP-3340"
+      ]
+     ],
+     "rule": null,
+     "notes": [
+      "."
+     ],
+     "options": []
+    },
+    {
+     "label": "b",
+     "text": "MATH-1250 (or MATH-1260), MATH-1720 (or MATH-1760), and STAT-2910;",
+     "required": [
+      [
+       "MATH-1250",
+       "MATH-1260"
+      ],
+      [
+       "MATH-1720",
+       "MATH-1760"
+      ],
+      [
+       "STAT-2910"
+      ]
+     ],
+     "rule": null,
+     "notes": [],
+     "options": []
+    },
+    {
+     "label": "c",
+     "text": "one course from Arts/Languages No more than 7 courses can be at the 1000 level. *Excluding courses COMP-1047, COMP-1400, COMP-2057, COMP-2707, COMP-2750, COMP-3057, COMP-3670.",
+     "required": [
+      [
+       "COMP-1047"
+      ],
+      [
+       "COMP-1400"
+      ],
+      [
+       "COMP-2057"
+      ],
+      [
+       "COMP-2707"
+      ],
+      [
+       "COMP-2750"
+      ],
+      [
+       "COMP-3057"
+      ],
+      [
+       "COMP-3670"
+      ]
+     ],
+     "rule": null,
+     "notes": [
+      "one course from Arts/Languages No more than 7 courses can be at the 1000 level  Excluding courses"
+     ],
+     "options": []
+    }
+   ]
+  },
+  {
+   "name": "Bachelor of Computer Science (General) for Qualifying Ontario CAAT (or equivalent) Students with 2 Years of Study at CAAT (or equivalent) Diploma Program",
+   "total": 22,
+   "items": [
+    {
+     "label": "a",
+     "text": "13 Computer Science courses \u2013 courses to be determined based on the transfer credit awarded",
+     "required": [],
+     "rule": "13 Computer Science courses \u2013 courses to be determined based on the transfer credit awarded",
+     "notes": [],
+     "options": []
+    },
+    {
+     "label": "b",
+     "text": "9 additional courses \u2013 courses to be determined based on the transfer credit awarded",
+     "required": [],
+     "rule": "9 additional courses \u2013 courses to be determined based on the transfer credit awarded",
+     "notes": [],
+     "options": []
+    }
+   ]
+  },
+  {
+   "name": "Honours Bachelor of Information Technology (BIT)",
+   "total": 40,
+   "items": [
+    {
+     "label": "a",
+     "text": "COMP-1000, COMP-1047, COMP-2057, COMP-2067, COMP-2087 COMP-2097, COMP-2547, COMP- 2707, COMP-3037, COMP-3057, COMP-3067, COMP-3077, COMP-3250, COMP-4990 (6 credit course).",
+     "required": [
+      [
+       "COMP-1000"
+      ],
+      [
+       "COMP-1047"
+      ],
+      [
+       "COMP-2057"
+      ],
+      [
+       "COMP-2067"
+      ],
+      [
+       "COMP-2087"
+      ],
+      [
+       "COMP-2097"
+      ],
+      [
+       "COMP-2547"
+      ],
+      [
+       "COMP-2707"
+      ],
+      [
+       "COMP-3037"
+      ],
+      [
+       "COMP-3057"
+      ],
+      [
+       "COMP-3067"
+      ],
+      [
+       "COMP-3077"
+      ],
+      [
+       "COMP-3250"
+      ],
+      [
+       "COMP-4990"
+      ]
+     ],
+     "rule": null,
+     "notes": [
+      "6 credit course"
+     ],
+     "options": []
+    },
+    {
+     "label": "b",
+     "text": "2 additional Computer Science courses at the 2000-4000 level",
+     "required": [],
+     "rule": "2 additional Computer Science courses at the 2000-4000 level",
+     "notes": [],
+     "options": []
+    },
+    {
+     "label": "c",
+     "text": "ECON-1100 and STA 2910",
+     "required": [
+      [
+       "ECON-1100"
+      ],
+      [
+       "STAT-2910"
+      ]
+     ],
+     "rule": null,
+     "notes": [],
+     "options": []
+    },
+    {
+     "label": "d",
+     "text": "3 courses from Arts/Languages and Social Sciences (at least 1 from each area)",
+     "required": [],
+     "rule": "3 courses from Arts/Languages and Social Sciences (at least 1 from each area)",
+     "notes": [],
+     "options": []
+    },
+    {
+     "label": "e",
+     "text": "MKTG-1310, MSCI- 1000, STEN-1000, MGMT-2400",
+     "required": [
+      [
+       "MKTG-1310"
+      ],
+      [
+       "MSCI-1000"
+      ],
+      [
+       "STEN-1000"
+      ],
+      [
+       "MGMT-2400"
+      ]
+     ],
+     "rule": null,
+     "notes": [],
+     "options": []
+    },
+    {
+     "label": "f",
+     "text": "14 other courses from any area of study",
+     "required": [],
+     "rule": "14 other courses from any area of study",
+     "notes": [],
+     "options": []
+    }
+   ]
+  },
+  {
+   "name": "Honours Bachelor of Information Technology (BIT) Degree Completion Pathway for Students from Web Development and Internet Applications)",
+   "total": 20,
+   "items": [
+    {
+     "label": "a",
+     "text": "COMP-1000, COMP-2067, COMP-2087, COMP-2097, COMP-2547, COMP-3037, COMP-3250, COMP- 4990 (6 credit course).",
+     "required": [
+      [
+       "COMP-1000"
+      ],
+      [
+       "COMP-2067"
+      ],
+      [
+       "COMP-2087"
+      ],
+      [
+       "COMP-2097"
+      ],
+      [
+       "COMP-2547"
+      ],
+      [
+       "COMP-3037"
+      ],
+      [
+       "COMP-3250"
+      ],
+      [
+       "COMP-4990"
+      ]
+     ],
+     "rule": null,
+     "notes": [
+      "6 credit course"
+     ],
+     "options": []
+    },
+    {
+     "label": "b",
+     "text": "2 additional Computer Science courses at the 2000-4000 level*",
+     "required": [],
+     "rule": "2 additional Computer Science courses at the 2000-4000 level*",
+     "notes": [],
+     "options": []
+    },
+    {
+     "label": "c",
+     "text": "ECON-1100 and STAT-2910",
+     "required": [
+      [
+       "ECON-1100"
+      ],
+      [
+       "STAT-2910"
+      ]
+     ],
+     "rule": null,
+     "notes": [],
+     "options": []
+    },
+    {
+     "label": "d",
+     "text": "MKTG-1310, MSCI-1000, STEN-1000, MGMT-2400",
+     "required": [
+      [
+       "MKTG-1310"
+      ],
+      [
+       "MSCI-1000"
+      ],
+      [
+       "STEN-1000"
+      ],
+      [
+       "MGMT-2400"
+      ]
+     ],
+     "rule": null,
+     "notes": [],
+     "options": []
+    },
+    {
+     "label": "e",
+     "text": "3 courses from any area of study*.",
+     "required": [],
+     "rule": "3 courses from any area of study*.",
+     "notes": [],
+     "options": []
+    }
+   ]
+  },
+  {
+   "name": "Honours Bachelor of Information Technology (BIT) Degree Completion Pathway (for Students from Computer Information Systems Technicians)",
+   "total": 20,
+   "items": [
+    {
+     "label": "a",
+     "text": "COMP-1000, COMP-2057, COMP-2067, COMP-2087, COMP-2097, COMP-2547, COMP-2707, COMP- 3077, COMP-3250, COMP-4990 (6 credit course).",
+     "required": [
+      [
+       "COMP-1000"
+      ],
+      [
+       "COMP-2057"
+      ],
+      [
+       "COMP-2067"
+      ],
+      [
+       "COMP-2087"
+      ],
+      [
+       "COMP-2097"
+      ],
+      [
+       "COMP-2547"
+      ],
+      [
+       "COMP-2707"
+      ],
+      [
+       "COMP-3077"
+      ],
+      [
+       "COMP-3250"
+      ],
+      [
+       "COMP-4990"
+      ]
+     ],
+     "rule": null,
+     "notes": [
+      "6 credit course"
+     ],
+     "options": []
+    },
+    {
+     "label": "b",
+     "text": "2 additional Computer Science courses at the 2000-4000 level**",
+     "required": [],
+     "rule": "2 additional Computer Science courses at the 2000-4000 level**",
+     "notes": [],
+     "options": []
+    },
+    {
+     "label": "c",
+     "text": "ECON-1100 and STAT-2910",
+     "required": [
+      [
+       "ECON-1100"
+      ],
+      [
+       "STAT-2910"
+      ]
+     ],
+     "rule": null,
+     "notes": [],
+     "options": []
+    },
+    {
+     "label": "d",
+     "text": "MKTG-1310, MSCI-1000, STEN-1000, MGMT-2400",
+     "required": [
+      [
+       "MKTG-1310"
+      ],
+      [
+       "MSCI-1000"
+      ],
+      [
+       "STEN-1000"
+      ],
+      [
+       "MGMT-2400"
+      ]
+     ],
+     "rule": null,
+     "notes": [],
+     "options": []
+    },
+    {
+     "label": "e",
+     "text": "1 course from any area of study**.",
+     "required": [],
+     "rule": "1 course from any area of study**.",
+     "notes": [],
+     "options": []
+    }
+   ]
+  },
+  {
+   "name": "Honours Bachelor of Information Technology (BIT) Degree Completion Pathway (for Students from Computer Systems Technology \u2013 Networking at St. Clair College)",
+   "total": 15,
+   "items": [
+    {
+     "label": "a",
+     "text": "COMP-1000, COMP-2067, COMP-2087, COMP-2097, COMP-2547, COMP-3077, COMP-3250, COMP- 4990 (6 credit course).",
+     "required": [
+      [
+       "COMP-1000"
+      ],
+      [
+       "COMP-2067"
+      ],
+      [
+       "COMP-2087"
+      ],
+      [
+       "COMP-2097"
+      ],
+      [
+       "COMP-2547"
+      ],
+      [
+       "COMP-3077"
+      ],
+      [
+       "COMP-3250"
+      ],
+      [
+       "COMP-4990"
+      ]
+     ],
+     "rule": null,
+     "notes": [
+      "6 credit course"
+     ],
+     "options": []
+    },
+    {
+     "label": "b",
+     "text": "ECON-1100 and STAT-2910",
+     "required": [
+      [
+       "ECON-1100"
+      ],
+      [
+       "STAT-2910"
+      ]
+     ],
+     "rule": null,
+     "notes": [],
+     "options": []
+    },
+    {
+     "label": "c",
+     "text": "MKTG-1310, MSCI-1000, STEN-1000, MGMT-2400 Courses in category (a) are used to calculate the major average.",
+     "required": [
+      [
+       "MKTG-1310"
+      ],
+      [
+       "MSCI-1000"
+      ],
+      [
+       "STEN-1000"
+      ],
+      [
+       "MGMT-2400"
+      ]
+     ],
+     "rule": null,
+     "notes": [
+      "Courses in category a are used to calculate the major average"
+     ],
+     "options": []
+    }
+   ]
+  },
+  {
+   "name": "Honours Bachelor of Information Technology (BIT) Degree Completion Pathway (for Students from Mobile Application Development at St. Clair College)",
+   "total": 15,
+   "items": [
+    {
+     "label": "a",
+     "text": "COMP-1000, COMP-2067, COMP-2087, COMP-2097, COMP-2547, COMP-3037, COMP-3250, COMP- 4990 (6 credit course).",
+     "required": [
+      [
+       "COMP-1000"
+      ],
+      [
+       "COMP-2067"
+      ],
+      [
+       "COMP-2087"
+      ],
+      [
+       "COMP-2097"
+      ],
+      [
+       "COMP-2547"
+      ],
+      [
+       "COMP-3037"
+      ],
+      [
+       "COMP-3250"
+      ],
+      [
+       "COMP-4990"
+      ]
+     ],
+     "rule": null,
+     "notes": [
+      "6 credit course"
+     ],
+     "options": []
+    },
+    {
+     "label": "b",
+     "text": "ECON-1100 and STAT-2910",
+     "required": [
+      [
+       "ECON-1100"
+      ],
+      [
+       "STAT-2910"
+      ]
+     ],
+     "rule": null,
+     "notes": [],
+     "options": []
+    },
+    {
+     "label": "c",
+     "text": "MKTG-1310, MSCI-1000, STEN-1000, MGMT-2400 Courses in category (a) are used to calculate the major average. Program Sequence (with recommended Winter entry) Winter (Semester 1): COMP-1000, COMP-2067, COMP-2097, ECON-1100, STAT-2910 Fall (Semester 2): COMP-2087, COMP-2547, COMP-3037, COMP-4990 (A), MSCI-1000 Winter (Semester 3): COMP-3250, COMP-4990 (B), MGMT-2400, MKTG-1310, STEN-1000",
+     "required": [
+      [
+       "MKTG-1310"
+      ],
+      [
+       "MSCI-1000"
+      ],
+      [
+       "STEN-1000"
+      ],
+      [
+       "MGMT-2400"
+      ],
+      [
+       "COMP-1000"
+      ],
+      [
+       "COMP-2067"
+      ],
+      [
+       "COMP-2097"
+      ],
+      [
+       "ECON-1100"
+      ],
+      [
+       "STAT-2910"
+      ],
+      [
+       "COMP-2087"
+      ],
+      [
+       "COMP-2547"
+      ],
+      [
+       "COMP-3037"
+      ],
+      [
+       "COMP-4990"
+      ],
+      [
+       "MSCI-1000"
+      ],
+      [
+       "COMP-3250"
+      ],
+      [
+       "COMP-4990"
+      ],
+      [
+       "MGMT-2400"
+      ],
+      [
+       "MKTG-1310"
+      ],
+      [
+       "STEN-1000"
+      ]
+     ],
+     "rule": null,
+     "notes": [
+      "Courses in category a are used to calculate the major average  Program Sequence with recommended Winter entry Winter Semester 1 :",
+      "Fall Semester 2 :",
+      "A",
+      "Winter Semester 3 :",
+      "B"
+     ],
+     "options": []
+    }
+   ]
+  },
+  {
+   "name": "Honours Bachelor of Information Technology (BIT) Degree Completion Pathway (for Graduates from Chitkara University)",
+   "total": 20,
+   "items": [
+    {
+     "label": "a",
+     "text": "COMP-1000, COMP-2067, COMP-2087, COMP-2097, COMP-2547, COMP-2707, COMP- 3037, COMP- 3057, COMP-3067, COMP-3077, COMP-3250, COMP-4990 (6 credit course).",
+     "required": [
+      [
+       "COMP-1000"
+      ],
+      [
+       "COMP-2067"
+      ],
+      [
+       "COMP-2087"
+      ],
+      [
+       "COMP-2097"
+      ],
+      [
+       "COMP-2547"
+      ],
+      [
+       "COMP-2707"
+      ],
+      [
+       "COMP-3037"
+      ],
+      [
+       "COMP-3057"
+      ],
+      [
+       "COMP-3067"
+      ],
+      [
+       "COMP-3077"
+      ],
+      [
+       "COMP-3250"
+      ],
+      [
+       "COMP-4990"
+      ]
+     ],
+     "rule": null,
+     "notes": [
+      "6 credit course"
+     ],
+     "options": []
+    },
+    {
+     "label": "b",
+     "text": "2 additional Computer Science courses at the 200-4000 level**",
+     "required": [],
+     "rule": "2 additional Computer Science courses at the 200-4000 level**",
+     "notes": [],
+     "options": []
+    },
+    {
+     "label": "c",
+     "text": "STAT-2910, MGMT-2400",
+     "required": [
+      [
+       "STAT-2910"
+      ],
+      [
+       "MGMT-2400"
+      ]
+     ],
+     "rule": null,
+     "notes": [],
+     "options": []
+    },
+    {
+     "label": "d",
+     "text": "3 courses from any area of study**.",
+     "required": [],
+     "rule": "3 courses from any area of study**.",
+     "notes": [],
+     "options": []
+    }
+   ]
+  }
+ ],
+ "skipped": [
+  "Honours Business Administration and Computer Science (with/without Co-op; with/without Thesis; with/without Specialization)",
+  "Bachelor of Computer Science (Honours Applied Computing) (with and without Co-op) for Qualifying Ontario and Other College Diploma Holders",
+  "Bachelor of Computer Science (Honours Applied Computing) (Co-op) for Qualifying Ontario CAAT (or equivalent) Students with 2 Years of Study at CAAT (or equivalent) Diploma Program"
+ ]
+}

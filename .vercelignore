@@ -1,0 +1,4 @@
+calendar.txt
+*.pdf
+__pycache__
+test_*.py

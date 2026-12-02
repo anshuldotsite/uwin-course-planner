@@ -1,0 +1,7 @@
+calendar.txt
+__pycache__/
+*.pdf
+.vercel/
+.DS_Store
+node_modules/
+.next/
